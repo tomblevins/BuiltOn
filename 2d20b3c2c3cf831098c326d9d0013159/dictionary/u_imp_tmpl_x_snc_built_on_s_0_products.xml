@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e6542412c347c31098c326d9d001312b" extends="sys_import_set_row" label="Imp Tmpl X Snc Built On S 0 Products" max_length="40" name="u_imp_tmpl_x_snc_built_on_s_0_products" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=App Engine" label="App Engine" max_length="40" name="u_app_engine" type="string"/>
+    </element>
+</database>

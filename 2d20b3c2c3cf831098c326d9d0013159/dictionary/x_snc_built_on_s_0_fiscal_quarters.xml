@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="070f2a2ec3ab471098c326d9d00131c8" label="Fiscal Quarters" max_length="40" name="x_snc_built_on_s_0_fiscal_quarters" type="collection">
+        <element display="true" label="Quarter" max_length="40" name="quarter" type="string"/>
+    </element>
+</database>

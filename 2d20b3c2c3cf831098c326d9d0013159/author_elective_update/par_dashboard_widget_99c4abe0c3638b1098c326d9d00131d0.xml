@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">67b8ed66ffc34710919df336fc4fd901</canvas>
+        <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
+        <component_props>{"html":"&lt;p&gt;&lt;span style=\"font-family: arial, helvetica, sans-serif; color: rgb(45, 194, 107);\"&gt;Delivering a&amp;nbsp;white glove experience&amp;nbsp;to ServiceNow Partners who look to harness the capabilities of the Now Platform and GenAI into their BPO/BPS IP by offering business value assessments, design guidance, technical advice, and go-to-market strategy to expand into new market opportunities&lt;/span&gt;&lt;/p&gt;"}</component_props>
+        <h>8</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Delivering a white glove experience to ServiceNow Partners who look to harness the capabilities of the Now Platform and GenAI into their BPO/BPS IP by offering business value assessments, design guidance, technical advice, and go-to-market strategy to expand into new market opportunities","code":"PAR_DASHBOARD.67b8ed66ffc34710919df336fc4fd901.99c4abe0c3638b1098c326d9d00131d0"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 18:48:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>99c4abe0c3638b1098c326d9d00131d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_99c4abe0c3638b1098c326d9d00131d0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 18:48:32</sys_updated_on>
+        <visualization/>
+        <w>24</w>
+        <widget_props/>
+        <x>5</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>par_dashboard_widget_99c4abe0c3638b1098c326d9d00131d0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">67b8ed66ffc34710919df336fc4fd901</canvas><component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component><component_props>{"html":"&lt;p&gt;&lt;span style=\"font-family: arial, helvetica, sans-serif; color: rgb(45, 194, 107);\"&gt;Delivering a&amp;nbsp;white glove experience&amp;nbsp;to ServiceNow Partners who look to harness the capabilities of the Now Platform and GenAI into their BPO/BPS IP by offering business value assessments, design guidance, technical advice, and go-to-market strategy to expand into new market opportunities&lt;/span&gt;&lt;/p&gt;"}</component_props><h>8</h><name/><required_translations>[{"comment":"","message":"Delivering a white glove experience to ServiceNow Partners who look to harness the capabilities of the Now Platform and GenAI into their BPO/BPS IP by offering business value assessments, design guidance, technical advice, and go-to-market strategy to expand into new market opportunities","code":"PAR_DASHBOARD.67b8ed66ffc34710919df336fc4fd901.99c4abe0c3638b1098c326d9d00131d0"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-22 18:48:32</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>99c4abe0c3638b1098c326d9d00131d0</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_99c4abe0c3638b1098c326d9d00131d0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-22 18:48:32</sys_updated_on><visualization/><w>24</w><widget_props/><x>5</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-797960335</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 18:48:32</sys_created_on>
+        <sys_id>61c4abe0c3638b1098c326d9d00131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0ca72bf630000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 18:48:32</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>21c4abe012638b10e8aa01d730febad3</update_guid>
+        <update_guid_history>21c4abe012638b10e8aa01d730febad3:-797960335</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">9c25e324c3638b1098c326d9d00131f1</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 18:50:06</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>2d59ac0e3851448b9142efa9344bb029</sys_id>
+        <sys_metadata>99c4abe0c3638b1098c326d9d00131d0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_99c4abe0c3638b1098c326d9d00131d0</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_99c4abe0c3638b1098c326d9d00131d0">61c4abe0c3638b1098c326d9d00131d4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 18:50:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">4abad6a1c363431098c326d9d001317d</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"metrics":{"fields":["lastScore","changeAndChangePercent","target","trend"],"multiScore":null},"showHeader":true,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"columnPreferenceKey":"","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"parFilter":"","allowAdditionalGroupByPerMetric":false,"groupBy":[],"sortBy":null,"sortByOrder":"ORDERBY","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"f59n5znj","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","filterConfigurations":"@state.parFilters","columns":"partner,innovation_name,business_plan_status,business_plan_presented_date,business_plan_sign_off,status_update,issues_risks","table":"x_snc_built_on_s_0_solutions","groupByField":"","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"start","headerTitle":"Business Plan","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Solutions","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_solutions","filterQuery":"business_developerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^phase=2","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDM1MTkxODM0Mg==","dataCategories":["trend","group","simple"]}],"bareBorder":false,"additionalGroupByConfig":[],"showAdditionalGroupBySelector":false,"parFilterConfig":[],"filterPerMetric":[],"refreshFrequency":null}</component_props>
+        <h>13</h>
+        <name/>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.4abad6a1c363431098c326d9d001317d.9151222dc363431098c326d9d00131e5","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.4abad6a1c363431098c326d9d001317d.9151222dc363431098c326d9d00131e5","message":"There are no scores available for the selected criteria. Contact your admin for more info."},{"comment":"","code":"PAR_DASHBOARD.4abad6a1c363431098c326d9d001317d.9151222dc363431098c326d9d00131e5","message":"Business Plan"},{"comment":"","code":"PAR_DASHBOARD.4abad6a1c363431098c326d9d001317d.9151222dc363431098c326d9d00131e5","message":"Solutions"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 16:27:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9151222dc363431098c326d9d00131e5</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_9151222dc363431098c326d9d00131e5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-20 16:30:47</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Business Plan"}</widget_props>
+        <x>0</x>
+        <y>13</y>
+    </par_dashboard_widget>
+</record_update>

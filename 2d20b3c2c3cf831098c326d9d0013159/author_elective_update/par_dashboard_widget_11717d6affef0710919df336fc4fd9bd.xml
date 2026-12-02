@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">cd717d6affef0710919df336fc4fd980</canvas>
+        <component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":true,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"rangesConfig":{},"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Solutions","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_solutions","filterQuery":"phaseNOT IN7,8","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Active Solutions","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","id":"ZEdGaWJHVjRYM051WTE5aWRXbHNkRjl2Ymw5elh6QmZjMjlzZFhScGIyNXpNVGM1TURZd09UUXpOVEU0TVE9PTE3OTA2MDk0Mzg2NTQ=","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","groupByField":"phase","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false},{"groupBy":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","groupByField":"is_published_on_ssc","isRange":false,"isChoice":false,"isPaBucket":false}],"disableRanges":false}],"filterPerMetric":[],"sortBy":"choice","sortByOrder":"asc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"1rdhwifl","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"headerColor":{"themeVariable":"--now-color_alert--positive-3","value":"#266108"},"titleColor":{"themeVariable":"--now-color_text--primary-actionable","value":"#ffffff"}}</component_props>
+        <h>30</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Solutions","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"},{"comment":"","message":"Active Solutions","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-28 15:32:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>11717d6affef0710919df336fc4fd9bd</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_11717d6affef0710919df336fc4fd9bd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-08 15:08:56</sys_updated_on>
+        <visualization/>
+        <w>26</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Active Solutions","headerColor":{"themeVariable":"--now-color_alert--positive-3","value":"#266108"},"titleColor":{"themeVariable":"--now-color_text--primary-actionable","value":"#ffffff"}}</widget_props>
+        <x>0</x>
+        <y>46</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>par_dashboard_widget_11717d6affef0710919df336fc4fd9bd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">cd717d6affef0710919df336fc4fd980</canvas><component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component><component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":true,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"rangesConfig":{},"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Solutions","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_solutions","filterQuery":"phaseNOT IN7,8","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Active Solutions","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","id":"ZEdGaWJHVjRYM051WTE5aWRXbHNkRjl2Ymw5elh6QmZjMjlzZFhScGIyNXpNVGM1TURZd09UUXpOVEU0TVE9PTE3OTA2MDk0Mzg2NTQ=","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","groupByField":"phase","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false},{"groupBy":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDYwOTQzNTE4MQ==","groupByField":"is_published_on_ssc","isRange":false,"isChoice":false,"isPaBucket":false}],"disableRanges":false}],"filterPerMetric":[],"sortBy":"choice","sortByOrder":"asc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"1rdhwifl","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"headerColor":{"themeVariable":"--now-color_alert--positive-3","value":"#266108"},"titleColor":{"themeVariable":"--now-color_text--primary-actionable","value":"#ffffff"}}</component_props><h>30</h><name/><required_translations>[{"comment":"","message":"Solutions","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"},{"comment":"","message":"Active Solutions","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.cd717d6affef0710919df336fc4fd980.11717d6affef0710919df336fc4fd9bd"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-28 15:32:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>11717d6affef0710919df336fc4fd9bd</sys_id><sys_mod_count>6</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_11717d6affef0710919df336fc4fd9bd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-08 15:08:56</sys_updated_on><visualization/><w>26</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Active Solutions","headerColor":{"themeVariable":"--now-color_alert--positive-3","value":"#266108"},"titleColor":{"themeVariable":"--now-color_text--primary-actionable","value":"#ffffff"}}</widget_props><x>0</x><y>46</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1867805924</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-08 15:08:56</sys_created_on>
+        <sys_id>e8fb41b1c3f78f1098c326d9d001315f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a11c0f700a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-08 15:08:56</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>a8fb41b1c9f78f105417238423b7df5e</update_guid>
+        <update_guid_history>a8fb41b1c9f78f105417238423b7df5e:-1867805924,3a9371748bb3c710b134767bbfb27099:-1437878286,b46a30e38bafcb1069708ee201a950f9:-2047419791,9e5bf0d36f238b104001889c122266a8:2146650339,7d3c8a2af0a74710b39c78b83630e000:-1370071827,8bd1f9aa28ef07103164d89e00a8dfb9:-1566263439,15717d6ab0ef07103e23fee936c2b3bf:-876431949</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">23509d79c3f78f1098c326d9d0013180</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-08 15:28:14</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>7a6e51a3dc9c4066a01f62624499bca9</sys_id>
+        <sys_metadata>11717d6affef0710919df336fc4fd9bd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_11717d6affef0710919df336fc4fd9bd</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_11717d6affef0710919df336fc4fd9bd">e8fb41b1c3f78f1098c326d9d001315f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-08 15:28:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

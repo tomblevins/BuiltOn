@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="report_user" name="report_user">7a84a7458720130032a03a5ea6cb0b1d</contains>
+        <role display_value="x_snc_built_on_s_0.builton_guest" name="x_snc_built_on_s_0.builton_guest">25cf6c4ec384df1098c326d9d0013159</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-21 18:40:36</sys_created_on>
+        <sys_id>c0193cc2c308df1098c326d9d001313a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>report_user.x_snc_built_on_s_0.builton_guest</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_user_role_contains_c0193cc2c308df1098c326d9d001313a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-21 18:40:36</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

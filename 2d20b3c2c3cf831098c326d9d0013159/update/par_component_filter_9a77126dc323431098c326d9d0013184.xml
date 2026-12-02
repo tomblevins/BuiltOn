@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_component_filter">
+    <par_component_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="Filter">226449101138d0dff1abe0e1566c8b2a</macroponent>
+        <name>Phase Filter</name>
+        <properties>{"filterId":"1k3cjn728qvqui1kum6s","filterName":"Phase","filterCustomId":"","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"field":"phase","fieldType":"choice","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"phase","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}}],"defaultSelectedItems":[],"defaultSelectedDateRange":{"range":""},"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"isDashboard":true,"isGroup":false,"value":[],"description":""}</properties>
+        <requested_by/>
+        <required_translations>[{"comment":"","code":"PAR_COMPONENT.9a77126dc323431098c326d9d0013184","message":"Phase"},{"comment":"","code":"PAR_COMPONENT.9a77126dc323431098c326d9d0013184","message":"Apply"}]</required_translations>
+        <sys_class_name>par_component_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 15:44:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>9a77126dc323431098c326d9d0013184</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Phase Filter</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_component_filter_9a77126dc323431098c326d9d0013184</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-25 15:44:45</sys_updated_on>
+    </par_component_filter>
+</record_update>

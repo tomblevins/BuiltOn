@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="db2ee052c387c31098c326d9d00131ee" label="Adoption" max_length="40" name="x_snc_built_on_s_0_adoption" type="collection">
+        <element label="End Customer AE" max_length="40" name="end_customer_ae" type="string"/>
+        <element dependent="partner" dependent_on_field="partner" label="Solution" max_length="32" name="solution" reference="x_snc_built_on_s_0_solutions" type="reference" use_dependent_field="true"/>
+        <element choice="3" label="Target / Won / Lost" max_length="40" name="target_won" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Target" sequence="0" value="target"/>
+                <element inactive_on_update="false" label="Lost" sequence="3" value="lost"/>
+                <element inactive_on_update="false" label="Won" sequence="1" value="won"/>
+            </choice>
+        </element>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element label="Partner" max_length="32" name="partner" reference="core_company" type="reference"/>
+        <element choice="3" default="1" label="CREQ State" max_length="40" name="creq_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Not Started" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="3"/>
+            </choice>
+        </element>
+        <element label="Customer" max_length="40" name="customer" type="string"/>
+        <element label="End Customer SC" max_length="40" name="end_customer_sc" type="string"/>
+        <element label="Target / Closed Date" max_length="40" name="target_closed_date" type="glide_date"/>
+        <element choice="3" default="2" label="Deployed?" max_length="40" name="deployed" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="1"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="2"/>
+            </choice>
+        </element>
+        <element label="Work Notes" max_length="4000" name="work_notes" type="journal_input"/>
+        <element label="Order Form #" max_length="80" name="order_form" type="string"/>
+        <element hint="This needs to be the ServiceNow sale deal size to the Partner, not Partner deal size sale to Customer" label="Deal Size" max_length="40" name="deal_size" type="currency"/>
+        <element label="Oppty#" max_length="40" name="oppty" type="string"/>
+        <index name="index">
+            <element name="partner"/>
+        </index>
+        <index name="index2">
+            <element name="solution"/>
+        </index>
+    </element>
+</database>
