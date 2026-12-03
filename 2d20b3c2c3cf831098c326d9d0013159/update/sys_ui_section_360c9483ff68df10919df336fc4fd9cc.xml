@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="GEO Details" section_id="360c9483ff68df10919df336fc4fd9cc" sys_domain="global" table="x_snc_built_on_s_0_solutions" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>primary_geo</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-18 15:39:45</sys_created_on>
+            <sys_id>b32c1883ff68df10919df336fc4fd942</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="GEO Details" display_value="GEO Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">360c9483ff68df10919df336fc4fd9cc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-18 15:39:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>where_deal_being_booked</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-18 15:39:45</sys_created_on>
+            <sys_id>7f2c1883ff68df10919df336fc4fd942</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="GEO Details" display_value="GEO Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">360c9483ff68df10919df336fc4fd9cc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-18 15:39:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-18 15:39:46</sys_created_on>
+            <sys_id>ff2cdc83ff68df10919df336fc4fd94e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="GEO Details" display_value="GEO Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">360c9483ff68df10919df336fc4fd9cc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-18 15:39:46</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>where_is_the_gtm_work</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-18 15:39:46</sys_created_on>
+            <sys_id>bb2cdc83ff68df10919df336fc4fd94f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="GEO Details" display_value="GEO Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">360c9483ff68df10919df336fc4fd9cc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-18 15:39:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>where_is_the_solution_being_built</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-18 15:39:46</sys_created_on>
+            <sys_id>772cdc83ff68df10919df336fc4fd950</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="GEO Details" display_value="GEO Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">360c9483ff68df10919df336fc4fd9cc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-18 15:39:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>GEO Details</caption>
+            <header>false</header>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-18 15:39:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>360c9483ff68df10919df336fc4fd9cc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_built_on_s_0_solutions</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_ui_section_360c9483ff68df10919df336fc4fd9cc</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-18 15:39:09</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

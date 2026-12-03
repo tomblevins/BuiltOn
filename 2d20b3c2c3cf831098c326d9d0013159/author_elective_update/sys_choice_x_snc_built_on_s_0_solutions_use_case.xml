@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="use_case" table="x_snc_built_on_s_0_solutions" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>use_case</element>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:44</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>use_case</sys_name>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_choice_x_snc_built_on_s_0_solutions_use_case</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 16:03:44</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>AI Governance</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>100</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:36:56</sys_updated_on>
+            <value>ai_governance</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Application Modernization</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>101</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:37:00</sys_updated_on>
+            <value>application_modernization</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Asset Management</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>102</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-26 16:53:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-26 16:53:18</sys_updated_on>
+            <value>Asset Management</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Banking as a Service</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>110</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:37:06</sys_updated_on>
+            <value>banking_as_a_service</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Banking Operations</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>111</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:37:10</sys_updated_on>
+            <value>banking_operations</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Claims Processing</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>120</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:39:31</sys_updated_on>
+            <value>claims_processing</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cloud Operations &amp; Mgmt</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>121</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:39:40</sys_updated_on>
+            <value>cloud_operations_mgmt</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Contact Center Services</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>122</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-26 16:52:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-26 16:52:37</sys_updated_on>
+            <value>Contact Center Services</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Device as a Service</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>130</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:39:36</sys_updated_on>
+            <value>device_as_a_service</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>HR</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>170</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:39:59</sys_updated_on>
+            <value>hr</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Immigration &amp; Mobility</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>180</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:40:05</sys_updated_on>
+            <value>immigration_mobility</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Insurance Operations</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>181</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-26 16:53:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-26 16:53:47</sys_updated_on>
+            <value>Insurance Operations</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Insurance Policy Management</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>182</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-26 16:53:50</sys_updated_on>
+            <value>insurance_policy_management</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Legal Managed Services</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>210</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-06 12:38:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:40:17</sys_updated_on>
+            <value>Legal Managed Services</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Master Data Management</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>220</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:40:31</sys_updated_on>
+            <value>master_data_management</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>OT Service Operations</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>240</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:40:35</sys_updated_on>
+            <value>ot_service_operations</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Patient Care as a Service</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>250</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:40:40</sys_updated_on>
+            <value>patient_care_as_a_service</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Procurement</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>251</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:40:44</sys_updated_on>
+            <value>procurement</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Product Governance &amp; Third Party Oversight</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>252</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-26 16:51:48</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-10-26 21:53:37</sys_updated_on>
+            <value>Product Governance &amp; Third Party Oversight</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Risk &amp; Security</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>270</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:40:59</sys_updated_on>
+            <value>risk_security</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Retail and CPG</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>271</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-06 13:24:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:41:02</sys_updated_on>
+            <value>retail and cpg</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Store Control Tower</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>280</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-08 14:34:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:41:07</sys_updated_on>
+            <value>Store Control Tower</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Tax</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>290</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:41:11</sys_updated_on>
+            <value>tax</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Telco Order Mgmt</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>291</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:41:17</sys_updated_on>
+            <value>telco_order_mgmt</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>use_case</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Workplace / Facilities Mgmt</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>320</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-06 14:39:27</sys_updated_on>
+            <value>workplace_facilities_mgmt</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

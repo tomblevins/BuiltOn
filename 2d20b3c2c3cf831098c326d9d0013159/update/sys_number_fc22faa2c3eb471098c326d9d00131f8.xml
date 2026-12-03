@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_snc_built_on_s_0_marketing_funds">x_snc_built_on_s_0_marketing_funds</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>SMF</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-28 20:15:09</sys_created_on>
+        <sys_id>fc22faa2c3eb471098c326d9d00131f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SMF</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_number_fc22faa2c3eb471098c326d9d00131f8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-28 20:15:09</sys_updated_on>
+    </sys_number>
+</record_update>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="desirability_score" label="Desirability Score" language="en" table="x_snc_built_on_s_0_import_solution_scores">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>desirability_score</element>
+            <help/>
+            <hint/>
+            <label>Desirability Score</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_import_solution_scores</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-01 18:52:17</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Desirability Score</sys_name>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_built_on_s_0_import_solution_scores_desirability_score_en</sys_update_name>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-01 18:52:20</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

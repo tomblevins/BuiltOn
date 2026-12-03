@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Built On Solutions">4183fb0ac3cf831098c326d9d00131b1</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>SN to Partner</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_snc_built_on_s_0_sn_to_partner</name>
+        <order>115</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_snc_built_on_s_0.solutions_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 14:26:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e2de78ebc3afcb1098c326d9d0013153</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>SN to Partner</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_app_module_e2de78ebc3afcb1098c326d9d0013153</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 14:26:17</sys_updated_on>
+        <timeline_page/>
+        <title>SN to Partner</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>sys_app_module_e2de78ebc3afcb1098c326d9d0013153</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Built On Solutions">4183fb0ac3cf831098c326d9d00131b1</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>SN to Partner</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_snc_built_on_s_0_sn_to_partner</name><order>115</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_snc_built_on_s_0.solutions_user</roles><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-10-01 14:26:00</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e2de78ebc3afcb1098c326d9d0013153</sys_id><sys_mod_count>1</sys_mod_count><sys_name>SN to Partner</sys_name><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>sys_app_module_e2de78ebc3afcb1098c326d9d0013153</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-01 14:26:17</sys_updated_on><timeline_page/><title>SN to Partner</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-124343379</payload_hash>
+        <record_name>SN to Partner</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 14:26:17</sys_created_on>
+        <sys_id>6f0ffcebc3afcb1098c326d9d0013148</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0f7dbe1100000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 14:26:17</sys_updated_on>
+        <type>Module</type>
+        <update_guid>6f0ffcebb3afcb10fe9f6413eadf5c47</update_guid>
+        <update_guid_history>6f0ffcebb3afcb10fe9f6413eadf5c47:-124343379,2ffe7cebf8afcb10127fcc5e8479dfa3:434152600</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="SN to Partner">650a39e7c3670f1098c326d9d0013144</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 18:43:56</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>199544b3126147e7bffa35215c2cf821</sys_id>
+        <sys_metadata>e2de78ebc3afcb1098c326d9d0013153</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SN to Partner</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_app_module_e2de78ebc3afcb1098c326d9d0013153</sys_update_name>
+        <sys_update_version display_value="sys_app_module_e2de78ebc3afcb1098c326d9d0013153">6f0ffcebc3afcb1098c326d9d0013148</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 18:43:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

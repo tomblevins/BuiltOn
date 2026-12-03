@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="d30dfce7c3afcb1098c326d9d00131cc" label="SN to Partner" max_length="40" name="x_snc_built_on_s_0_sn_to_partner" type="collection">
+        <element dependent="partner" dependent_on_field="partner" label="Solution" max_length="32" name="solution" reference="x_snc_built_on_s_0_solutions" type="reference" use_dependent_field="true"/>
+        <element label="Partner" max_length="32" name="partner" reference="core_company" type="reference"/>
+        <element label="Opty#" max_length="40" name="opty" type="string"/>
+        <element label="Target / Won / Lost Qtr" max_length="32" name="target_won_qtr" reference="x_snc_built_on_s_0_fiscal_quarters" type="reference"/>
+        <element label="Renewal ACV" max_length="20" name="renewal_acv" type="currency"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element label="Work Notes" max_length="4000" name="work_notes" type="journal_input"/>
+        <element choice="3" label="Stage" max_length="40" name="stage" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Closed Won" sequence="2" value="closed"/>
+                <element inactive_on_update="false" label="Closed Lost" sequence="3" value="lost"/>
+                <element inactive_on_update="false" label="Expect" sequence="1" value="expect"/>
+                <element inactive_on_update="false" label="Upside" sequence="0" value="upside"/>
+            </choice>
+        </element>
+        <element label="Number" max_length="40" name="numbe0" type="string"/>
+        <element label="NNACV" max_length="40" name="nnacv" type="currency"/>
+        <index name="index">
+            <element name="partner"/>
+        </index>
+        <index name="index2">
+            <element name="solution"/>
+        </index>
+        <index name="index3">
+            <element name="target_won_qtr"/>
+        </index>
+    </element>
+</database>

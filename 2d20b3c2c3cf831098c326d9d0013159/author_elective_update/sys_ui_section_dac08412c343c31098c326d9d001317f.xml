@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Description" section_id="dac08412c343c31098c326d9d001317f" sys_domain="global" table="x_snc_built_on_s_0_solutions" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 18:13:20</sys_created_on>
+            <sys_id>7eecdc52c307c31098c326d9d0013135</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Description" display_value="Description" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">dac08412c343c31098c326d9d001317f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 18:13:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>business_case</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 18:13:20</sys_created_on>
+            <sys_id>faecdc52c307c31098c326d9d0013136</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Description" display_value="Description" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">dac08412c343c31098c326d9d001317f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 18:13:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_strategy_explained</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 18:13:20</sys_created_on>
+            <sys_id>7aecdc52c307c31098c326d9d0013137</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Description" display_value="Description" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">dac08412c343c31098c326d9d001317f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 18:13:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Description</caption>
+            <header>false</header>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:10:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dac08412c343c31098c326d9d001317f</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>x_snc_built_on_s_0_solutions</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_ui_section_dac08412c343c31098c326d9d001317f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 17:32:05</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>sys_ui_section_dac08412c343c31098c326d9d001317f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Description" section_id="dac08412c343c31098c326d9d001317f" sys_domain="global" table="x_snc_built_on_s_0_solutions" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>description</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-02 18:13:20</sys_created_on><sys_id>7eecdc52c307c31098c326d9d0013135</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Description" display_value="Description" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">dac08412c343c31098c326d9d001317f</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-02 18:13:20</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>business_case</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-02 18:13:20</sys_created_on><sys_id>faecdc52c307c31098c326d9d0013136</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Description" display_value="Description" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">dac08412c343c31098c326d9d001317f</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-02 18:13:20</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>ai_strategy_explained</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-02 18:13:20</sys_created_on><sys_id>7aecdc52c307c31098c326d9d0013137</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Description" display_value="Description" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">dac08412c343c31098c326d9d001317f</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-02 18:13:20</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Description</caption><header>false</header><name>x_snc_built_on_s_0_solutions</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-02 16:10:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>dac08412c343c31098c326d9d001317f</sys_id><sys_mod_count>1</sys_mod_count><sys_name>x_snc_built_on_s_0_solutions</sys_name><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>sys_ui_section_dac08412c343c31098c326d9d001317f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-02 17:32:05</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-2053103759</payload_hash>
+        <record_name>Solutions</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-02 18:13:21</sys_created_on>
+        <sys_id>47ecdc52c307c31098c326d9d001313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a06353564e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-02 18:13:21</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>c7ecdc527d07c310b50f8f38c9443b3a</update_guid>
+        <update_guid_history>c7ecdc527d07c310b50f8f38c9443b3a:-2053103759,86dc5c526d07c310b7973d2f5991a735:172787958,a9935852ffc3c310142f93e26d68896f:-2053103759,d373545233c3c3108fc8b12c1f9fd8b3:-1954968238,98d0c4125c43c310484263f645e18684:1588675474</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-02 18:18:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>7fe38da3f5044b6098df03149cd12b90</sys_id>
+        <sys_metadata>dac08412c343c31098c326d9d001317f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Description</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent display_value="Solutions">88633b0ac3cf831098c326d9d0013147</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_ui_section_dac08412c343c31098c326d9d001317f</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_dac08412c343c31098c326d9d001317f">47ecdc52c307c31098c326d9d001313b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-02 18:18:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

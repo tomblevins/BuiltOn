@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">d35fbd1dc3a78f1098c326d9d001316f</canvas>
+        <component display_value="Filter Group">ba8b5fa922351c2027c524c91a134bf2</component>
+        <component_props>{"groupConfiguration":{"filterId":"group-muh4g3m3","showLabel":true,"label":"Filters","layout":"horizontal","spacing":"s","showSelectedValuesInPill":true,"showBorder":true,"showRoundCorners":false,"bare":false,"showApply":true,"showClear":true,"showReset":false,"combineActions":false,"showSeparator":true,"filterMaxWidth":300,"cascadeScope":"group-muh4g3m3","filters":[{"filterName":"Filter","filterId":"muh4g3m3","dateFilterView":"calendar-reldates","defaultSelectedDateRange":{"range":""},"defaultSelectedItems":[],"filterConfigurations":[],"filterComponentType":"singleselect","updated":"1790350807286","datasource":{"type":"table","payload":{"field":"phase","fieldType":"choice","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"phase","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}}]},{"filterName":"Filter","filterId":"muh4lc16","dateFilterView":"calendar-reldates","defaultSelectedDateRange":{"range":""},"defaultSelectedItems":[],"filterConfigurations":[],"filterComponentType":"singleselect","updated":"1790350764937","datasource":{"type":"table","payload":{"table":"sys_user","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"u_business_developer","table":"core_company","primaryKey":"sys_id"}}]}],"isDashboard":false,"key":1790350807286},"filterConfigurations":"@state.parFilters","isDashboard":true,"filterComponentType":"singleselect","datasource":{"type":"table","payload":{"field":"phase","fieldType":"choice","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"phase","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}}]}</component_props>
+        <h>13</h>
+        <name/>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"Filters"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"Filter"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"Filter"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"calendar-reldates"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"calendar-reldates"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 15:40:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>44765ee9c323431098c326d9d00131aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_44765ee9c323431098c326d9d00131aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-25 15:40:13</sys_updated_on>
+        <visualization/>
+        <w>13</w>
+        <widget_props/>
+        <x>0</x>
+        <y>19</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>par_dashboard_widget_44765ee9c323431098c326d9d00131aa</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">d35fbd1dc3a78f1098c326d9d001316f</canvas><component display_value="Filter Group">ba8b5fa922351c2027c524c91a134bf2</component><component_props>{"groupConfiguration":{"filterId":"group-muh4g3m3","showLabel":true,"label":"Filters","layout":"horizontal","spacing":"s","showSelectedValuesInPill":true,"showBorder":true,"showRoundCorners":false,"bare":false,"showApply":true,"showClear":true,"showReset":false,"combineActions":false,"showSeparator":true,"filterMaxWidth":300,"cascadeScope":"group-muh4g3m3","filters":[{"filterName":"Filter","filterId":"muh4g3m3","dateFilterView":"calendar-reldates","defaultSelectedDateRange":{"range":""},"defaultSelectedItems":[],"filterConfigurations":[],"filterComponentType":"singleselect","updated":"1790350807286","datasource":{"type":"table","payload":{"field":"phase","fieldType":"choice","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"phase","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}}]},{"filterName":"Filter","filterId":"muh4lc16","dateFilterView":"calendar-reldates","defaultSelectedDateRange":{"range":""},"defaultSelectedItems":[],"filterConfigurations":[],"filterComponentType":"singleselect","updated":"1790350764937","datasource":{"type":"table","payload":{"table":"sys_user","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"u_business_developer","table":"core_company","primaryKey":"sys_id"}}]}],"isDashboard":false,"key":1790350807286},"filterConfigurations":"@state.parFilters","isDashboard":true,"filterComponentType":"singleselect","datasource":{"type":"table","payload":{"field":"phase","fieldType":"choice","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"phase","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}}]}</component_props><h>13</h><name/><required_translations>[{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"Filters"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"Filter"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"Filter"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"calendar-reldates"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.44765ee9c323431098c326d9d00131aa","message":"calendar-reldates"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-25 15:40:13</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>44765ee9c323431098c326d9d00131aa</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_44765ee9c323431098c326d9d00131aa</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-25 15:40:13</sys_updated_on><visualization/><w>13</w><widget_props/><x>0</x><y>19</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>330539222</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 15:40:13</sys_created_on>
+        <sys_id>44765ee9c323431098c326d9d00131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0d93969390000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-25 15:40:13</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>04765ee9d22343109b1cc14cda2308ae</update_guid>
+        <update_guid_history>04765ee9d22343109b1cc14cda2308ae:330539222</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">6a769ee9c323431098c326d9d00131e8</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 15:40:24</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>1371470b1a4d46d083f369b665660201</sys_id>
+        <sys_metadata>44765ee9c323431098c326d9d00131aa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_44765ee9c323431098c326d9d00131aa</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_44765ee9c323431098c326d9d00131aa">44765ee9c323431098c326d9d00131af</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-25 15:40:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

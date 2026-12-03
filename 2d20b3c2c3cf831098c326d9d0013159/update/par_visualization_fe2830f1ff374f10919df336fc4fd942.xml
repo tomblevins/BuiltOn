@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="Single score">d24d53f60350de7a652caf3188a46ed2</macroponent>
+        <name>2026 Aligned Count</name>
+        <properties>{"configVersion":"23.0.0-ci-SNAPSHOT","scoreSize":"auto","scoreAlignment":"start","headingPosition":"top","sparklineStyle":"area","scoreIcon":"","iconStyle":"background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":false,"showZero":true,"wrapElements":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"MF Allocations","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_mf_allocations","filterQuery":"allocation_quarter=7dff6aaec3ab471098c326d9d0013129^ORallocation_quarter=88103eaec3ab471098c326d9d00131b8^ORallocation_quarter=bb10beaec3ab471098c326d9d0013127^ORallocation_quarter=e53032eec3ab471098c326d9d00131bd^state=2","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfbWZfYWxsb2NhdGlvbnMxNzkxMjM0MjIwNjgy","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"2026 Aligned","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfbWZfYWxsb2NhdGlvbnMxNzkxMjM0MjIwNjgy","id":"ZEdGaWJHVjRYM051WTE5aWRXbHNkRjl2Ymw5elh6QmZiV1pmWVd4c2IyTmhkR2x2Ym5NeE56a3hNak0wTWpJd05qZ3kxNzkxMjM0MjIxMzE2","aggregateFunction":"SUM","numberFormat":{"customFormat":true,"rounding":"HALF_UP","decimalPrecision":2,"abbreviationEnabled":true,"numberInTooltipsEnabled":true,"thousandSeparatorEnabled":true},"axisId":"primary","aggregateField":"allocation"}],"groupBy":null,"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"d9r4u8q","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"headerColor":{"themeVariable":"--now-color_alert--positive-0","value":"#cadfc0"},"description":""}</properties>
+        <requested_by/>
+        <required_translations>[{"comment":"","message":"MF Allocations","code":"PAR_COMPONENT.fe2830f1ff374f10919df336fc4fd942"},{"comment":"","message":"2026 Aligned","code":"PAR_COMPONENT.fe2830f1ff374f10919df336fc4fd942"},{"comment":"","message":"No data available.","code":"PAR_COMPONENT.fe2830f1ff374f10919df336fc4fd942"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_COMPONENT.fe2830f1ff374f10919df336fc4fd942"}]</required_translations>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-08 13:42:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>fe2830f1ff374f10919df336fc4fd942</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>2026 Aligned Count</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_visualization_fe2830f1ff374f10919df336fc4fd942</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-08 13:42:31</sys_updated_on>
+        <type>single_score</type>
+    </par_visualization>
+</record_update>

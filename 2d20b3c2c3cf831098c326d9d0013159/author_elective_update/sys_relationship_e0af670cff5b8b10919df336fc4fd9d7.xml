@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_relationship">
+    <sys_relationship action="DELETE">
+        <advanced>false</advanced>
+        <apply_to/>
+        <basic_apply_to>core_company</basic_apply_to>
+        <basic_query_from>x_snc_built_on_s_0_solutions</basic_query_from>
+        <insert_callback/>
+        <name>Solution to Adoption</name>
+        <query_from/>
+        <query_with><![CDATA[current.addQuery('partner', parent.sys_id);]]></query_with>
+        <reference_field>partner</reference_field>
+        <related_list/>
+        <simple_reference>true</simple_reference>
+        <sys_class_name>sys_relationship</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-08 20:03:53</sys_created_on>
+        <sys_id>e0af670cff5b8b10919df336fc4fd9d7</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Solution to Adoption</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_relationship_e0af670cff5b8b10919df336fc4fd9d7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-08 20:19:46</sys_updated_on>
+    </sys_relationship>
+    <sys_translated_text action="DELETE" query="documentkey=e0af670cff5b8b10919df336fc4fd9d7"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>sys_relationship_e0af670cff5b8b10919df336fc4fd9d7</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_relationship"&gt;&lt;sys_relationship action="INSERT_OR_UPDATE"&gt;&lt;advanced&gt;false&lt;/advanced&gt;&lt;apply_to/&gt;&lt;basic_apply_to&gt;core_company&lt;/basic_apply_to&gt;&lt;basic_query_from&gt;x_snc_built_on_s_0_solutions&lt;/basic_query_from&gt;&lt;insert_callback/&gt;&lt;name&gt;Solution to Adoption&lt;/name&gt;&lt;query_from/&gt;&lt;query_with&gt;&lt;![CDATA[current.addQuery('partner', parent.sys_id);]]&gt;&lt;/query_with&gt;&lt;reference_field&gt;partner&lt;/reference_field&gt;&lt;related_list/&gt;&lt;simple_reference&gt;true&lt;/simple_reference&gt;&lt;sys_class_name&gt;sys_relationship&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-09-08 20:03:53&lt;/sys_created_on&gt;&lt;sys_id&gt;e0af670cff5b8b10919df336fc4fd9d7&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Solution to Adoption&lt;/sys_name&gt;&lt;sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Built On Solutions"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_relationship_e0af670cff5b8b10919df336fc4fd9d7&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-09-08 20:19:46&lt;/sys_updated_on&gt;&lt;/sys_relationship&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=e0af670cff5b8b10919df336fc4fd9d7"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1114022854</payload_hash>
+        <record_name>Solution to Adoption</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-08 20:19:46</sys_created_on>
+        <sys_id>29633fc0ff9b8b10919df336fc4fd9ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a082ad3e900000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-08 20:19:46</sys_updated_on>
+        <type>Relationship</type>
+        <update_guid>29633fc0e59b8b102c14c87c204436eb</update_guid>
+        <update_guid_history>29633fc0e59b8b102c14c87c204436eb:1114022854,0d323340479b8b10bcaea22192bac393:-1218814736,4de033cca75b8b10ff24d019f6b7b382:1114022854,3100f34cf85b8b10c1542ad5b07ae9b3:-651518101,b8cfe70c9f5b8b1010ac3cadacd0e520:-739545588</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-08 20:22:54</sys_created_on>
+        <sys_db_object display_value="" name="sys_relationship">sys_relationship</sys_db_object>
+        <sys_id>13764d5d2d2a4de59558f0755bae0bb1</sys_id>
+        <sys_metadata>e0af670cff5b8b10919df336fc4fd9d7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Solution to Adoption</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent display_value="Company">2fbfca12933203101a23f88d2803d684</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_relationship_e0af670cff5b8b10919df336fc4fd9d7</sys_update_name>
+        <sys_update_version display_value="sys_relationship_e0af670cff5b8b10919df336fc4fd9d7">29633fc0ff9b8b10919df336fc4fd9ec</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-08 20:22:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
