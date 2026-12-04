@@ -4,21 +4,21 @@
         <background_color/>
         <dashboard display_value="Built On Central Command">edb86d66ffc34710919df336fc4fd933</dashboard>
         <name>Active Solutions by BD</name>
-        <order>3</order>
+        <order>4</order>
         <sys_class_name>par_dashboard_tab</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-09-03 18:23:06</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fbb8ed66ffc34710919df336fc4fd906</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name>Active Solutions by BD</sys_name>
         <sys_overrides/>
         <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
         <sys_policy/>
         <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
         <sys_update_name>par_dashboard_tab_fbb8ed66ffc34710919df336fc4fd906</sys_update_name>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-10-14 19:05:38</sys_updated_on>
+        <sys_updated_by>bob.growdon</sys_updated_by>
+        <sys_updated_on>2026-12-02 17:54:55</sys_updated_on>
     </par_dashboard_tab>
 </record_update>
