@@ -38,7 +38,7 @@
         </element>
         <element label="GTM Plan Notes" max_length="1000" name="gtm_plan_notes" type="string"/>
         <element label="com/finder Published Date" max_length="40" name="com_finder_published_date" type="glide_date"/>
-        <element label="Parent Use Case" max_length="32" name="parent_use_case" reference="x_snc_built_on_s_0_use_cases" reference_qual="is_parent=true" reference_qual_condition="is_parent=true" type="reference"/>
+        <element label="Parent Use Case" max_length="32" name="parent_use_case" reference="x_snc_built_on_s_0_use_cases" reference_qual="is_parent=true^EQ" reference_qual_condition="is_parent=true^EQ" type="reference"/>
         <element choice="1" label="Implementation Approach" max_length="40" name="implementation_approach" type="choice">
             <choice>
                 <element inactive_on_update="false" label="With Third Party" sequence="2" value="2"/>
