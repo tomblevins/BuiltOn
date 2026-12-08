@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="System Import Sets">import_sets</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Import Scored Solutions</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_snc_built_on_s_0_import_scored_solutions</name>
+        <order>1100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 18:45:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>89638817ffb45f10919df336fc4fd96c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Import XLX - Scored Solutions</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_app_module_89638817ffb45f10919df336fc4fd96c</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 19:38:27</sys_updated_on>
+        <timeline_page/>
+        <title>Import XLX - Scored Solutions</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>sys_app_module_89638817ffb45f10919df336fc4fd96c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="System Import Sets">import_sets</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Import Scored Solutions</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_snc_built_on_s_0_import_scored_solutions</name><order>1100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>tom.blevins</sys_created_by><sys_created_on>2026-12-01 18:45:37</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>89638817ffb45f10919df336fc4fd96c</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Import XLX - Scored Solutions</sys_name><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>sys_app_module_89638817ffb45f10919df336fc4fd96c</sys_update_name><sys_updated_by>tom.blevins</sys_updated_by><sys_updated_on>2026-12-01 19:38:27</sys_updated_on><timeline_page/><title>Import XLX - Scored Solutions</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1559658069</payload_hash>
+        <record_name>Import XLX - Scored Solutions</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 19:38:27</sys_created_on>
+        <sys_id>037f88d3ff385f10919df336fc4fd9cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2331d99e10000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 19:38:27</sys_updated_on>
+        <type>Module</type>
+        <update_guid>8f7f88d33d385f1038bb39aead24d6c9</update_guid>
+        <update_guid_history>8f7f88d33d385f1038bb39aead24d6c9:-1559658069,596388171db45f102912262d4cf0ea72:135715465</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Import XLX - Scored Solutions">613a4811c3c19b1098c326d9d001319b</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 00:23:16</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>0cef22ebb52043e98bec86d7c44211d1</sys_id>
+        <sys_metadata>89638817ffb45f10919df336fc4fd96c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Import XLX - Scored Solutions</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_app_module_89638817ffb45f10919df336fc4fd96c</sys_update_name>
+        <sys_update_version display_value="sys_app_module_89638817ffb45f10919df336fc4fd96c">037f88d3ff385f10919df336fc4fd9cb</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 00:23:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

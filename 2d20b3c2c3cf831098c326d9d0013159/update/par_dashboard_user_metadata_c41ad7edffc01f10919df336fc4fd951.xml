@@ -6,7 +6,7 @@
         <created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user>
         <created_on>2026-10-20 17:07:03</created_on>
         <dashboard display_value="Built On Adoption Central">001ad7edffc01f10919df336fc4fd94a</dashboard>
-        <edit_locked/>
+        <edit_locked>{"sysId":"ad9b6c1ec347c31098c326d9d0013174","name":"Bob Growdon","lockedOn":"1796410702303"}</edit_locked>
         <enable_data_cache>false</enable_data_cache>
         <include_custom_insights>true</include_custom_insights>
         <include_insight_sentiment>false</include_insight_sentiment>
@@ -21,7 +21,7 @@
         <include_trends>true</include_trends>
         <include_widget_notification>true</include_widget_notification>
         <last_deactivated_on/>
-        <last_updated_on>2026-10-28 13:48:30</last_updated_on>
+        <last_updated_on>2026-12-04 18:52:43</last_updated_on>
         <po_project_id_list>[]</po_project_id_list>
         <refresh_information>false</refresh_information>
         <refresh_interval>-1</refresh_interval>
@@ -36,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c41ad7edffc01f10919df336fc4fd951</sys_id>
-        <sys_mod_count>58</sys_mod_count>
+        <sys_mod_count>83</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -44,8 +44,8 @@
         <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
         <sys_update_name>par_dashboard_user_metadata_c41ad7edffc01f10919df336fc4fd951</sys_update_name>
         <sys_updated_by>bob.growdon</sys_updated_by>
-        <sys_updated_on>2026-11-13 20:02:02</sys_updated_on>
-        <updated_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</updated_by_user>
+        <sys_updated_on>2026-12-04 18:58:22</sys_updated_on>
+        <updated_by_user display_value="Bob Growdon">ad9b6c1ec347c31098c326d9d0013174</updated_by_user>
         <use_custom_tab_colors>false</use_custom_tab_colors>
         <widgets_margin>$now-global-space--sm</widgets_margin>
     </par_dashboard_user_metadata>

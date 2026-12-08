@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>labelCacheCleanUpExecuted=true</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>maint__manually_update_scores</internal_name>
+        <label_cache>[{"name":"subflow.solution","label":"Input➛Solution","reference":"x_snc_built_on_s_0_solutions","reference_display":"Solutions","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":[{"label":null,"value":null,"order":0}],"usedInstances":{"e3e41bdd-2f7a-46b8-ac56-e9aff03b15b1":["record"]},"attributes":{"sourceId":"","uiTypeLabel":"Reference","sourceUiUniqueId":"","sourceType":"","uiUniqueId":"5b03dfb5-49d9-43cf-9ebd-44dc1e42e101"}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>MAINT - Manually Update Scores</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 15:26:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e7e893d5ff8d5b10919df336fc4fd97e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>MAINT - Manually Update Scores</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_hub_flow_e7e893d5ff8d5b10919df336fc4fd97e</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 15:36:13</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>3c2b5fd9ff8d5b10919df336fc4fd9fd</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_variable_value action="delete_multiple" query="document_key=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=e7e893d5ff8d5b10919df336fc4fd97e^sys_idNOT IN2fe893d5ff8d5b10919df336fc4fd980"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>e7e893d5ff8d5b10919df336fc4fd97e</id>
+        <name>MAINT - Manually Update Scores</name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 15:26:25</sys_created_on>
+        <sys_id>2fe893d5ff8d5b10919df336fc4fd980</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 15:26:25</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=2fe893d5ff8d5b10919df336fc4fd980"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=e7e893d5ff8d5b10919df336fc4fd97e^sys_idNOT INec3957d5ff8d5b10919df336fc4fd947"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=5b03dfb5-49d9-43cf-9ebd-44dc1e42e101</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_snc_built_on_s_0_solutions</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>solution</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Solution</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="MAINT - Manually Update Scores">e7e893d5ff8d5b10919df336fc4fd97e</model>
+        <model_id>e7e893d5ff8d5b10919df336fc4fd97e</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_e7e893d5ff8d5b10919df336fc4fd97e</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_built_on_s_0_solutions">x_snc_built_on_s_0_solutions</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 15:27:35</sys_created_on>
+        <sys_id>ec3957d5ff8d5b10919df336fc4fd947</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 15:27:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ec3957d5ff8d5b10919df336fc4fd947"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=e7e893d5ff8d5b10919df336fc4fd97e^sys_idNOT IN2ffa5319ff8d5b10919df336fc4fd972"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="MAINT - Manually Update Scores">e7e893d5ff8d5b10919df336fc4fd97e</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 15:35:26</sys_created_on>
+        <sys_id>2ffa5319ff8d5b10919df336fc4fd972</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 15:36:03</sys_updated_on>
+        <ui_id>e3e41bdd-2f7a-46b8-ac56-e9aff03b15b1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxthxGtq8jYbAoGuhKXnpipGt60Qgy54k52Mh/31Xtuy4aRdS6MMK89v9ks45ugc/7wlnZEJGwILwJhynURhFwyAYXo/CZBwl4ZBFFCAkHpE0B+xUkBaKYbymorKJ/V5XSSaKja8LURleyMMBy4zrUtDdwnVhJl1xwRRIMnl+8UhJFR5oQJHJ/qR0KSJBExDY+thCOoVodqWNWZFWOUgT8zZ55yanrjL4PsUKDlk4YeAR2BqQDBBIRoUGj+RUMmoKtSMToypMKKDsQYpd17Hi0jREc7rV/DfePApsXwbILHUidGHsBGrS2ZQaOseTU1OpTq+Cp6AbTRhktBLmtp9rGh5Kq3kzYmgi2ml8jFzeN4qQ7oDee1QaQUBpeVrkDa1svio2jy3IGZe1JI6iKFIquogao3hSGQtnT0BArXFOy5LLZVyqYs3rYYSS+0uBgW/XBO/UfCl9mlrcPqpK/Rnmp3V6QRW3JH7gMTh88Ije6VtBtT5SQQ3jX5VF0hBzFOJahVqCuN4EO5wqXppveNUaHPCD53Y+GJ7dMDguVL3qurfzmxVH2iXFZ9S4a/CzCoKIRcHbvT/T+TE/XIC29cOMg2D6HfjODwZyhGggbui8tsSTKw4Wrti54tNsEY6D+vtvjn/XHMnVuXVLb47b1TvzaJBtrGUaJxUX9uZYx0Hc/h30W5PMe6WPueICmK0rnurnfx92a4zT3F1/dnDfFJwhrj7ND9dfyQmOxpe3wt8M8PIHOkrPZRMJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2ffa5319ff8d5b10919df336fc4fd972"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>solution</element>
+        <help/>
+        <hint/>
+        <label>Solution</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e7e893d5ff8d5b10919df336fc4fd97e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 15:27:36</sys_created_on>
+        <sys_id>34395fd5ff8d5b10919df336fc4fd9f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 15:27:36</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=e7e893d5ff8d5b10919df336fc4fd97e"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=e7e893d5ff8d5b10919df336fc4fd97e"/>
+</record_update>

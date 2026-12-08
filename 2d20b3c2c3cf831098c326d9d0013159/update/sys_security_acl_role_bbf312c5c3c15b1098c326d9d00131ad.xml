@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-07 15:46:45</sys_created_on>
+        <sys_id>bbf312c5c3c15b1098c326d9d00131ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_built_on_s_0_score_history.x_snc_built_on_s_0.score_history_user</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_security_acl display_value="x_snc_built_on_s_0_score_history">ebf312c5c3c15b1098c326d9d001319e</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_bbf312c5c3c15b1098c326d9d00131ad</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-07 15:46:45</sys_updated_on>
+        <sys_user_role display_value="x_snc_built_on_s_0.score_history_user" name="x_snc_built_on_s_0.score_history_user">53f35e85c3c15b1098c326d9d00131dc</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
