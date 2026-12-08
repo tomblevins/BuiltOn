@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_index">
+    <sys_index action="INSERT_OR_UPDATE">
+        <access_method/>
+        <col_name_string>row_type,category,active</col_name_string>
+        <index_col_name>386b250cac174acaac8c27979c495d98,956eca3daaab4f42822a3168c5ab4679,f619f7f0b306438c956e47374d5488c3<sys_dictionary element="row_type" name="x_snc_built_on_s_0_ws_rule">386b250cac174acaac8c27979c495d98</sys_dictionary>
+            <sys_dictionary element="category" name="x_snc_built_on_s_0_ws_rule">956eca3daaab4f42822a3168c5ab4679</sys_dictionary>
+            <sys_dictionary element="active" name="x_snc_built_on_s_0_ws_rule">f619f7f0b306438c956e47374d5488c3</sys_dictionary>
+        </index_col_name>
+        <logical_table_name>x_snc_built_on_s_0_ws_rule</logical_table_name>
+        <sys_class_name>sys_index</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:05:56</sys_created_on>
+        <sys_id>fbebbee21efd414c9f3addf5c1a15e62</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_built_on_s_0_ws_rule</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_index_x_snc_built_on_s_0_ws_rule_row_type_category_active</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:05:56</sys_updated_on>
+        <table/>
+        <unique_index>false</unique_index>
+    </sys_index>
+</record_update>

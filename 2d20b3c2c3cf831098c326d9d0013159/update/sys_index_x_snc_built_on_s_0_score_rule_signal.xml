@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_index">
+    <sys_index action="INSERT_OR_UPDATE">
+        <access_method/>
+        <col_name_string>signal</col_name_string>
+        <index_col_name element="signal" name="x_snc_built_on_s_0_score_rule">09f43a8e512a4d0c9bf3fef5312330ce<sys_dictionary element="signal" name="x_snc_built_on_s_0_score_rule">09f43a8e512a4d0c9bf3fef5312330ce</sys_dictionary>
+        </index_col_name>
+        <logical_table_name>x_snc_built_on_s_0_score_rule</logical_table_name>
+        <sys_class_name>sys_index</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:00:15</sys_created_on>
+        <sys_id>c4aeec6419b84d5ea190a208398ea1be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_built_on_s_0_score_rule</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_index_x_snc_built_on_s_0_score_rule_signal</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:00:15</sys_updated_on>
+        <table/>
+        <unique_index>false</unique_index>
+    </sys_index>
+</record_update>

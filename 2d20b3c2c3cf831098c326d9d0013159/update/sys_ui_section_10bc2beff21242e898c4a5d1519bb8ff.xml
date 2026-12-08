@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Whitespace Scoring Rule" section_id="10bc2beff21242e898c4a5d1519bb8ff" sys_domain="global" table="x_snc_built_on_s_0_ws_rule" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>673ba8468c1b4d8595bdbda71cc25ebb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>label</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>34f09716a6634024b919a03063fde7c4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>row_type</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>2283fee75a93412b8b39069e46212d63</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>category</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>46feef28e2ff4826bfe6c7bbb1ee55ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>rule</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>709b5d0e9d4c460e88a6d75af1387f28</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>signal</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>31b0a38cde6f484daddfd50858e4da4b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>signal_value_name</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>e34c0d9c762744ac84ac194e2d8dd9d0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>4325f9de2d654f60aafde8a700398f6f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>889c0a3fcf4d406fb902bfbf355a6d0e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>scoring_version</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>a7b2c1c1d32e446090d929e2bca10e69</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>weight</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>9c462783afad4cd3940caa973d50fe7a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>threshold_min</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>3a566770764f4759835c6ff8a405f944</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>threshold_max</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>f44605cef6cd4a8c84a4e037f8c7f555</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>band</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>38573a9790154cdc913eaf83e6660474</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>a1b876b2754140a8b0674744e22ef127</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>notes</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:08:39</sys_created_on>
+            <sys_id>1adc866874894a0c81a4d46ea4060d6e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Whitespace Scoring Rule" display_value="Whitespace Scoring Rule" name="x_snc_built_on_s_0_ws_rule" sys_domain="global" view="Default view">10bc2beff21242e898c4a5d1519bb8ff</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:08:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Whitespace Scoring Rule</caption>
+            <header>false</header>
+            <name>x_snc_built_on_s_0_ws_rule</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 20:05:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>10bc2beff21242e898c4a5d1519bb8ff</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_built_on_s_0_ws_rule</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_ui_section_10bc2beff21242e898c4a5d1519bb8ff</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 20:05:57</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
