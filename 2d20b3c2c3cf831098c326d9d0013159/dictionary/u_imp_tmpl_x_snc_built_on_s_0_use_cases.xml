@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2b837aebffec1310919df336fc4fd95d" extends="sys_import_set_row" label="Imp Tmpl X Snc Built On S 0 Use Cases" max_length="40" name="u_imp_tmpl_x_snc_built_on_s_0_use_cases" type="collection">
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Name" label="Name" max_length="1000" name="u_name" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Reasoning" label="Reasoning" max_length="5000" name="u_reasoning" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Is Parent" label="Is Parent" max_length="40" name="u_is_parent" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Parent Use Case" label="Parent Use Case" max_length="32" name="u_parent_use_case" type="string"/>
-        <element attributes="import_attribute_name=TAM Score" label="TAM Score" max_length="40" name="u_tam_score" type="integer"/>
-    </element>
-</database>

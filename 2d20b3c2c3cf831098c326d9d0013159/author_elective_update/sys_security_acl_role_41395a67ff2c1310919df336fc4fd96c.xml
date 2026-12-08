@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-11-20 14:02:56</sys_created_on>
+        <sys_id>41395a67ff2c1310919df336fc4fd96c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_built_on_s_0_use_cases.x_snc_built_on_s_0.use_cases_user</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_security_acl display_value="x_snc_built_on_s_0_use_cases">85395a67ff2c1310919df336fc4fd92b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_41395a67ff2c1310919df336fc4fd96c</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:02:56</sys_updated_on>
+        <sys_user_role display_value="x_snc_built_on_s_0.use_cases_user" name="x_snc_built_on_s_0.use_cases_user">1c395a27ff2c1310919df336fc4fd914</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>sys_security_acl_role_41395a67ff2c1310919df336fc4fd96c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>tom.blevins</sys_created_by><sys_created_on>2026-11-20 14:02:56</sys_created_on><sys_id>41395a67ff2c1310919df336fc4fd96c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_built_on_s_0_use_cases.x_snc_built_on_s_0.use_cases_user</sys_name><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_security_acl display_value="x_snc_built_on_s_0_use_cases">85395a67ff2c1310919df336fc4fd92b</sys_security_acl><sys_update_name>sys_security_acl_role_41395a67ff2c1310919df336fc4fd96c</sys_update_name><sys_updated_by>tom.blevins</sys_updated_by><sys_updated_on>2026-11-20 14:02:56</sys_updated_on><sys_user_role display_value="x_snc_built_on_s_0.use_cases_user" name="x_snc_built_on_s_0.use_cases_user">1c395a27ff2c1310919df336fc4fd914</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1860210850</payload_hash>
+        <record_name>x_snc_built_on_s_0_use_cases.x_snc_built_on_s_0.use_cases_user</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-11-20 14:02:56</sys_created_on>
+        <sys_id>4d395a67ff2c1310919df336fc4fd987</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1f94477b00000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:02:56</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>0d395a67aa2c131016323ce14b7f7186</update_guid>
+        <update_guid_history>0d395a67aa2c131016323ce14b7f7186:-1860210850</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_built_on_s_0_use_cases.x_snc_built_on_s_0.use_cases_user">aa102281c3455b1098c326d9d00131b7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-07 16:39:39</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>30455e26a553497cbd06496780573e90</sys_id>
+        <sys_metadata>41395a67ff2c1310919df336fc4fd96c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_built_on_s_0_use_cases.x_snc_built_on_s_0.use_cases_user</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent display_value="x_snc_built_on_s_0_use_cases">85395a67ff2c1310919df336fc4fd92b</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_41395a67ff2c1310919df336fc4fd96c</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_41395a67ff2c1310919df336fc4fd96c">4d395a67ff2c1310919df336fc4fd987</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-07 16:39:39</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_transform_map">
+    <sys_transform_map action="DELETE">
+        <active>true</active>
+        <copy_empty_fields>false</copy_empty_fields>
+        <create_new_record_on_empty_coalesce_fields>false</create_new_record_on_empty_coalesce_fields>
+        <enforce_mandatory_fields>No</enforce_mandatory_fields>
+        <name>Use Case Import</name>
+        <order>100</order>
+        <run_business_rules>true</run_business_rules>
+        <run_script>false</run_script>
+        <script><![CDATA[(function transformRow(source, target, map, log, isUpdate) {
+
+	// Add your code here
+
+})(source, target, map, log, action==="update");]]></script>
+        <source_table>u_imp_tmpl_x_snc_built_on_s_0_use_cases</source_table>
+        <sys_class_name>sys_transform_map</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-11-20 16:03:33</sys_created_on>
+        <sys_id>1ca4f2afffec1310919df336fc4fd9cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Use Case Import</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_transform_map_1ca4f2afffec1310919df336fc4fd9cd</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-11-20 16:03:33</sys_updated_on>
+        <target_table>x_snc_built_on_s_0_use_cases</target_table>
+    </sys_transform_map>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <name>sys_transform_map_1ca4f2afffec1310919df336fc4fd9cd</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_map"&gt;&lt;sys_transform_map action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;copy_empty_fields&gt;false&lt;/copy_empty_fields&gt;&lt;create_new_record_on_empty_coalesce_fields&gt;false&lt;/create_new_record_on_empty_coalesce_fields&gt;&lt;enforce_mandatory_fields&gt;No&lt;/enforce_mandatory_fields&gt;&lt;name&gt;Use Case Import&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;run_business_rules&gt;true&lt;/run_business_rules&gt;&lt;run_script&gt;false&lt;/run_script&gt;&lt;script&gt;&lt;![CDATA[(function transformRow(source, target, map, log, isUpdate) {
+
+	// Add your code here
+
+})(source, target, map, log, action==="update");]]&gt;&lt;/script&gt;&lt;source_table&gt;u_imp_tmpl_x_snc_built_on_s_0_use_cases&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_map&lt;/sys_class_name&gt;&lt;sys_created_by&gt;tom.blevins&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-20 16:03:33&lt;/sys_created_on&gt;&lt;sys_id&gt;1ca4f2afffec1310919df336fc4fd9cd&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Use Case Import&lt;/sys_name&gt;&lt;sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Built On Solutions"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_map_1ca4f2afffec1310919df336fc4fd9cd&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;tom.blevins&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-20 16:03:33&lt;/sys_updated_on&gt;&lt;target_table&gt;x_snc_built_on_s_0_use_cases&lt;/target_table&gt;&lt;/sys_transform_map&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>418681902</payload_hash>
+        <record_name>Use Case Import</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-11-20 16:03:33</sys_created_on>
+        <sys_id>c4d4f6afffec1310919df336fc4fd9d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1f9b2e7170000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-11-20 16:03:33</sys_updated_on>
+        <type>Table Transform Map</type>
+        <update_guid>84d4f6afa9ec13100951396ba2ec8acf</update_guid>
+        <update_guid_history>84d4f6afa9ec13100951396ba2ec8acf:418681902</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 00:24:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_transform_map">sys_transform_map</sys_db_object>
+        <sys_id>003c29c598ca40ec8fdea803671dad10</sys_id>
+        <sys_metadata>1ca4f2afffec1310919df336fc4fd9cd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Use Case Import</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_transform_map_1ca4f2afffec1310919df336fc4fd9cd</sys_update_name>
+        <sys_update_version display_value="sys_transform_map_1ca4f2afffec1310919df336fc4fd9cd">c4d4f6afffec1310919df336fc4fd9d0</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 00:24:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

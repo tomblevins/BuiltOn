@@ -3,290 +3,290 @@
         <sys_ui_annotation action="INSERT_OR_UPDATE">
             <is_plain_text>false</is_plain_text>
             <name/>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>d1bcac6fc3bc1f1098c326d9d0013181</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>08475f51c38ddb1098c326d9d00131c1</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
-            <text>Nomination Details</text>
-            <type display_value="Info Box Red">823f88a80f930000b12e6903cfe01209</type>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
+            <text>Demographics</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
         </sys_ui_annotation>
         <sys_ui_annotation action="INSERT_OR_UPDATE">
             <is_plain_text>false</is_plain_text>
             <name/>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>ddbcac6fc3bc1f1098c326d9d001317f</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>0c475f51c38ddb1098c326d9d00131c2</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
-            <text>Demographics</text>
-            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
+            <text>Nomination Details</text>
+            <type display_value="Info Box Red">823f88a80f930000b12e6903cfe01209</type>
         </sys_ui_annotation>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>ddbcac6fc3bc1f1098c326d9d001317f</element>
+            <element>08475f51c38ddb1098c326d9d00131c1</element>
             <position>0</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>95bcac6fc3bc1f1098c326d9d001319d</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>50475391c38ddb1098c326d9d0013117</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type>annotation</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>parent_use_case</element>
             <position>1</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>1dbcac6fc3bc1f1098c326d9d001319e</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>54475391c38ddb1098c326d9d0013118</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>child_use_case</element>
             <position>2</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>d5bcac6fc3bc1f1098c326d9d001319f</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>10475391c38ddb1098c326d9d0013119</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>primary_geo</element>
+            <element>solution_quadrant</element>
             <position>3</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>91bcac6fc3bc1f1098c326d9d00131a0</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>d8475391c38ddb1098c326d9d0013119</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>industry</element>
             <position>4</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>5dbcac6fc3bc1f1098c326d9d00131a0</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>94475391c38ddb1098c326d9d001311a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>sp_environment</element>
             <position>5</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>19bcac6fc3bc1f1098c326d9d00131a1</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>50475391c38ddb1098c326d9d001311b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>products</element>
             <position>6</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>d1bcac6fc3bc1f1098c326d9d00131a2</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>1c475391c38ddb1098c326d9d001311b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
             <position>7</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>9dbcac6fc3bc1f1098c326d9d00131a2</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>d4475391c38ddb1098c326d9d001311c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>d1bcac6fc3bc1f1098c326d9d0013181</element>
+            <element>0c475f51c38ddb1098c326d9d00131c2</element>
             <position>8</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>59bcac6fc3bc1f1098c326d9d00131a3</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>90475391c38ddb1098c326d9d001311d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type>annotation</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>maturity</element>
             <position>9</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>15bcac6fc3bc1f1098c326d9d00131a4</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>5c475391c38ddb1098c326d9d001311d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>existing_customers</element>
             <position>10</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>ddbcac6fc3bc1f1098c326d9d00131a4</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>18475391c38ddb1098c326d9d001311e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>partner_pipeline</element>
             <position>11</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>99bcac6fc3bc1f1098c326d9d00131a5</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>d0475391c38ddb1098c326d9d001311f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>corp_priority_big_bet</element>
             <position>12</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>55bcac6fc3bc1f1098c326d9d00131a6</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>9c475391c38ddb1098c326d9d001311f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>business_p_l_owner_sponsorship</element>
             <position>13</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>11bcac6fc3bc1f1098c326d9d00131a7</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>58475391c38ddb1098c326d9d0013120</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>gtm_exec_sponsorship</element>
             <position>14</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>d9bcac6fc3bc1f1098c326d9d00131a7</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:05</sys_created_on>
+            <sys_id>14475391c38ddb1098c326d9d0013121</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
             <position>15</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>95bcac6fc3bc1f1098c326d9d00131a8</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:06</sys_created_on>
+            <sys_id>dc475391c38ddb1098c326d9d0013121</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:06</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>description</element>
             <position>16</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>51bcac6fc3bc1f1098c326d9d00131a9</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:06</sys_created_on>
+            <sys_id>98475391c38ddb1098c326d9d0013122</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>business_case</element>
             <position>17</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>1dbcac6fc3bc1f1098c326d9d00131a9</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:06</sys_created_on>
+            <sys_id>1c475391c38ddb1098c326d9d001312f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>value_proposition</element>
             <position>18</position>
-            <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:36</sys_created_on>
-            <sys_id>d5bcac6fc3bc1f1098c326d9d00131aa</sys_id>
+            <sys_created_by>bob.growdon</sys_created_by>
+            <sys_created_on>2026-12-08 15:19:06</sys_created_on>
+            <sys_id>d4475391c38ddb1098c326d9d0013130</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Overview" display_value="Solution Overview" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">aec3b74ac3cf831098c326d9d00131f9</sys_ui_section>
-            <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:36</sys_updated_on>
+            <sys_updated_by>bob.growdon</sys_updated_by>
+            <sys_updated_on>2026-12-08 15:19:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

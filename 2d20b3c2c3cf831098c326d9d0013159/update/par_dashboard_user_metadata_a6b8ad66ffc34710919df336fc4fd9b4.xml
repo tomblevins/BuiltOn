@@ -21,7 +21,7 @@
         <include_trends>true</include_trends>
         <include_widget_notification>true</include_widget_notification>
         <last_deactivated_on/>
-        <last_updated_on>2026-12-02 17:56:00</last_updated_on>
+        <last_updated_on>2026-12-08 13:04:32</last_updated_on>
         <po_project_id_list>[]</po_project_id_list>
         <refresh_information>false</refresh_information>
         <refresh_interval>-1</refresh_interval>
@@ -36,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>a6b8ad66ffc34710919df336fc4fd9b4</sys_id>
-        <sys_mod_count>452</sys_mod_count>
+        <sys_mod_count>472</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -44,7 +44,7 @@
         <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
         <sys_update_name>par_dashboard_user_metadata_a6b8ad66ffc34710919df336fc4fd9b4</sys_update_name>
         <sys_updated_by>bob.growdon</sys_updated_by>
-        <sys_updated_on>2026-12-02 17:56:09</sys_updated_on>
+        <sys_updated_on>2026-12-08 13:04:34</sys_updated_on>
         <updated_by_user display_value="Bob Growdon">ad9b6c1ec347c31098c326d9d0013174</updated_by_user>
         <use_custom_tab_colors>false</use_custom_tab_colors>
         <widgets_margin>$now-global-space--sm</widgets_margin>
