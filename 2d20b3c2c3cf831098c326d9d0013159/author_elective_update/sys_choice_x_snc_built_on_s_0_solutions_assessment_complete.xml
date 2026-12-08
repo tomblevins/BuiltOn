@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-09-29 14:36:59</sys_created_on>
+            <sys_id>345ea23ec367c71098c326d9d00131cd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>assessment_complete</sys_name>
             <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-09-29 14:37:08</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>f05e2efac367c71098c326d9d0013198</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-10-06 17:10:49</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-09-29 14:36:59</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>574e623ec367c71098c326d9d00131cc</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-10-06 17:10:52</sys_updated_on>

@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-05 17:42:23</sys_created_on>
+            <sys_id>ed9bf97affd09350919df336fc4fd96f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>solution_quadrant</sys_name>
             <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-11-05 17:42:23</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>918bf97affd09350919df336fc4fd96e</sys_id>
             <sys_mod_count>5</sys_mod_count>
             <sys_updated_by>bob.growdon</sys_updated_by>
             <sys_updated_on>2026-11-13 19:34:55</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-11-05 17:42:34</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>6d9bf97affd09350919df336fc4fd9be</sys_id>
             <sys_mod_count>4</sys_mod_count>
             <sys_updated_by>bob.growdon</sys_updated_by>
             <sys_updated_on>2026-11-13 19:34:58</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-11-05 17:42:48</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>04abbd7affd09350919df336fc4fd9c9</sys_id>
             <sys_mod_count>4</sys_mod_count>
             <sys_updated_by>bob.growdon</sys_updated_by>
             <sys_updated_on>2026-11-13 19:35:01</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-11-05 17:43:14</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>39bbb1baffd09350919df336fc4fd97c</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>bob.growdon</sys_updated_by>
             <sys_updated_on>2026-11-13 19:35:03</sys_updated_on>

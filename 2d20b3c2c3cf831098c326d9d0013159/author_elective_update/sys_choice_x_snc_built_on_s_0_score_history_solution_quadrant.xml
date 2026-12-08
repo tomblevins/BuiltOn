@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>tom.blevins</sys_created_by>
             <sys_created_on>2026-12-07 15:57:06</sys_created_on>
+            <sys_id>db56d60dc3c15b1098c326d9d001310e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>solution_quadrant</sys_name>
             <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-12-07 15:57:06</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>d356d60dc3c15b1098c326d9d001310e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
             <sys_updated_on>2026-12-07 15:57:06</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-12-07 15:57:07</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>d356d60dc3c15b1098c326d9d0013111</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
             <sys_updated_on>2026-12-07 15:57:07</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-12-07 15:57:07</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>5b56d60dc3c15b1098c326d9d0013112</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
             <sys_updated_on>2026-12-07 15:57:07</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-12-07 15:57:07</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>df56d60dc3c15b1098c326d9d0013113</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
             <sys_updated_on>2026-12-07 15:57:07</sys_updated_on>

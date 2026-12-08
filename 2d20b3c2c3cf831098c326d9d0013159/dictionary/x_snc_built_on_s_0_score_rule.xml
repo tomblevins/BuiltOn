@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="71895c015c8e4469b4634d9091df19eb" label="Scoring Rules - Solution" name="x_snc_built_on_s_0_score_rule" type="collection">
-        <element choice="1" label="Category" max_length="40" name="category" type="choice">
+        <element label="Signal value name" max_length="100" name="signal_value_name" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Signal" mandatory="true" max_length="255" name="signal" type="string"/>
+        <element label="Band" max_length="80" name="band" type="string"/>
+        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
+        <element choice="3" label="Row type" mandatory="true" max_length="40" name="row_type" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Desirability" sequence="2" value="desirability"/>
-                <element inactive_on_update="false" label="Feasibility" sequence="3" value="feasibility"/>
-                <element inactive_on_update="false" label="Viability" sequence="1" value="viability"/>
+                <element inactive_on_update="false" label="Band" sequence="2" value="band"/>
+                <element inactive_on_update="false" label="Weight" sequence="1" value="weight"/>
             </choice>
         </element>
-        <element label="Signal" mandatory="true" max_length="255" name="signal" type="string"/>
-        <element default="true" label="Active" name="active" type="boolean"/>
         <element display="true" label="Label" mandatory="true" max_length="120" name="label" type="string"/>
         <element choice="1" label="Rule" max_length="40" name="rule" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Boolean is true" sequence="1" value="boolean_is_true"/>
                 <element inactive_on_update="false" label="Numeric band" sequence="3" value="numeric_band"/>
-                <element inactive_on_update="false" label="All fields non-empty" sequence="4" value="all_fields_non_empty"/>
                 <element inactive_on_update="false" label="Value match" sequence="2" value="value_match"/>
+                <element inactive_on_update="false" label="Boolean is true" sequence="1" value="boolean_is_true"/>
+                <element inactive_on_update="false" label="All fields non-empty" sequence="4" value="all_fields_non_empty"/>
             </choice>
         </element>
-        <element label="Threshold min" name="threshold_min" type="decimal"/>
-        <element label="Band" max_length="80" name="band" type="string"/>
-        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
-        <element label="Weight" name="weight" type="integer"/>
-        <element default="1" label="Scoring version" mandatory="true" name="scoring_version" type="integer"/>
-        <element label="Signal value name" max_length="100" name="signal_value_name" type="string"/>
-        <element choice="3" label="Row type" mandatory="true" max_length="40" name="row_type" type="choice">
+        <element label="Weight" max_length="40" name="weight" type="integer"/>
+        <element label="Threshold max" max_length="15" name="threshold_max" type="decimal"/>
+        <element choice="1" label="Category" max_length="40" name="category" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Weight" sequence="1" value="weight"/>
-                <element inactive_on_update="false" label="Band" sequence="2" value="band"/>
+                <element inactive_on_update="false" label="Desirability" sequence="2" value="desirability"/>
+                <element inactive_on_update="false" label="Viability" sequence="1" value="viability"/>
+                <element inactive_on_update="false" label="Feasibility" sequence="3" value="feasibility"/>
             </choice>
         </element>
-        <element label="Threshold max" name="threshold_max" type="decimal"/>
+        <element label="Threshold min" max_length="15" name="threshold_min" type="decimal"/>
+        <element default="1" label="Scoring version" mandatory="true" max_length="40" name="scoring_version" type="integer"/>
         <index name="index">
-            <element name="signal"/>
-        </index>
-        <index name="index2">
             <element name="row_type"/>
             <element name="category"/>
             <element name="active"/>
+        </index>
+        <index name="index2">
+            <element name="signal"/>
         </index>
     </element>
 </database>

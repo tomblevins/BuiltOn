@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-09-29 14:33:26</sys_created_on>
+            <sys_id>b08d66bac367c71098c326d9d00131da</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>launch_pad_status</sys_name>
             <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-09-29 14:33:25</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>8e7d26bac367c71098c326d9d00131b7</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-10-06 17:09:56</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-09-29 14:33:31</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>648d66bac367c71098c326d9d00131cd</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-10-06 17:09:57</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-09-29 14:33:37</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>0e8d267ac367c71098c326d9d001312e</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-10-06 17:10:00</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-09-29 14:33:47</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>f78d66bac367c71098c326d9d00131d0</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-10-06 17:10:02</sys_updated_on>

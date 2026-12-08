@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-09-02 18:07:14</sys_created_on>
+            <sys_id>518b18dec3c3c31098c326d9d00131d7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>oppty_stage</sys_name>
             <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-09-02 18:07:14</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>598b18dec3c3c31098c326d9d00131d6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-02 18:07:14</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-09-02 18:07:14</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>558b18dec3c3c31098c326d9d00131d9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-02 18:07:14</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-09-02 18:07:14</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>e98b18dec3c3c31098c326d9d00131da</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-02 18:07:14</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-09-02 18:07:14</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>618b18dec3c3c31098c326d9d00131dc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-02 18:07:14</sys_updated_on>
@@ -105,6 +110,7 @@
             <sys_created_on>2026-09-02 18:07:14</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>e58b18dec3c3c31098c326d9d00131dd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-02 18:07:14</sys_updated_on>
