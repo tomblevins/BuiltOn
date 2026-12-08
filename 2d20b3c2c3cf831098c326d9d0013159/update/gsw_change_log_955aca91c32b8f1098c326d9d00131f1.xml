@@ -4,7 +4,7 @@
         <changed_by display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</changed_by>
         <content display_value="Setup branding and theming">e96987d97721201022f7f4d2681061e0</content>
         <related_change_log_entry/>
-        <related_task_entry display_value="GSTASK0001001">495aca91c32b8f1098c326d9d00131e6</related_task_entry>
+        <related_task_entry display_value="">495aca91c32b8f1098c326d9d00131e6</related_task_entry>
         <sys_class_name>gsw_change_log</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-09-24 20:08:50</sys_created_on>

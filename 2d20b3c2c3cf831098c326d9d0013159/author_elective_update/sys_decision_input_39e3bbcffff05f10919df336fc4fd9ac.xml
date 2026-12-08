@@ -87,6 +87,7 @@
         <file_path/>
         <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
         <instance_name>builton</instance_name>
+        <merge_base/>
         <name>sys_decision_input_39e3bbcffff05f10919df336fc4fd9ac</name>
         <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_decision_input"&gt;&lt;sys_decision_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes&gt;element_mapping_provider=com.glide.decision_table.data.DecisionTableVariableMapper&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
 

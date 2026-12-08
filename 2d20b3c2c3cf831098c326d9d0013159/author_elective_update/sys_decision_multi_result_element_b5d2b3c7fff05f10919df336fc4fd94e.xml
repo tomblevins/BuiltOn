@@ -87,6 +87,7 @@
         <file_path/>
         <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
         <instance_name>builton</instance_name>
+        <merge_base/>
         <name>sys_decision_multi_result_element_b5d2b3c7fff05f10919df336fc4fd94e</name>
         <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_decision_multi_result_element"&gt;&lt;sys_decision_multi_result_element action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
 

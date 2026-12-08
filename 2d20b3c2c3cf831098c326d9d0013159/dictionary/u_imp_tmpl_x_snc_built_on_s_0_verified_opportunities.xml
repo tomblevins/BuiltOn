@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1bc5b9efc3270f1098c326d9d001316f" extends="sys_import_set_row" label="Imp Tmpl X Snc Built On S 0 Verified Opportunities" max_length="40" name="u_imp_tmpl_x_snc_built_on_s_0_verified_opportunities" type="collection">
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Stage" label="Stage" max_length="40" name="u_stage" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Solution" label="Solution" max_length="32" name="u_solution" type="string"/>
-        <element attributes="import_attribute_name=NNACV" label="NNACV" max_length="38" name="u_nnacv" type="decimal"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Target / Won / Lost Qtr" label="Target / Won / Lost Qtr" max_length="32" name="u_target___won___lost_qtr" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Opty#" label="Opty#" max_length="40" name="u_opty_" type="string"/>
         <element attributes="edge_encryption_enabled=true,import_attribute_name=Partner" label="Partner" max_length="32" name="u_partner" type="string"/>
-        <element attributes="import_attribute_name=Renewal ACV" label="Renewal ACV" max_length="38" name="u_renewal_acv" type="integer"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Number" label="Number" max_length="40" name="u_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Solution" label="Solution" max_length="32" name="u_solution" type="string"/>
         <element attributes="edge_encryption_enabled=true,import_attribute_name=Work Notes" label="Work Notes" max_length="40" name="u_work_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Stage" label="Stage" max_length="40" name="u_stage" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Opty#" label="Opty#" max_length="40" name="u_opty_" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Number" label="Number" max_length="40" name="u_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Target / Won / Lost Qtr" label="Target / Won / Lost Qtr" max_length="32" name="u_target___won___lost_qtr" type="string"/>
+        <element attributes="import_attribute_name=NNACV" label="NNACV" max_length="38" name="u_nnacv" type="decimal"/>
+        <element attributes="import_attribute_name=Renewal ACV" label="Renewal ACV" max_length="38" name="u_renewal_acv" type="integer"/>
     </element>
 </database>

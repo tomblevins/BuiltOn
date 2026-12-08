@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="d96d6e2ac3ab471098c326d9d00131c2" label="Marketing Funds" max_length="40" name="x_snc_built_on_s_0_marketing_funds" type="collection">
-        <element default="javascript:current.getTableName();" dynamic_default_value="b5cb83a85f220100a9ad2572f2b4773c" label="Class" max_length="80" name="sys_class_name" type="sys_class_name" use_dynamic_default="true"/>
-        <element label="Partner" max_length="32" name="partner" reference="core_company" type="reference"/>
+        <element label="NNACV Close Qtr" max_length="32" name="nnacv_close_qtr" reference="x_snc_built_on_s_0_fiscal_quarters" reference_qual="quarterANYTHING^EQ" reference_qual_condition="quarterANYTHING^EQ" type="reference"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
-        <element dependent="partner" dependent_on_field="partner" label="Solution" max_length="32" name="solution" reference="x_snc_built_on_s_0_solutions" type="reference" use_dependent_field="true"/>
-        <element label="Marketing Budget Allocated" max_length="20" name="marketing_budget_allocated" type="currency"/>
+        <element label="Work notes" max_length="4000" name="work_notes" type="journal_input"/>
+        <element label="Partner" max_length="32" name="partner" reference="core_company" type="reference"/>
+        <element label="NNACV" max_length="20" name="nnacv" type="currency"/>
+        <element default="javascript:current.getTableName();" dynamic_default_value="b5cb83a85f220100a9ad2572f2b4773c" label="Class" max_length="80" name="sys_class_name" type="sys_class_name" use_dynamic_default="true"/>
         <element choice="1" label="State" max_length="40" name="state" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Targeted" sequence="1" value="1"/>
                 <element inactive_on_update="false" label="Partner Aligned" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="Cancelled" sequence="6" value="5"/>
                 <element inactive_on_update="false" label="Consumption In Progress" sequence="3" value="3"/>
                 <element inactive_on_update="false" label="Closed Complete" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="6" value="5"/>
             </choice>
         </element>
-        <element label="NNACV Close Qtr" max_length="32" name="nnacv_close_qtr" reference="x_snc_built_on_s_0_fiscal_quarters" reference_qual="quarterANYTHING^EQ" reference_qual_condition="quarterANYTHING^EQ" type="reference"/>
-        <element label="NNACV" max_length="20" name="nnacv" type="currency"/>
-        <element label="Work notes" max_length="4000" name="work_notes" type="journal_input"/>
+        <element label="Marketing Budget Allocated" max_length="20" name="marketing_budget_allocated" type="currency"/>
+        <element dependent="partner" dependent_on_field="partner" label="Solution" max_length="32" name="solution" reference="x_snc_built_on_s_0_solutions" type="reference" use_dependent_field="true"/>
         <index name="index">
             <element name="nnacv_close_qtr"/>
         </index>

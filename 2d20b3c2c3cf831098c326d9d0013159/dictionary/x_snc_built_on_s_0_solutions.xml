@@ -1,84 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="88633b0ac3cf831098c326d9d0013147" label="Solutions" max_length="40" name="x_snc_built_on_s_0_solutions" type="collection">
-        <element choice="3" label="Phase" mandatory="true" max_length="255" name="phase" type="choice">
+        <element label="AI Strategy Explained" max_length="4000" name="ai_strategy_explained" type="string"/>
+        <element label="SSC URL" max_length="1024" name="ssc_url" type="url"/>
+        <element choice="3" label="Industry" max_length="255" name="industry" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Design" sequence="3" value="3"/>
-                <element inactive_on_update="false" label="Launch" sequence="5" value="5"/>
-                <element inactive_on_update="false" label="Retired" sequence="8" value="8"/>
-                <element inactive_on_update="false" label="Adoption" sequence="6" value="6"/>
-                <element inactive_on_update="false" label="Package" sequence="4" value="4"/>
-                <element inactive_on_update="false" label="Business Plan" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="Identify" sequence="1" value="1"/>
-                <element inactive_on_update="false" label="No Longer Pursuing" sequence="7" value="7"/>
-            </choice>
-        </element>
-        <element choice="1" label="Business P&amp;L Owner Sponsorship" max_length="40" name="business_p_l_owner_sponsorship" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
-            </choice>
-        </element>
-        <element choice="3" default="Not Started" label="Launch Pad Status" max_length="40" name="launch_pad_status" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Completed" sequence="3" value="3"/>
-                <element inactive_on_update="false" label="In Progress" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="Not Started" sequence="1" value="1"/>
-                <element inactive_on_update="false" label="NA - Skipped" sequence="4" value="4"/>
-            </choice>
-        </element>
-        <element label="NNACV" max_length="255" name="nnacv" type="integer"/>
-        <element label="Workshop Date" max_length="255" name="workshop_date" type="glide_date"/>
-        <element choice="1" label="Solution Quadrant " max_length="40" name="solution_quadrant" read_only="true" read_only_option="display_read_only" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Ones to Watch" sequence="3" value="2"/>
-                <element inactive_on_update="false" label="Deprioritize" sequence="4" value="1"/>
-                <element inactive_on_update="false" label="Scale Play" sequence="2" value="3"/>
-                <element inactive_on_update="false" label="Prioritize Now" sequence="1" value="4"/>
-            </choice>
-        </element>
-        <element label="GTM Plan Notes" max_length="1000" name="gtm_plan_notes" type="string"/>
-        <element label="com/finder Published Date" max_length="40" name="com_finder_published_date" type="glide_date"/>
-        <element label="Parent Use Case" max_length="32" name="parent_use_case" reference="x_snc_built_on_s_0_use_cases" reference_qual="is_parent=true^EQ" reference_qual_condition="is_parent=true^EQ" type="reference"/>
-        <element choice="1" label="Implementation Approach" max_length="40" name="implementation_approach" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="With Third Party" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="With ServiceNow" sequence="3" value="3"/>
-                <element inactive_on_update="false" label="Other" sequence="4" value="4"/>
-                <element inactive_on_update="false" label="Self" sequence="1" value="1"/>
-            </choice>
-        </element>
-        <element label="Customer Pain Points Addressed" max_length="4000" name="business_case" type="string"/>
-        <element choice="1" label="Corp Priority / Big Bet" max_length="40" name="corp_priority_big_bet" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
-            </choice>
-        </element>
-        <element label="Business Plan Sign-off?" max_length="255" name="business_plan_sign_off" type="boolean"/>
-        <element label="Sub Whitespace Score" max_length="40" name="sub_whitespace_score" read_only="true" read_only_option="display_read_only" type="integer"/>
-        <element label="Astro Demand" max_length="40" name="astro_demand" type="string"/>
-        <element choice="1" label="Existing Customers" max_length="40" name="existing_customers" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="10 to 50" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="&gt; 50" sequence="3" value="3"/>
-                <element inactive_on_update="false" label="1 to 10" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Healthcare" sequence="3" value="healthcare"/>
+                <element inactive_on_update="false" label="Life Sciences" sequence="6" value="life_sciences"/>
+                <element inactive_on_update="false" label="Retail" sequence="10" value="retail"/>
+                <element inactive_on_update="false" label="Public Sector" sequence="9" value="public_sector"/>
+                <element inactive_on_update="false" label="Energy &amp; Utilities" sequence="2" value="energy_utilities"/>
+                <element inactive_on_update="false" label="Insurance" sequence="5" value="insurance"/>
+                <element inactive_on_update="false" label="Telecom" sequence="12" value="telecom"/>
+                <element inactive_on_update="false" label="Nonprofit" sequence="8" value="nonprofit"/>
+                <element inactive_on_update="false" label="Banking" sequence="1" value="banking"/>
+                <element inactive_on_update="false" label="Horizontal" sequence="4" value="horizontal"/>
+                <element inactive_on_update="false" label="Manufacturing" sequence="7" value="manufacturing"/>
+                <element inactive_on_update="false" label="Automotive" sequence="0" value="automotive"/>
+                <element inactive_on_update="false" label="Technology Provider" sequence="11" value="technology_provider"/>
             </choice>
         </element>
         <element label="Whitespace Score" max_length="40" name="whitespace_score" read_only="true" read_only_option="display_read_only" type="integer"/>
-        <element label="Workshop Notes" max_length="1000" name="workshop_notes" type="string"/>
-        <element label="Partner's Solution URL" max_length="1024" name="partner_s_solution_url" type="url"/>
-        <element dependent="parent_use_case" dependent_on_field="parent_use_case" label="Child Use Case" max_length="32" name="child_use_case" reference="x_snc_built_on_s_0_use_cases" reference_qual="javascript:'child_use_case.is_parent=false^child_use_case.parent_use_case=parent" type="reference" use_dependent_field="true" use_reference_qualifier="advanced"/>
-        <element label="AI Strategy Explained" max_length="4000" name="ai_strategy_explained" type="string"/>
-        <element label="Desirability Score" max_length="40" name="desirability_score" read_only="true" read_only_option="display_read_only" type="integer"/>
-        <element choice="3" label="Solution Licensing Approach" max_length="40" name="solution_licensing_approach" type="choice">
+        <element label="Description" max_length="4000" name="description" type="string"/>
+        <element label="Work Notes" max_length="4000" name="work_notes" type="journal_input"/>
+        <element choice="1" label="Implementation Approach" max_length="40" name="implementation_approach" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Pay-As-You-Go Model" sequence="1" value="Pay-As-You-Go Model"/>
-                <element inactive_on_update="false" label="Prepaid Built On License Burn Down" sequence="2" value="Prepaid Built On License Burn Down"/>
+                <element inactive_on_update="false" label="Other" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="With ServiceNow" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="With Third Party" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Self" sequence="1" value="1"/>
             </choice>
         </element>
-        <element display="true" label="Innovation Name" max_length="80" name="innovation_name" type="string"/>
+        <element label="Business Plan Sign-off?" max_length="255" name="business_plan_sign_off" type="boolean"/>
+        <element choice="3" default="No" label="Assessment Complete?" max_length="40" name="assessment_complete" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+            </choice>
+        </element>
+        <element choice="1" label="Solution Quadrant" max_length="40" name="solution_quadrant" read_only="true" read_only_option="display_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Scale Play" sequence="2" value="3"/>
+                <element inactive_on_update="false" label="Prioritize Now" sequence="1" value="4"/>
+                <element inactive_on_update="false" label="Deprioritize" sequence="4" value="1"/>
+                <element inactive_on_update="false" label="Ones to Watch" sequence="3" value="2"/>
+            </choice>
+        </element>
         <element label="Business Developer" mandatory="true" max_length="1024" name="business_developer" reference="sys_user" reference_qual="identity_type=human^EQ" reference_qual_condition="identity_type=human^EQ" type="reference"/>
-        <element choice="1" label="Where is the GTM work ocurring?" max_length="40" name="where_is_the_gtm_work" type="choice">
+        <element label="Adoption Notes" max_length="1000" name="adoption_notes" type="string"/>
+        <element choice="1" label="Where is the deal being booked?" max_length="40" name="where_deal_being_booked" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="APAC" sequence="3" value="apac"/>
+                <element inactive_on_update="false" label="EMEA" sequence="2" value="emea"/>
+                <element inactive_on_update="false" label="AMS" sequence="1" value="ams"/>
+            </choice>
+        </element>
+        <element label="com/finder URL" max_length="1024" name="com_finder_url" type="url"/>
+        <element label="Business Plan Presented Date" max_length="255" name="business_plan_presented_date" type="glide_date"/>
+        <element label="Viability Score" max_length="40" name="viability_score" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element choice="1" label="Business P&amp;L Owner Sponsorship" max_length="40" name="business_p_l_owner_sponsorship" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
+            </choice>
+        </element>
+        <element choice="1" label="Existing Customers" max_length="40" name="existing_customers" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="10 to 50" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="1 to 10" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="&gt; 50" sequence="3" value="3"/>
+            </choice>
+        </element>
+        <element label="Products" max_length="1024" name="products" reference="x_snc_built_on_s_0_products" type="glide_list"/>
+        <element label="Issues / Risks" max_length="4000" name="issues_risks" type="string"/>
+        <element label="Parent Use Case" max_length="32" name="parent_use_case" reference="x_snc_built_on_s_0_use_cases" reference_qual="is_parent=true^EQ" reference_qual_condition="is_parent=true^EQ" type="reference"/>
+        <element choice="3" label="Primary Geo (Where it will be sold)" max_length="255" name="primary_geo" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Global" sequence="0" value="global"/>
+                <element inactive_on_update="false" label="APAC" sequence="3" value="apac"/>
+                <element inactive_on_update="false" label="EMEA" sequence="2" value="emea"/>
+                <element inactive_on_update="false" label="AMS" sequence="1" value="ams"/>
+            </choice>
+        </element>
+        <element label="Workshop Date" max_length="255" name="workshop_date" type="glide_date"/>
+        <element display="true" label="Innovation Name" max_length="80" name="innovation_name" type="string"/>
+        <element label="Target / Actual Qtr Close" max_length="40" name="target_qtr_close" reference="x_snc_built_on_s_0_fiscal_quarters" type="reference"/>
+        <element dependent="parent_use_case" dependent_on_field="parent_use_case" label="Child Use Case" max_length="32" name="child_use_case" reference="x_snc_built_on_s_0_use_cases" reference_qual="javascript:'child_use_case.is_parent=false^child_use_case.parent_use_case=parent" type="reference" use_dependent_field="true" use_reference_qualifier="advanced"/>
+        <element label="Is Published on SSC" max_length="40" name="is_published_on_ssc" type="boolean"/>
+        <element choice="1" label="GTM Exec Sponsorship" max_length="40" name="gtm_exec_sponsorship" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <element label="Solution Score" max_length="40" name="solution_score" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element choice="1" label="Where is the Solution being built?" max_length="40" name="where_is_the_solution_being_built" type="choice">
             <choice>
                 <element inactive_on_update="false" label="APAC" sequence="3" value="apac"/>
                 <element inactive_on_update="false" label="EMEA" sequence="2" value="emea"/>
@@ -86,113 +101,136 @@
                 <element inactive="true" inactive_on_update="true" label="Global" sequence="0" value="global"/>
             </choice>
         </element>
+        <element label="Value Proposition" max_length="4000" name="value_proposition" type="string"/>
+        <element choice="1" label="Maturity" max_length="40" name="maturity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="In Market" sequence="5" value="5"/>
+                <element inactive_on_update="false" label="Idea" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Ready for Sale" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="Pilot" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="Prototype" sequence="2" value="2"/>
+            </choice>
+        </element>
+        <element label="Partner Big Bet" max_length="40" name="partner_big_bet" type="boolean"/>
+        <element choice="3" label="Phase" mandatory="true" max_length="255" name="phase" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Package" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="No Longer Pursuing" sequence="7" value="7"/>
+                <element inactive_on_update="false" label="Design" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="Adoption" sequence="6" value="6"/>
+                <element inactive_on_update="false" label="Business Plan" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Identify" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="Launch" sequence="5" value="5"/>
+                <element inactive_on_update="false" label="Retired" sequence="8" value="8"/>
+            </choice>
+        </element>
+        <element label="com/finder Published Date" max_length="40" name="com_finder_published_date" type="glide_date"/>
         <element label="SSC Published Date" max_length="40" name="ssc_published_date" type="glide_date"/>
-        <element choice="3" label="Primary Geo (Where it will be sold)" max_length="255" name="primary_geo" type="choice">
+        <element label="NNACV" max_length="255" name="nnacv" type="integer"/>
+        <element choice="3" label="Solution Licensing Approach" max_length="40" name="solution_licensing_approach" type="choice">
             <choice>
-                <element inactive_on_update="false" label="APAC" sequence="3" value="apac"/>
-                <element inactive_on_update="false" label="AMS" sequence="1" value="ams"/>
-                <element inactive_on_update="false" label="Global" sequence="0" value="global"/>
-                <element inactive_on_update="false" label="EMEA" sequence="2" value="emea"/>
-            </choice>
-        </element>
-        <element choice="3" default="No" label="Assessment Complete?" max_length="40" name="assessment_complete" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Yes" sequence="2" value="Yes"/>
-                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
-            </choice>
-        </element>
-        <element label="Status Update" max_length="4000" name="status_update" type="string"/>
-        <element choice="3" label="Oppty Stage" max_length="40" name="oppty_stage" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Expect" sequence="1" value="expect"/>
-                <element inactive_on_update="false" label="Upside" sequence="0" value="upside"/>
-                <element inactive_on_update="false" label="Closed / Won" sequence="3" value="closed_won"/>
-                <element inactive_on_update="false" label="Lost" sequence="4" value="lost"/>
-                <element inactive_on_update="false" label="Commit" sequence="2" value="commit"/>
-            </choice>
-        </element>
-        <element label="Products" max_length="1024" name="products" reference="x_snc_built_on_s_0_products" type="glide_list"/>
-        <element label="Description" max_length="4000" name="description" type="string"/>
-        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
-        <element label="Issues / Risks" max_length="4000" name="issues_risks" type="string"/>
-        <element label="Work Notes" max_length="4000" name="work_notes" type="journal_input"/>
-        <element choice="1" label="Budget Identified" max_length="40" name="budget_identified" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
-                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
-            </choice>
-        </element>
-        <element choice="3" default="Not Started" label="Workshop Status" max_length="255" name="workshop_status" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
-                <element inactive_on_update="false" label="Not Scheduled" sequence="0" value="not_scheduled"/>
-                <element inactive_on_update="false" label="Complete" sequence="3" value="complete"/>
-                <element inactive_on_update="false" label="Scheduled" sequence="1" value="scheduled"/>
-            </choice>
-        </element>
-        <element label="Is Published on SSC" max_length="40" name="is_published_on_ssc" type="boolean"/>
-        <element label="SSC URL" max_length="1024" name="ssc_url" type="url"/>
-        <element choice="1" label="GTM Exec Sponsorship" max_length="40" name="gtm_exec_sponsorship" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
-                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
-            </choice>
-        </element>
-        <element choice="3" label="Industry" max_length="255" name="industry" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Telecom" sequence="12" value="telecom"/>
-                <element inactive_on_update="false" label="Public Sector" sequence="9" value="public_sector"/>
-                <element inactive_on_update="false" label="Manufacturing" sequence="7" value="manufacturing"/>
-                <element inactive_on_update="false" label="Energy &amp; Utilities" sequence="2" value="energy_utilities"/>
-                <element inactive_on_update="false" label="Insurance" sequence="5" value="insurance"/>
-                <element inactive_on_update="false" label="Healthcare" sequence="3" value="healthcare"/>
-                <element inactive_on_update="false" label="Technology Provider" sequence="11" value="technology_provider"/>
-                <element inactive_on_update="false" label="Banking" sequence="1" value="banking"/>
-                <element inactive_on_update="false" label="Automotive" sequence="0" value="automotive"/>
-                <element inactive_on_update="false" label="Horizontal" sequence="4" value="horizontal"/>
-                <element inactive_on_update="false" label="Retail" sequence="10" value="retail"/>
-                <element inactive_on_update="false" label="Nonprofit" sequence="8" value="nonprofit"/>
-                <element inactive_on_update="false" label="Life Sciences" sequence="6" value="life_sciences"/>
-            </choice>
-        </element>
-        <element choice="3" label="Use Case" max_length="255" name="use_case" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Insurance Operations" sequence="181" value="Insurance Operations"/>
-                <element inactive_on_update="false" label="Application Modernization" sequence="101" value="application_modernization"/>
-                <element inactive_on_update="false" label="HR" sequence="170" value="hr"/>
-                <element inactive_on_update="false" label="Cloud Operations &amp; Mgmt" sequence="121" value="cloud_operations_mgmt"/>
-                <element inactive_on_update="false" label="Banking Operations" sequence="111" value="banking_operations"/>
-                <element inactive_on_update="false" label="OT Service Operations" sequence="240" value="ot_service_operations"/>
-                <element inactive_on_update="false" label="Insurance Policy Management" sequence="182" value="insurance_policy_management"/>
-                <element inactive_on_update="false" label="Store Control Tower" sequence="280" value="Store Control Tower"/>
-                <element inactive_on_update="false" label="Workplace / Facilities Mgmt" sequence="320" value="workplace_facilities_mgmt"/>
-                <element inactive_on_update="false" label="Tax" sequence="290" value="tax"/>
-                <element inactive_on_update="false" label="Procurement" sequence="251" value="procurement"/>
-                <element inactive_on_update="false" label="Contact Center Services" sequence="122" value="Contact Center Services"/>
-                <element inactive_on_update="false" label="Claims Processing" sequence="120" value="claims_processing"/>
-                <element inactive_on_update="false" label="Banking as a Service" sequence="110" value="banking_as_a_service"/>
-                <element inactive_on_update="false" label="Immigration &amp; Mobility" sequence="180" value="immigration_mobility"/>
-                <element inactive_on_update="false" label="Device as a Service" sequence="130" value="device_as_a_service"/>
-                <element inactive_on_update="false" label="Legal Managed Services" sequence="210" value="Legal Managed Services"/>
-                <element inactive_on_update="false" label="AI Governance" sequence="100" value="ai_governance"/>
-                <element inactive_on_update="false" label="Retail and CPG" sequence="271" value="retail and cpg"/>
-                <element inactive_on_update="false" label="Asset Management" sequence="102" value="Asset Management"/>
-                <element inactive_on_update="false" label="Master Data Management" sequence="220" value="master_data_management"/>
-                <element inactive_on_update="false" label="Risk &amp; Security" sequence="270" value="risk_security"/>
-                <element inactive_on_update="false" label="Patient Care as a Service" sequence="250" value="patient_care_as_a_service"/>
-                <element inactive_on_update="false" label="Telco Order Mgmt" sequence="291" value="telco_order_mgmt"/>
-                <element inactive_on_update="false" label="Product Governance &amp; Third Party Oversight" sequence="252" value="Product Governance &amp; Third Party Oversight"/>
+                <element inactive_on_update="false" label="Pay-As-You-Go Model" sequence="1" value="Pay-As-You-Go Model"/>
+                <element inactive_on_update="false" label="Prepaid Built On License Burn Down" sequence="2" value="Prepaid Built On License Burn Down"/>
             </choice>
         </element>
         <element label="Is Published on .com/finder" max_length="40" name="is_published_on_com_finder" type="boolean"/>
-        <element label="Target / Actual Qtr Close" max_length="40" name="target_qtr_close" reference="x_snc_built_on_s_0_fiscal_quarters" type="reference"/>
-        <element label="Adoption Notes" max_length="1000" name="adoption_notes" type="string"/>
-        <element label="Solution Score" max_length="40" name="solution_score" read_only="true" read_only_option="display_read_only" type="integer"/>
-        <element choice="1" label="Where is the deal being booked?" max_length="40" name="where_deal_being_booked" type="choice">
+        <element label="Partner's Solution URL" max_length="1024" name="partner_s_solution_url" type="url"/>
+        <element choice="3" default="Not Started" label="Workshop Status" max_length="255" name="workshop_status" type="choice">
             <choice>
-                <element inactive_on_update="false" label="AMS" sequence="1" value="ams"/>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
+                <element inactive_on_update="false" label="Scheduled" sequence="1" value="scheduled"/>
+                <element inactive_on_update="false" label="Not Scheduled" sequence="0" value="not_scheduled"/>
+                <element inactive_on_update="false" label="Complete" sequence="3" value="complete"/>
+            </choice>
+        </element>
+        <element choice="1" label="Corp Priority / Big Bet" max_length="40" name="corp_priority_big_bet" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <element label="Astro Demand" max_length="40" name="astro_demand" type="string"/>
+        <element choice="3" label="Oppty Stage" max_length="40" name="oppty_stage" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Closed / Won" sequence="3" value="closed_won"/>
+                <element inactive_on_update="false" label="Commit" sequence="2" value="commit"/>
+                <element inactive_on_update="false" label="Expect" sequence="1" value="expect"/>
+                <element inactive_on_update="false" label="Lost" sequence="4" value="lost"/>
+                <element inactive_on_update="false" label="Upside" sequence="0" value="upside"/>
+            </choice>
+        </element>
+        <element choice="3" default="Not Started" label="Business Plan Status" max_length="255" name="business_plan_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+                <element inactive_on_update="false" label="Not Started" sequence="0" value="not_started"/>
+            </choice>
+        </element>
+        <element choice="3" label="State" mandatory="true" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="On Hold" sequence="3" value="on hold"/>
+                <element inactive_on_update="false" label="At Risk" sequence="2" value="at risk"/>
+                <element inactive_on_update="false" label="On Track" sequence="1" value="on track"/>
+            </choice>
+        </element>
+        <element label="Partner" max_length="1024" name="partner" reference="core_company" type="reference"/>
+        <element label="Market Target Launch Qtr" max_length="40" name="target_launch_qtr" reference="x_snc_built_on_s_0_fiscal_quarters" type="reference"/>
+        <element choice="3" default="Not Started" label="Launch Pad Status" max_length="40" name="launch_pad_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Not Started" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="NA - Skipped" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="2"/>
+            </choice>
+        </element>
+        <element label="Desirability Score" max_length="40" name="desirability_score" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element choice="3" label="Use Case" max_length="255" name="use_case" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Insurance Policy Management" sequence="182" value="insurance_policy_management"/>
+                <element inactive_on_update="false" label="Device as a Service" sequence="130" value="device_as_a_service"/>
+                <element inactive_on_update="false" label="Workplace / Facilities Mgmt" sequence="320" value="workplace_facilities_mgmt"/>
+                <element inactive_on_update="false" label="Banking Operations" sequence="111" value="banking_operations"/>
+                <element inactive_on_update="false" label="Retail and CPG" sequence="271" value="retail and cpg"/>
+                <element inactive_on_update="false" label="AI Governance" sequence="100" value="ai_governance"/>
+                <element inactive_on_update="false" label="Patient Care as a Service" sequence="250" value="patient_care_as_a_service"/>
+                <element inactive_on_update="false" label="Contact Center Services" sequence="122" value="Contact Center Services"/>
+                <element inactive_on_update="false" label="Telco Order Mgmt" sequence="291" value="telco_order_mgmt"/>
+                <element inactive_on_update="false" label="Banking as a Service" sequence="110" value="banking_as_a_service"/>
+                <element inactive_on_update="false" label="Risk &amp; Security" sequence="270" value="risk_security"/>
+                <element inactive_on_update="false" label="OT Service Operations" sequence="240" value="ot_service_operations"/>
+                <element inactive_on_update="false" label="Insurance Operations" sequence="181" value="Insurance Operations"/>
+                <element inactive_on_update="false" label="Asset Management" sequence="102" value="Asset Management"/>
+                <element inactive_on_update="false" label="Product Governance &amp; Third Party Oversight" sequence="252" value="Product Governance &amp; Third Party Oversight"/>
+                <element inactive_on_update="false" label="Master Data Management" sequence="220" value="master_data_management"/>
+                <element inactive_on_update="false" label="Immigration &amp; Mobility" sequence="180" value="immigration_mobility"/>
+                <element inactive_on_update="false" label="Cloud Operations &amp; Mgmt" sequence="121" value="cloud_operations_mgmt"/>
+                <element inactive_on_update="false" label="Tax" sequence="290" value="tax"/>
+                <element inactive_on_update="false" label="Legal Managed Services" sequence="210" value="Legal Managed Services"/>
+                <element inactive_on_update="false" label="HR" sequence="170" value="hr"/>
+                <element inactive_on_update="false" label="Claims Processing" sequence="120" value="claims_processing"/>
+                <element inactive_on_update="false" label="Store Control Tower" sequence="280" value="Store Control Tower"/>
+                <element inactive_on_update="false" label="Application Modernization" sequence="101" value="application_modernization"/>
+                <element inactive_on_update="false" label="Procurement" sequence="251" value="procurement"/>
+            </choice>
+        </element>
+        <element label="Workshop Notes" max_length="1000" name="workshop_notes" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element choice="1" label="Budget Identified" max_length="40" name="budget_identified" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <element label="Customer Pain Points Addressed" max_length="4000" name="business_case" type="string"/>
+        <element label="Sub Whitespace Score" max_length="40" name="sub_whitespace_score" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element label="Status Update" max_length="4000" name="status_update" type="string"/>
+        <element label="GTM Plan Notes" max_length="1000" name="gtm_plan_notes" type="string"/>
+        <element choice="1" label="Where is the GTM work ocurring?" max_length="40" name="where_is_the_gtm_work" type="choice">
+            <choice>
+                <element inactive="true" inactive_on_update="true" label="Global" sequence="0" value="global"/>
                 <element inactive_on_update="false" label="APAC" sequence="3" value="apac"/>
                 <element inactive_on_update="false" label="EMEA" sequence="2" value="emea"/>
+                <element inactive_on_update="false" label="AMS" sequence="1" value="ams"/>
             </choice>
         </element>
         <element choice="3" label="Partner Pipeline" max_length="40" name="partner_pipeline" type="choice">
@@ -201,66 +239,40 @@
                 <element inactive_on_update="false" label="No" sequence="1" value="1"/>
             </choice>
         </element>
-        <element label="Partner" max_length="1024" name="partner" reference="core_company" type="reference"/>
-        <element choice="1" label="Maturity" max_length="40" name="maturity" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Ready for Sale" sequence="4" value="4"/>
-                <element inactive_on_update="false" label="Pilot" sequence="3" value="3"/>
-                <element inactive_on_update="false" label="In Market" sequence="5" value="5"/>
-                <element inactive_on_update="false" label="Idea" sequence="1" value="1"/>
-                <element inactive_on_update="false" label="Prototype" sequence="2" value="2"/>
-            </choice>
-        </element>
-        <element label="Business Plan Presented Date" max_length="255" name="business_plan_presented_date" type="glide_date"/>
+        <element label="Feasibility Score" max_length="40" name="feasibility_score" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element label="PP Built On Number" max_length="40" name="pp_built_on_number" type="string"/>
         <element choice="3" label="SP Environment" max_length="40" name="sp_environment" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Both" sequence="3" value="both"/>
                 <element inactive_on_update="false" label="Dedicated" sequence="2" value="dedicated"/>
                 <element inactive_on_update="false" label="Domain Seperated" sequence="1" value="dom-sep"/>
+                <element inactive_on_update="false" label="Both" sequence="3" value="both"/>
             </choice>
         </element>
-        <element choice="3" default="Not Started" label="Business Plan Status" max_length="255" name="business_plan_status" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
-                <element inactive_on_update="false" label="Not Started" sequence="0" value="not_started"/>
-                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
-            </choice>
-        </element>
-        <element choice="1" label="Where is the Solution being built?" max_length="40" name="where_is_the_solution_being_built" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="AMS" sequence="1" value="ams"/>
-                <element inactive_on_update="false" label="EMEA" sequence="2" value="emea"/>
-                <element inactive_on_update="false" label="APAC" sequence="3" value="apac"/>
-                <element inactive="true" inactive_on_update="true" label="Global" sequence="0" value="global"/>
-            </choice>
-        </element>
-        <element label="com/finder URL" max_length="1024" name="com_finder_url" type="url"/>
-        <element label="PP Built On Number" max_length="40" name="pp_built_on_number" type="string"/>
-        <element label="Feasibility Score" max_length="40" name="feasibility_score" read_only="true" read_only_option="display_read_only" type="integer"/>
-        <element label="Market Target Launch Qtr" max_length="40" name="target_launch_qtr" reference="x_snc_built_on_s_0_fiscal_quarters" type="reference"/>
-        <element label="Partner Big Bet" max_length="40" name="partner_big_bet" type="boolean"/>
-        <element label="Viability Score" max_length="40" name="viability_score" read_only="true" read_only_option="display_read_only" type="integer"/>
         <element choice="3" default="Not Started" label="GTM Plan Status" max_length="255" name="gtm_plan_status" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Not Started" sequence="0" value="not_started"/>
+                <element inactive_on_update="false" label="Complete" sequence="3" value="complete"/>
                 <element inactive_on_update="false" label="Active" sequence="2" value="active"/>
                 <element inactive_on_update="false" label="In Planning" sequence="1" value="in_planning"/>
-                <element inactive_on_update="false" label="Complete" sequence="3" value="complete"/>
+                <element inactive_on_update="false" label="Not Started" sequence="0" value="not_started"/>
             </choice>
         </element>
-        <element choice="3" label="State" mandatory="true" max_length="40" name="state" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="On Track" sequence="1" value="on track"/>
-                <element inactive_on_update="false" label="At Risk" sequence="2" value="at risk"/>
-                <element inactive_on_update="false" label="On Hold" sequence="3" value="on hold"/>
-            </choice>
-        </element>
-        <element label="Value Proposition" max_length="4000" name="value_proposition" type="string"/>
         <index name="index">
             <element name="child_use_case"/>
         </index>
         <index name="index2">
             <element name="parent_use_case"/>
+        </index>
+        <index name="index3">
+            <element name="target_launch_qtr"/>
+        </index>
+        <index name="index4">
+            <element name="business_developer"/>
+        </index>
+        <index name="index5">
+            <element name="target_qtr_close"/>
+        </index>
+        <index name="index6">
+            <element name="partner"/>
         </index>
     </element>
 </database>

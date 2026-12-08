@@ -19,5 +19,6 @@
         <sys_updated_on>2026-09-28 18:09:42</sys_updated_on>
         <table>x_snc_built_on_s_0_solutions</table>
         <type>formatter</type>
+        <widget/>
     </sys_ui_formatter>
 </record_update>

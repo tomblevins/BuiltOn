@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="e29f0c2d0f491f1082a544d300d1b265" sys_domain="global" table="x_snc_built_on_s_0_sn_to_partner" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 19:25:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>aa9f0c2d0f491f1082a544d300d1b266</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_built_on_s_0_sn_to_partner" name="x_snc_built_on_s_0_sn_to_partner" sys_domain="global" view="Default view">e29f0c2d0f491f1082a544d300d1b265</sys_ui_form>
+            <sys_ui_section caption="Package" display_value="Package" name="x_snc_built_on_s_0_sn_to_partner" sys_domain="global" view="Default view">6f3d302bc3afcb1098c326d9d001311c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 19:25:17</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 19:25:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ea9f0c2d0f491f1082a544d300d1b267</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_built_on_s_0_sn_to_partner" name="x_snc_built_on_s_0_sn_to_partner" sys_domain="global" view="Default view">e29f0c2d0f491f1082a544d300d1b265</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_built_on_s_0_sn_to_partner" sys_domain="global" view="Default view">a73d382bc3afcb1098c326d9d001316d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 19:25:18</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_built_on_s_0_sn_to_partner</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 19:25:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e29f0c2d0f491f1082a544d300d1b265</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_built_on_s_0_sn_to_partner</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_ui_form_sections_e29f0c2d0f491f1082a544d300d1b265</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 19:25:17</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

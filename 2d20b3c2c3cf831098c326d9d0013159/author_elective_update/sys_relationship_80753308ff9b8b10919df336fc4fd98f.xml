@@ -35,6 +35,7 @@
         <file_path/>
         <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
         <instance_name>builton</instance_name>
+        <merge_base/>
         <name>sys_relationship_80753308ff9b8b10919df336fc4fd98f</name>
         <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_relationship"&gt;&lt;sys_relationship action="INSERT_OR_UPDATE"&gt;&lt;advanced&gt;false&lt;/advanced&gt;&lt;apply_to/&gt;&lt;basic_apply_to&gt;x_snc_built_on_s_0_adoption&lt;/basic_apply_to&gt;&lt;basic_query_from&gt;x_snc_built_on_s_0_solutions&lt;/basic_query_from&gt;&lt;insert_callback/&gt;&lt;name&gt;Solution to Adoption&lt;/name&gt;&lt;query_from/&gt;&lt;query_with&gt;&lt;![CDATA[(function refineQuery(current, parent) {
 

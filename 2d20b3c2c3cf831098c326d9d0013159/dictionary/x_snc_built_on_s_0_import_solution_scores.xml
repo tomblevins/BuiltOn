@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b7040c57ffb45f10919df336fc4fd948" label="Import Solution Scores" max_length="40" name="x_snc_built_on_s_0_import_solution_scores" type="collection">
+        <element label="Number" max_length="40" name="number" type="string"/>
+        <element label="Viability Score" max_length="40" name="viability_score" type="integer"/>
+        <element label="Whitespace Score" max_length="40" name="whitespace_score" type="integer"/>
+        <element label="Feasibility Score" max_length="40" name="feasibility_score" type="integer"/>
+        <element label="Child Use Case" max_length="200" name="child_use_case" type="string"/>
+        <element label="Solution Score" max_length="40" name="solution_score" type="integer"/>
+        <element label="Desirability Score" max_length="40" name="desirability_score" type="integer"/>
         <element choice="3" default="new" label="Status" max_length="40" name="status" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Imported" sequence="2" value="imported"/>
                 <element inactive_on_update="false" label="New" sequence="0" value="new"/>
                 <element inactive_on_update="false" label="Importing" sequence="1" value="importing"/>
+                <element inactive_on_update="false" label="Imported" sequence="2" value="imported"/>
             </choice>
         </element>
-        <element label="Child Use Case" max_length="200" name="child_use_case" type="string"/>
-        <element label="Number" max_length="40" name="number" type="string"/>
         <element label="Parent Use Case" max_length="200" name="parent_use_case" type="string"/>
-        <element label="Desirability Score" max_length="40" name="desirability_score" type="integer"/>
-        <element label="Feasibility Score" max_length="40" name="feasibility_score" type="integer"/>
-        <element label="Whitespace Score" max_length="40" name="whitespace_score" type="integer"/>
-        <element label="Solution Score" max_length="40" name="solution_score" type="integer"/>
-        <element label="Viability Score" max_length="40" name="viability_score" type="integer"/>
     </element>
 </database>

@@ -20,7 +20,7 @@
         <provider_class/>
         <read_access>true</read_access>
         <scriptable_table>false</scriptable_table>
-        <super_class display_value="Import Set Row" name="sys_import_set_row">8611de5a933203101a23f88d2803d6a4</super_class>
+        <super_class display_value="Import Set Row" name="sys_import_set_row">16a027c40f01131082a544d300d1b270</super_class>
         <sys_class_name>sys_db_object</sys_class_name>
         <sys_created_by>tom.blevins</sys_created_by>
         <sys_created_on>2026-12-07 22:03:37</sys_created_on>

@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ea094ffac32bc71098c326d9d0013106" label="MF Allocations" max_length="40" name="x_snc_built_on_s_0_mf_allocations" type="collection">
-        <element label="Allocation Quarter" max_length="32" name="allocation_quarter" reference="x_snc_built_on_s_0_fiscal_quarters" type="reference"/>
-        <element label="Allocation" max_length="20" name="allocation" type="currency"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
         <element choice="3" label="State" mandatory="true" max_length="40" name="state" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Targeted" sequence="1" value="1"/>
@@ -9,10 +8,14 @@
                 <element inactive_on_update="false" label="Budget Transferred" sequence="3" value="3"/>
             </choice>
         </element>
-        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element label="Allocation" max_length="20" name="allocation" type="currency"/>
         <element label="Marketing Fund" max_length="32" name="marketing_fund" reference="x_snc_built_on_s_0_marketing_funds" type="reference"/>
+        <element label="Allocation Quarter" max_length="32" name="allocation_quarter" reference="x_snc_built_on_s_0_fiscal_quarters" type="reference"/>
         <index name="index">
             <element name="marketing_fund"/>
+        </index>
+        <index name="index2">
+            <element name="allocation_quarter"/>
         </index>
     </element>
 </database>
