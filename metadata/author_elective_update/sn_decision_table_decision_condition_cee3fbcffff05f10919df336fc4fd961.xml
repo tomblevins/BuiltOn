@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_decision_table_decision_condition">
+    <sn_decision_table_decision_condition action="DELETE">
+        <decision_input display_value="Solution Score">39e3bbcffff05f10919df336fc4fd9ac</decision_input>
+        <decision_table display_value="Built On - Map Scores to Duadrant  delta">a9e377cffff05f10919df336fc4fd933</decision_table>
+        <default_operator>=</default_operator>
+        <description/>
+        <field/>
+        <field_label/>
+        <field_parent_table/>
+        <label>Solution Score</label>
+        <order>100</order>
+        <parent display_value="">7dd27f0ffff05f10919df336fc4fd9be</parent>
+        <reference/>
+        <sys_class_name>sn_decision_table_decision_condition</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:37:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>cee3fbcffff05f10919df336fc4fd961</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_decision_table_decision_condition_cee3fbcffff05f10919df336fc4fd961</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:37:58</sys_updated_on>
+        <type display_value="Integer">aab367c1bf3320001875647fcf073909</type>
+    </sn_decision_table_decision_condition>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>sn_decision_table_decision_condition_cee3fbcffff05f10919df336fc4fd961</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_decision_table_decision_condition"><sn_decision_table_decision_condition action="INSERT_OR_UPDATE"><decision_input display_value="Solution Score">39e3bbcffff05f10919df336fc4fd9ac</decision_input><decision_table display_value="Built On - Map Scores to Duadrant  delta">a9e377cffff05f10919df336fc4fd933</decision_table><default_operator>=</default_operator><description/><field/><field_label/><field_parent_table/><label>Solution Score</label><order>100</order><parent display_value="">7dd27f0ffff05f10919df336fc4fd9be</parent><reference/><sys_class_name>sn_decision_table_decision_condition</sys_class_name><sys_created_by>tom.blevins</sys_created_by><sys_created_on>2026-12-01 17:37:58</sys_created_on><sys_domain>global</sys_domain><sys_id>cee3fbcffff05f10919df336fc4fd961</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>sn_decision_table_decision_condition_cee3fbcffff05f10919df336fc4fd961</sys_update_name><sys_updated_by>tom.blevins</sys_updated_by><sys_updated_on>2026-12-01 17:37:58</sys_updated_on><type display_value="Integer">aab367c1bf3320001875647fcf073909</type></sn_decision_table_decision_condition></record_update>]]></payload>
+        <payload_hash>-802174131</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:37:58</sys_created_on>
+        <sys_id>8ae3fbcffff05f10919df336fc4fd972</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a232af4af40000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:37:58</sys_updated_on>
+        <type>Decision Condition</type>
+        <update_guid>4ae3fbcfecf05f105c8ba9ac4ec17a71</update_guid>
+        <update_guid_history>4ae3fbcfecf05f105c8ba9ac4ec17a71:-802174131</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">d754f343ff345f10919df336fc4fd947</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:39:58</sys_created_on>
+        <sys_db_object display_value="" name="sn_decision_table_decision_condition">sn_decision_table_decision_condition</sys_db_object>
+        <sys_id>51e485c4d4a7430e8ec42a3d19a9a569</sys_id>
+        <sys_metadata>cee3fbcffff05f10919df336fc4fd961</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sn_decision_table_decision_condition_cee3fbcffff05f10919df336fc4fd961</sys_update_name>
+        <sys_update_version display_value="sn_decision_table_decision_condition_cee3fbcffff05f10919df336fc4fd961">8ae3fbcffff05f10919df336fc4fd972</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:39:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

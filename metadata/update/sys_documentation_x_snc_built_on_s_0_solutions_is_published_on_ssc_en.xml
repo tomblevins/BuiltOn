@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="is_published_on_ssc" label="Is Published on SSC" language="en" table="x_snc_built_on_s_0_solutions">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>is_published_on_ssc</element>
+            <help/>
+            <hint/>
+            <label>Is Published on SSC</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <plural>Is Published on SSCs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-30 15:38:25</sys_created_on>
+            <sys_id>c74f00a90f491f1082a544d300d1b2bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Is Published on SSC</sys_name>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_built_on_s_0_solutions_is_published_on_ssc_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-30 15:38:25</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

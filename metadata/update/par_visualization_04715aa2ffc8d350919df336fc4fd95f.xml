@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="List">7ff373544303121093711347efb8f23c</macroponent>
+        <name>Q4 Adoptions</name>
+        <properties>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"limit":50,"columnLimit":0,"maxCharLimit":40,"columnPreferenceKey":"","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":true,"showColumnSorting":true,"parFilter":"","allowAdditionalGroupByPerMetric":false,"groupBy":[],"sortBy":null,"sortByOrder":"desc","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"2vi9t5f9","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","columns":"number,partner,solution,solution.primary_geo,solution.solution_licensing_approach,solution.sp_environment,customer,deal_size,target_won,target_closed_date","table":"x_snc_built_on_s_0_adoption","groupByField":"","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":true,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"start","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Adoption","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_adoption","filterQuery":"target_closed_dateBETWEENjavascript:gs.dateGenerate('2026-10-01', '10:18:30')@javascript:gs.dateGenerate('2026-12-31', '10:18:34')","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfYWRvcHRpb24xNzkyNTE4MTYzMjA1","dataCategories":["trend","group","simple"]}],"bareBorder":false,"additionalGroupByConfig":[],"showAdditionalGroupBySelector":false,"parFilterConfig":[],"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Q4 Adoptions","description":""}</properties>
+        <requested_by/>
+        <required_translations>[{"comment":"","code":"PAR_COMPONENT.04715aa2ffc8d350919df336fc4fd95f","message":"No data available."},{"comment":"","code":"PAR_COMPONENT.04715aa2ffc8d350919df336fc4fd95f","message":"There are no scores available for the selected criteria. Contact your admin for more info."},{"comment":"","code":"PAR_COMPONENT.04715aa2ffc8d350919df336fc4fd95f","message":"Q4 Adoptions"},{"comment":"","code":"PAR_COMPONENT.04715aa2ffc8d350919df336fc4fd95f","message":"Adoption"}]</required_translations>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-23 14:23:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>04715aa2ffc8d350919df336fc4fd95f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Q4 Adoptions</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_visualization_04715aa2ffc8d350919df336fc4fd95f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-23 14:23:42</sys_updated_on>
+        <type>List</type>
+    </par_visualization>
+</record_update>

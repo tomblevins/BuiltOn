@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="solution_licensing_approach" table="x_snc_built_on_s_0_solutions" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>solution_licensing_approach</element>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-08 16:10:29</sys_created_on>
+            <sys_id>934f40a90f491f1082a544d300d1b2e0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>solution_licensing_approach</sys_name>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_choice_x_snc_built_on_s_0_solutions_solution_licensing_approach</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-08 16:10:29</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>solution_licensing_approach</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Pay-As-You-Go Model</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>11bfcc6d0f491f1082a544d300d1b25d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>Pay-As-You-Go Model</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>solution_licensing_approach</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Prepaid Built On License Burn Down</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>99bfcc6d0f491f1082a544d300d1b26a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>Prepaid Built On License Burn Down</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

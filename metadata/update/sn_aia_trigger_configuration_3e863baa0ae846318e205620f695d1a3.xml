@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_trigger_configuration">
+    <sn_aia_trigger_configuration action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <business_rule/>
+        <channel display_value="">nap_and_va</channel>
+        <condition table="x_snc_built_on_s_0_solutions">sys_updated_by!=platform.ai.worker<item endquery="false" field="sys_updated_by" goto="false" newquery="false" operator="!=" or="false" value="platform.ai.worker"/>
+        </condition>
+        <description>Scores a Built On solution whenever a record is created or updated by a user. Updates made by the agent itself are excluded to prevent re-trigger loops.</description>
+        <enable_discovery>false</enable_discovery>
+        <internal_name>global.x_snc_built_on_s_0.Solution Scoring On Create Or Update</internal_name>
+        <name>Solution Scoring On Create Or Update</name>
+        <notification_script/>
+        <objective_template><![CDATA[Score the viability, desirability and feasibility of solution ${number} from 0 to 33 each, total them into the overall solution score, and save all four scores together with the scoring reasoning to the solution.]]></objective_template>
+        <portal/>
+        <profile/>
+        <run_as/>
+        <run_as_script/>
+        <run_as_user display_value="Platform AI Worker">67d120fb2ba2621056c8f4cd6e91bfbb</run_as_user>
+        <run_dayofmonth/>
+        <run_dayofweek/>
+        <run_period/>
+        <run_start/>
+        <run_time/>
+        <show_notifications>false</show_notifications>
+        <sys_class_name>sn_aia_trigger_configuration</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-10 14:49:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3e863baa0ae846318e205620f695d1a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_built_on_s_0_solutions</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_trigger_configuration_3e863baa0ae846318e205620f695d1a3</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:49:28</sys_updated_on>
+        <target_table>x_snc_built_on_s_0_solutions</target_table>
+        <trigger_flow/>
+        <trigger_flow_definition_type>record_create_or_update</trigger_flow_definition_type>
+        <trigger_strategy/>
+        <usecase/>
+    </sn_aia_trigger_configuration>
+</record_update>

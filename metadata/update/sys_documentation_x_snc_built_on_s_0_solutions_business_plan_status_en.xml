@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="business_plan_status" label="Business Plan Status" language="en" table="x_snc_built_on_s_0_solutions">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>business_plan_status</element>
+            <help/>
+            <hint/>
+            <label>Business Plan Status</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 17:53:37</sys_created_on>
+            <sys_id>1f4f40a90f491f1082a544d300d1b23f</sys_id>
+            <sys_mod_count>5</sys_mod_count>
+            <sys_name>Business Plan Status</sys_name>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_built_on_s_0_solutions_business_plan_status_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 18:07:25</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

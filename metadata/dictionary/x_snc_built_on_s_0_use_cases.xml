@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e6b81a27ff2c1310919df336fc4fd985" label="Use Cases" max_length="40" name="x_snc_built_on_s_0_use_cases" type="collection">
+        <element label="Reasoning" max_length="5000" name="reasoning" type="string"/>
+        <element label="Is Parent" max_length="40" name="is_parent" type="boolean"/>
+        <element display="true" label="Name" max_length="1000" name="name" type="string"/>
+        <element label="Parent Use Case" max_length="32" name="parent_use_case" reference="x_snc_built_on_s_0_use_cases" reference_qual="is_parent=true" reference_qual_condition="is_parent=true" type="reference"/>
+        <element label="TAM Score" max_length="40" name="tam_score" type="integer"/>
+        <index name="index">
+            <element name="parent_use_case"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">ccc8ed66ffc34710919df336fc4fd93d</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","scoreSize":"auto","scoreAlignment":"center","headingPosition":"top","sparklineStyle":"area","scoreIcon":"package-search-fill","iconStyle":"no-background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":false,"showZero":true,"wrapElements":true,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Solutions","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_solutions","filterQuery":"phase=4","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDA5NjM5NjgyOA==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"center","wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Package","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDA5NjM5NjgyOA==","id":"ZEdGaWJHVjRYM051WTE5aWRXbHNkRjl2Ymw5elh6QmZjMjlzZFhScGIyNXpNVGM1TURBNU5qTTVOamd5T0E9PTE3OTAwOTYzOTg3ODU=","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"filterPerMetric":[],"headerColor":{"themeVariable":"--now-color_alert--info-1","value":"#5eabdf"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"},"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"9fuvg6vf","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props>
+        <h>8</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Solutions","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"},{"comment":"","message":"Package","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 17:51:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a4c75b2cc3ef4b1098c326d9d0013130</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_a4c75b2cc3ef4b1098c326d9d0013130</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 17:51:40</sys_updated_on>
+        <visualization/>
+        <w>8</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Package","wrapTitle":true,"headerTitleAlignment":"center","headerColor":{"themeVariable":"--now-color_alert--info-1","value":"#5eabdf"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"}}</widget_props>
+        <x>24</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>par_dashboard_widget_a4c75b2cc3ef4b1098c326d9d0013130</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">ccc8ed66ffc34710919df336fc4fd93d</canvas><component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component><component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","scoreSize":"auto","scoreAlignment":"center","headingPosition":"top","sparklineStyle":"area","scoreIcon":"package-search-fill","iconStyle":"no-background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":false,"showZero":true,"wrapElements":true,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Solutions","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_solutions","filterQuery":"phase=4","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDA5NjM5NjgyOA==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"center","wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Package","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfc29sdXRpb25zMTc5MDA5NjM5NjgyOA==","id":"ZEdGaWJHVjRYM051WTE5aWRXbHNkRjl2Ymw5elh6QmZjMjlzZFhScGIyNXpNVGM1TURBNU5qTTVOamd5T0E9PTE3OTAwOTYzOTg3ODU=","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"filterPerMetric":[],"headerColor":{"themeVariable":"--now-color_alert--info-1","value":"#5eabdf"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"},"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"9fuvg6vf","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props><h>8</h><name/><required_translations>[{"comment":"","message":"Solutions","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"},{"comment":"","message":"Package","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.ccc8ed66ffc34710919df336fc4fd93d.a4c75b2cc3ef4b1098c326d9d0013130"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-22 17:51:40</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a4c75b2cc3ef4b1098c326d9d0013130</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_a4c75b2cc3ef4b1098c326d9d0013130</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-22 17:51:40</sys_updated_on><visualization/><w>8</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Package","wrapTitle":true,"headerTitleAlignment":"center","headerColor":{"themeVariable":"--now-color_alert--info-1","value":"#5eabdf"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"}}</widget_props><x>24</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>980119202</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 17:51:40</sys_created_on>
+        <sys_id>e0c75b2cc3ef4b1098c326d9d0013134</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0ca3eafa10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 17:51:40</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>a0c75b2ce3ef4b1042e75b793430e533</update_guid>
+        <update_guid_history>a0c75b2ce3ef4b1042e75b793430e533:980119202</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">2428176cc3ef4b1098c326d9d0013199</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 17:53:19</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>5be3542266294b6c983d7cb2470d0659</sys_id>
+        <sys_metadata>a4c75b2cc3ef4b1098c326d9d0013130</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_a4c75b2cc3ef4b1098c326d9d0013130</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_a4c75b2cc3ef4b1098c326d9d0013130">e0c75b2cc3ef4b1098c326d9d0013134</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 17:53:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="u_primary_geo" table="x_snc_built_on_s_0_import_scored_solutions">
+        <active>true</active>
+        <array>false</array>
+        <attributes>edge_encryption_enabled=true,import_attribute_name=Primary Geo</attributes>
+        <audit>false</audit>
+        <calculation/>
+        <choice>0</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label>Primary Geo</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>u_primary_geo</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="String">string</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <name>x_snc_built_on_s_0_import_scored_solutions</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 18:45:35</sys_created_on>
+        <sys_id>20634817ffb45f10919df336fc4fd91b</sys_id>
+        <sys_name>Primary Geo</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_dictionary_x_snc_built_on_s_0_import_scored_solutions_u_primary_geo</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 18:45:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>sys_dictionary_x_snc_built_on_s_0_import_scored_solutions_u_primary_geo</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_primary_geo" table="x_snc_built_on_s_0_import_scored_solutions"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=Primary Geo</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>Primary Geo</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_primary_geo</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_snc_built_on_s_0_import_scored_solutions</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>tom.blevins</sys_created_by><sys_created_on>2026-12-01 18:45:35</sys_created_on><sys_id>20634817ffb45f10919df336fc4fd91b</sys_id><sys_name>Primary Geo</sys_name><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>sys_dictionary_x_snc_built_on_s_0_import_scored_solutions_u_primary_geo</sys_update_name><sys_updated_by>tom.blevins</sys_updated_by><sys_updated_on>2026-12-01 18:45:35</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1198324971</payload_hash>
+        <record_name>Import Scored Solutions.Primary Geo</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 18:45:36</sys_created_on>
+        <sys_id>fc634817ffb45f10919df336fc4fd99f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a232ed35510000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 18:45:36</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>306348179ab45f104941989c65002c9f</update_guid>
+        <update_guid_history>306348179ab45f104941989c65002c9f:-1198324971</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 00:23:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>3e01329f2dbd4ff4a1b7f0f984574501</sys_id>
+        <sys_metadata>20634817ffb45f10919df336fc4fd91b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Primary Geo</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent display_value="">98630817ffb45f10919df336fc4fd92c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_snc_built_on_s_0_import_scored_solutions_u_primary_geo</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_snc_built_on_s_0_import_scored_solutions_u_primary_geo">fc634817ffb45f10919df336fc4fd99f</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 00:23:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

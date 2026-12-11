@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="gtm_plan_status" table="x_snc_built_on_s_0_solutions" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>gtm_plan_status</element>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:02:21</sys_created_on>
+            <sys_id>2b4f80a90f491f1082a544d300d1b227</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>gtm_plan_status</sys_name>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_choice_x_snc_built_on_s_0_solutions_gtm_plan_status</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 16:02:21</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>gtm_plan_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Not Started</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c9bf8c6d0f491f1082a544d300d1b291</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:36</sys_updated_on>
+            <value>not_started</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>gtm_plan_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>In Planning</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8dbf8c6d0f491f1082a544d300d1b292</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:36</sys_updated_on>
+            <value>in_planning</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>gtm_plan_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Active</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>41bf8c6d0f491f1082a544d300d1b294</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:37</sys_updated_on>
+            <value>active</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>gtm_plan_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Complete</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>05bf8c6d0f491f1082a544d300d1b295</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:37</sys_updated_on>
+            <value>complete</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

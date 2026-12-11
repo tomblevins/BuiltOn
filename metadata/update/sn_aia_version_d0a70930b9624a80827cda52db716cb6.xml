@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version">
+    <sn_aia_version action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability_script/>
+        <base_version/>
+        <change_description/>
+        <condition/>
+        <eval_score/>
+        <instructions>Step 1: Identify the solution.
+- Extract the solution identifier (its record number or record ID) from the task or from the context.
+- Use the Lookup Solution Record tool with solution_id to retrieve the solution profile.
+- DO NOT PROCEED if no solution is found. Report that the solution could not be located.
+
+Step 2: Gather benchmark context.
+- Use the Lookup Comparable Solutions tool with use_case and industry taken from Step 1 to see how similar solutions in the portfolio were scored.
+- Ignore the solution being scored if it appears in those results.
+- If no comparable solutions are returned, continue with Step 1 information only.
+
+Step 3: Assess three dimensions, each an integer from 0 to 33.
+- Viability: commercial strength - partner pipeline, new net annual contract value, opportunity stage, budget identified, licensing approach, executive and business owner sponsorship, business plan progress.
+- Desirability: customer demand - customer pain points addressed, value proposition, existing customers, whitespace, industry and use case fit, published market presence, go-to-market progress.
+- Feasibility: delivery confidence - maturity, phase progress, implementation approach, where the solution is being built, open issues and risks, clarity of the AI strategy, workshop and assessment progress.
+- Use these bands within the 0 to 33 scale: 0 to 8 weak or unsupported, 9 to 16 emerging, 17 to 24 solid, 25 to 33 strong.
+- Score only from evidence found in Steps 1 and 2. Sparse or missing information must pull a score toward the lower bands; use 0 only when a dimension has no supporting information at all. Keep scores consistent with how comparable solutions were scored.
+- Never award more than 33 to any single dimension.
+- Write one or two sentences of justification for each dimension.
+
+Step 4: Calculate the overall score.
+- Use the Calculate Solution Score tool with viability_score, desirability_score and feasibility_score to validate the 0 to 33 range and total the three values into an overall score of up to 99.
+
+Step 5: Compose the scoring reasoning.
+- Build a single plain text explanation of how the scores were reached, using the justifications from Step 3, in exactly this layout:
+Viability (N/33): justification.
+Desirability (N/33): justification.
+Feasibility (N/33): justification.
+Overall (N/99): one sentence on what drives the total and the single biggest opportunity to improve it.
+Benchmarks: the comparable solutions used for calibration, or state that no comparable solutions were available.
+- Replace each N with the final scores confirmed by Step 4.
+- Use plain text only. No markdown, no bullet characters, no HTML, no JSON, no record IDs and no internal field names.
+- Keep the whole explanation under 4000 characters, trimming the justifications if needed.
+
+Step 6: Save the scores and the reasoning.
+- Use the Update Solution Scores tool with solution_sys_id from Step 1, viability, desirability, feasibility and solution_total from Step 4, and reasoning from Step 5.
+- DO NOT PROCEED if the solution record ID is missing.
+- Always send all five values together in one call so the scores and the reasoning that explains them are saved consistently.
+- If the update fails, report the failure along with the scores and the reasoning you produced so they can be applied manually.
+
+Step 7: Present the results.
+- Present a plain English summary: the solution name and number, then each score out of 33 as a bulleted item with its justification, then the overall solution score out of 99 as the total of the three.
+- Confirm that the scores and the scoring reasoning were saved to the solution.
+- Do not display record IDs, internal field names or raw JSON.</instructions>
+        <label/>
+        <layer>overlay</layer>
+        <order/>
+        <short_description/>
+        <snapshot/>
+        <state>published</state>
+        <sys_class_name>sn_aia_version</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-10 14:49:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>d0a70930b9624a80827cda52db716cb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_version_d0a70930b9624a80827cda52db716cb6</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:49:29</sys_updated_on>
+        <tags/>
+        <target_id>9beede3ecd314a8a81ed859b4eb9bdac</target_id>
+        <target_table>sn_aia_agent</target_table>
+        <version_name>V1</version_name>
+        <version_number>1</version_number>
+    </sn_aia_version>
+</record_update>

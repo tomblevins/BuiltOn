@@ -1,0 +1,1374 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1002000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>br__set_solution_quadrant_from_scores</internal_name>
+        <label_cache>[{"name":"Updated_1.current","label":"Trigger - Record Updated➛Solutions Record","reference":"x_snc_built_on_s_0_solutions","reference_display":"Solutions","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"e5dfd3f0-130e-4252-9dfa-95735c9f39ed":["record"],"952046ef-0cbc-4ca9-bc77-60b3887461fd":["record"],"290c0cf6-6a5a-476c-9751-f39a57a4f6b9":["record"],"e240fcfc-e121-43c9-8b57-a0770fa38c59":["record"]},"attributes":{"":""}},{"name":"Updated_1.current.whitespace_score","label":"Trigger - Record Updated➛Solutions Record➛Whitespace Score","reference":"","reference_display":"Whitespace Score","type":"integer","base_type":"integer","parent_table_name":"x_snc_built_on_s_0_solutions","column_name":"whitespace_score","choices":[{"order":0.0}],"usedInstances":{"44d75632-e0ce-454b-aa6c-b32aee51486f":["u_white_space_score"]}},{"name":"Updated_1.current.solution_score","label":"Trigger - Record Updated➛Solutions Record➛Solution Score","reference":"","reference_display":"Solution Score","type":"integer","base_type":"integer","parent_table_name":"x_snc_built_on_s_0_solutions","column_name":"solution_score","choices":[{"order":0.0}],"usedInstances":{"44d75632-e0ce-454b-aa6c-b32aee51486f":["u_solution_score"]}}]</label_cache>
+        <master_snapshot>9cf6330bff345f10919df336fc4fd9a0</master_snapshot>
+        <master_snapshot_digest/>
+        <name>BR - Set Solution Quadrant From Scores</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>f0f6730bff345f10919df336fc4fd9ab</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d313bb4ffff05f10919df336fc4fd903</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BR - Set Solution Quadrant From Scores</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_hub_flow_d313bb4ffff05f10919df336fc4fd903</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:25:03</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_built_on_s_0_solutions">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f0f6730bff345f10919df336fc4fd9ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:16</sys_updated_on>
+        <table>x_snc_built_on_s_0_solutions</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>d313bb4ffff05f10919df336fc4fd903</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:16</sys_created_on>
+        <sys_id>b8f6730bff345f10919df336fc4fd9de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:16</sys_updated_on>
+        <trigger display_value="">f0f6730bff345f10919df336fc4fd9ab</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=d313bb4ffff05f10919df336fc4fd903^sys_idNOT INb8f6730bff345f10919df336fc4fd9de"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d313bb4ffff05f10919df336fc4fd903^sys_idNOT IN9313bb4ffff05f10919df336fc4fd908"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d313bb4ffff05f10919df336fc4fd903</id>
+        <name>BR - Set Solution Quadrant From Scores</name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:30</sys_created_on>
+        <sys_id>9313bb4ffff05f10919df336fc4fd908</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:34:30</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=9313bb4ffff05f10919df336fc4fd908"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d313bb4ffff05f10919df336fc4fd903^sys_idNOT IN19233f4ffff05f10919df336fc4fd91a,69233f4ffff05f10919df336fc4fd93f,9923fb4ffff05f10919df336fc4fd9fb"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</model>
+        <model_id>d313bb4ffff05f10919df336fc4fd903</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:38</sys_created_on>
+        <sys_id>19233f4ffff05f10919df336fc4fd91a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:44:36</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=19233f4ffff05f10919df336fc4fd91a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</model>
+        <model_id>d313bb4ffff05f10919df336fc4fd903</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:39</sys_created_on>
+        <sys_id>69233f4ffff05f10919df336fc4fd93f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:34:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=69233f4ffff05f10919df336fc4fd93f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</model>
+        <model_id>d313bb4ffff05f10919df336fc4fd903</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:38</sys_created_on>
+        <sys_id>9923fb4ffff05f10919df336fc4fd9fb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:44:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9923fb4ffff05f10919df336fc4fd9fb"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d313bb4ffff05f10919df336fc4fd903^sys_idNOT IN9523bb4ffff05f10919df336fc4fd9ba"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:38</sys_created_on>
+        <sys_id>9523bb4ffff05f10919df336fc4fd9ba</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:12</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VaW2/bNhj9K4KeNiAdJMuXOHvKclkDtA1qu91DkAkUSdnEZMoVKSVekf++j7rYsm6xI7lznxKTNHm+j+c7h7T08F33kEM9/UKfIcej+pnOuKQBR95svaLQLFWzzdFS9S0RJ0j6wVq/kEFIz3Q38Jczulx5SMJgF3kCGv2A0EC/MM/0CHkhna7FHYGZ4PvxNOmcetoNn59twbHthMyTts9tYRu28L1QMp8LGEaYgAXWX9PR01wXXjCPBJTrFw+PZ/oKBbCAVIt/L3QxhcAkBJk9amDLtHo9w+id901naDlmj1iIonOYsJiNAmJZkZRtuPRZUk4o2WSilK+AInLPvXVuxLNg/8Kc54bqdSkgxjTJ1uajnWYgacYLn2F6v1I5SFoSdEknJGfJPyWoVe6oi0JPZrmDllDAfHSlgHK5weFOF/7TJFvwlvE4prTT8zHyNp+QlAFzQkmFSrMLm0YDO8mI8MMgRj+5ubqfXNt/Xc6u3t9M7MnNdDa5u5rdXOsvcVz2t1DNmCBMsdhJOC+bDb9l1FPbxjj3I6TCzVIucMBW8hJLFmW0eznbUvnK54TF6SnRGWddYpfOWRqa+GwYtYzGuRUzVv9987lM3qTxMNo6zhgRimpoOxzlaJuPvAKarEhCPromAqct9QzuG8b/xOFUi95K4Sxq21/RQEULrfrXyw9X7y8//Xkz/T39ezu5/5j9P7sHFE+IS2FL30aE2Lmcgj4AIMUvn1DveosT2tl8DtXC+CqU4tVaSHLy8irfg5Ar3dzsXpn1cbo3ef/ABKB5gOKd0m9hslnvQL/cLMUpfvdDusAk5JrPNRwGkFupASm0bDEtBqmI5N4t0TzdIJjYo1jmmOR+EflPH5kQjM9zwdRhiQeUwXjrPKJMn9tgeOxSEMpbEhXiKQjDwaowxMTsO6OhMVKaYBqW45rGyBggl1iGMbZyqlAGU4tSFgjToTocpg0iJqi3x54XE5tCNvIVsheBo132Z6ErYqQSdNUNNLMjaD0FrSCl1kFauiFj0ny9y8mm0Do+RiASIfgGyWLc55iwhyq6nv8EatteEV0/oPPADzkpSpFaQmPwd2fEcbTQQfifZhTbEdov6ab+emq6uN2UjNaIrztQxD7FZDTsDw0QQgs00BmMxw5GPdcdDUfUIAVF3MKoxHbCSvjKZkdVbKlTxUr6RlWsP0APWwAsaePBANurYkrHSk1M+n4O9XtaUG4D1MD2lL6VRHDuMUKzvm5rvLR0tK3qtnVuuedkMBiN8AjuQlDnbp86yOz3Bmg8Glp0WKjzEpQmmLIiM0e8IYm1iJev0YAvSddp3fiPSVZBpVTW09qv46+jZL2cVap90WJV8QNNZVe72w7UphSML74oH8u/fbkoOTcg+QPad5CoU+Ann7+rQHfEqxaHu8A+iatBdmrnjAKjot1NaH3aOLfGA+Ja1So06lWp0BZMPcwTPXfsSYColkpVB5B9yzGqrOraE8MbKqpAjvxRouGs01VSzM6T0jteUqzW56usAmsvnW8B+xO5XHzg6MzqfE5t360Ua+Zq6U+OlGjOWpMLCrn14EQNK2sKxhHdJDkpl7wOmrX0yHM0G1N7UkzKta9Bhxb8kLQcx8sKvOn29ozdsUPGVs2pelB/qq43tUL3iTrbwcSIqnjWaG+HzVucs9LgcmW0y4M9ravTqKv9q13UlQ72WtTtvanp7l+B4vRdR4GeJdvQhdfgwrUAt33s0iDkNKLBjofcQvLjRi1cEaWiR1s65AzabbxAfJ483drBgPBCS4ZoyZAj2qj3hNZiN+lQYFBcqn7Tn+WhASqZJzr7g42r4T2P9HGnkAF8c77OVW22ta1dyxwPehY5x5Y5tsqvdJg519othHqItTb1yhsedTa1YPGz39zyKYclW9JYFDfPjrUlknhBxZkGJIufvMSayQIh49G/6R3e53D+CVVa2FUuVkv4qK5Wal2hgbRRke5VNlBR/0VC5Y2g8ebWEL7ZSfi9LsK33hZ+v7UPphmpNsI0ex2bX+pnh74epFdb4ON/DvhX4twmAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d313bb4ffff05f10919df336fc4fd903^sys_idNOT IN15857307ff345f10919df336fc4fd9c9,77c57f07ff345f10919df336fc4fd9df,59b57b07ff345f10919df336fc4fd99f,c0b637c7ff345f10919df336fc4fd9d9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Deprioritize</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>ad84f4fe-7dec-4f32-bce0-bf6cf99c6909</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:45:01</sys_created_on>
+        <sys_id>15857307ff345f10919df336fc4fd9c9</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:40:42</sys_updated_on>
+        <ui_id>290c0cf6-6a5a-476c-9751-f39a57a4f6b9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXW/aMBT9K5WfUZQARS1vUxHSpK6VSsdLV1mOfQFLjpPZDoUh/vuuEydktEP0odIqLU+5X/Y5x/c87YgUZEyGIOLkOhnxQTIY9OO4fzVM0tEgTfpiwAAS0iOaZYCdBnhuBMZrpkqf2O2+F4I5EDSJeGkMaLffY11IWyi2nYc2zPCVVALrZPz03CMFM3iiA0PGu6PSuZAUS0Fh60OD6Rij2xY+FjkvM8RFZZO8DZOTULn4OsEKDnk4SdwjsHGgBSCQBVMWeiRjGlnmZkvGzpSYMMDEvVbbtmMltauJrkAV9V/GNlb+QgzD2E8sADnyIEcb0iBVnV5MmGMzvIO70rTK5ZKDrdURsGClcjfdXN1wXziZ63rEsVQ107kqM31Xa0PaAzovU1oEAYVn7DnUBBezVf7y0ICcSl2JE8iqnDPVRsw5I9PSeTg7AgoqtTNWFFIvaWHytayGEUoWLRUG0ULlL3inlUsdMe5xR6gvi6aYn1TpOTPSk/iGx+Dwvkfs1t4oZu2BCmpIf5YeSU0sUKCVCpUEtNoJP8yNLNwXvGoNAfi+F9Y/7p/cNTisVrX1trP+FsX16D0MYZh2P8o4HojktQNOdL7PGWegbZwxlaCEfQN+cIaDDCE6oDWdP83xGIoX81Bs/fEBBklGcfX9t8m/a5P08tTi8evDnnXOPFhlQ63mNC2l8jdTS2PaeMK+tsusU3qfP86A2fjjsXr+t2E3FjnO3XZnL+7qQrDG5Qc44+ozeSIQ+vSm+JsVnn8Dwc9EeTIJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=15857307ff345f10919df336fc4fd9c9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Ones To Watch</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>268c2734-3d25-4341-820d-a1a995e064a2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:46:16</sys_created_on>
+        <sys_id>77c57f07ff345f10919df336fc4fd9df</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:40:42</sys_updated_on>
+        <ui_id>952046ef-0cbc-4ca9-bc77-60b3887461fd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXW/aMBT9K5WfUZQARS1vUxHSpK6VSsdLV1mOfQFLjpPZDoUh/vuuEydktEP0odIqLU+5X/Y5x/c87YgUZEyGIOLkOhnxQTIY9OO4fzVM0tEgTfpiwAAS0iOaZYCdBnhuBMZrpkqf2O2+F4I5EDSJeGkMaLffY11IWyi2nYc2zPCVVALrZPz03CMFM3iiA0PGu6PSuZAUS0Fh60OD6Rij2xY+FjkvM8RFZZO8DZOTULn4OsEKDnk4SdwjsHGgBSCQBVMWeiRjGlnmZkvGzpSYMMDEvVbbtmMltauJrkAV9V/GNlb+QgzD2E8sADnyIEcb0iBVnV5MmGMzvIO70rTK5ZKDrdURsGClcjfdXN1wXziZ63rEsVQ107kqM31Xa0PaAzovU1oEAYVn7DnUBBezVf7y0ICcSl2JE8iqnDPVRsw5I9PSeTg7AgoqtTNWFFIvaWHytayGEUoWLRUG0ULlL3inlUsdMe5xR6gvi6aYn1TpOTPSk/iGx+Dwvkfs1t4oZu2BCmpIf5YeSU0sUKCVCpUEtNoJP8yNLNwXvGoNAfi+F9Y/7p/cNTisVrX1trP+FsX16D0MYZh2P8o4Hoj+awec6HyfM85A2zhjKkEJ+wb84AwHGUJ0QGs6f5rjMRQv5qHY+uMDDJKM4ur7b5N/1ybp5anF49eHPeucebDKhlrNaVpK5W+mlsa08YR9bZdZp/Q+f5wBs/HHY/X8b8NuLHKcu+3OXtzVhWCNyw9wxtVn8kQg9OlN8TcrPP8GdngyFDIJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=77c57f07ff345f10919df336fc4fd9df"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Scale Plays</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>59383ac6-b43c-49c3-9a45-0ec4835ee79f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:45:50</sys_created_on>
+        <sys_id>59b57b07ff345f10919df336fc4fd99f</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:40:42</sys_updated_on>
+        <ui_id>e5dfd3f0-130e-4252-9dfa-95735c9f39ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxthxGtq8jYbAoGuh6fLSFSFL14lAlj1JTpOF/Pdd23Ji0q5LYYMV5ifrfp5zdQ963BEpyIREQxHFV/GYJ3GSDKNoeDmK03GSxkORMAAgAdEsB4xcM1WBxXPzgwZbqMrJQtPvFROGafetiqJEJBgipC0V2y5+H8lXUgkDmkwenwJSMoPNHBgy2Z24zkWrWAoKQ2cSlLCvwHfbsj47yBGiA9rSae03PvnBOwcL7yyMqEHFURQQ2DjQAhBPxpSFgORMC+YKsyUTZyo0GGDiTqvtIWIltcOyWGgFqmz/crax8gdCicdR89V5GSBhDm3E4Uj9PFtzNmWOzbETd5XxoXxVSI70mlEJyFil3HXf1gbclfU1tCmOparLxvvJ9W07KHIo0F0fWiqLIKCseddMWprZfFU833cgZ1I3M/KUVcGZOpyYc0amlavh7AgoyLEOzVlZSr2kpSnWsklGKHm4VHgIM1U8Y08rlzpkvMYd4pRZOEP7tDEvmJE1iS9YBpP3AbFbe62YtUcqOMN661RHzFOgzRSaEdBmQepkbmTpPmGrNXjg+8DLZARvLl583DMDHJelJ5Pd7muJwEHQOOSVwVm5/f6lRt6thTMgdVq47zCdYvRaEAWvmguR4kQIU+8ZfJ72VfDnRTD6v/7/8PqnF2/tGr86rlav5lECG2o1p2klVd2ZWhrR7kmwL5Uw77neJ4kzYHaSeGiu/3XY3Qtxarvp5w5uW4fXxMVf0MTlR9KEJ/ThRfErKTz9BDta2mQyCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=59b57b07ff345f10919df336fc4fd99f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Priority</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>2b6df502-02e0-41fa-a7de-42a6dad8d2fc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:50:07</sys_created_on>
+        <sys_id>c0b637c7ff345f10919df336fc4fd9d9</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:40:42</sys_updated_on>
+        <ui_id>e240fcfc-e121-43c9-8b57-a0770fa38c59</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxthxGtq8jYbAoGuh6fLSFSFL14lAlj1JTpOF/Pdd23Ji0q5LYYMV5ifrfp5zdQ963BEpyIREQxHFV/GYJ3GSDKNoeDmK03GSxkORMAAgAdEsB4xcM1WBxXPzgwZbqMrJQtPvFROGafetiqJEjDBESFsqtl38PpKvpBIGNJk8PgWkZAabOTBksjtxnYtWsRQUhs4kKGFfge+2ZX12kCNEB7Sl09pvfPKDdw4W3lkYUYOKoyggsHGgBSCejCkLAcmZFswVZksmzlRoMMDEnVbbQ8RKaodlsdAKVNn+5Wxj5Q+EEo+j5qvzMkDCHNqIw5H6ebbmbMocm2Mn7irjQ/mqkBzpNaMSkLFKueu+rQ24K+traFMcS1WXjfeT69t2UORQoLs+tFQWQUBZ866ZtDSz+ap4vu9AzqRuZuQpq4IzdTgx54xMK1fD2RFQkGMdmrOylHpJS1OsZZOMUPJwqfAQZqp4xp5WLnXIeI07xCmzcIb2aWNeMCNrEl+wDCbvA2K39loxa49UcIb11qmOmKdAmyk0I6DNgtTJ3MjSfcJWa/DA94GXyQjeXLz4uGcGOC5LTya73dcSgYOgccgrg7Ny+/1LjbxbC2dA6rRw32E6xei1IApeNRcixYkQpt4z+Dztq+DPi2D0f/3/4fVPL97aNX51XK1ezaMENtRqTtNKqroztTSi3ZNgXyph3nO9TxJnwOwk8dBc/+uwuxfi1HbTzx3ctg6viYu/oInLj6QJT+jDi+JXUnj6Cc9o26AyCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c0b637c7ff345f10919df336fc4fd9d9"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d313bb4ffff05f10919df336fc4fd903^sys_idNOT IN23657fc3ff345f10919df336fc4fd9fa,2763f78ffff05f10919df336fc4fd9b7,6b657fc3ff345f10919df336fc4fd9fb,af657fc3ff345f10919df336fc4fd9fc,e3657fc3ff345f10919df336fc4fd9fe"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">67657fc3ff345f10919df336fc4fd9f9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:44:37</sys_created_on>
+        <sys_id>23657fc3ff345f10919df336fc4fd9fa</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:12</sys_updated_on>
+        <ui_id>ad84f4fe-7dec-4f32-bce0-bf6cf99c6909</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUXWsbMRD8K0XPxtyXfbHfDCYQSBtoQl5KONbSyhbRSVdJZ8c1/u9d+e5s49K3QKmfbkfa2ZnV4AOzbWja4F/swnu1Nmz+423ElIkYfR+YgRrZnGlYoWYjtgXdxpo+hfKNhv3rBeEbpYXDnqQBR70BHZsfbo7CvsGqo5yz5+CUWVO7ElQlMJvJZIplXiRZniTTNONZmUv6TaEsU7o3ND72mm4kRnIq/UBrnYga0iQZMfwIaATSIAna44jVYAQE6/ZnxCGIJ6MvwEaZ0Pmr4cOrX0SeTSbxokRyxHvz57LqFzPsxCqOT01Q1nRIgJUeFmZ1W5tvnf64UpTQ6nC10tYTHzZRdFTRS5LPG7v7Pgy8V+bksD/UloM+VxBoD6s2oI/PgBprIqpqaBraTtU4u1WnZtJSj9eairHUdkdDYxzGwKPwMe0IxveEL0/wKzgVXXwlGmo+ntxXP9s4t/PRK64603TBc6easCC6LfbijqNzvMD4HRFd8pXjpFjlBb17XkxkmszSmZB5PpW8kGKWJp+Yv6XlbVzKl4flEMIyQZnfTe5KCuCfIZwWVyFcDMpvnfQxFD17RcTnLGafmMU8+zdRDK79/5LYGf5LHN9i/Do63+VEIFeepr5E7GH4U4wHe3puxa+hnXXvUe8FO/4Gm31LH14FAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">eb63bb4ffff05f10919df336fc4fd927</block>
+        <comment/>
+        <connected_to/>
+        <decision_table display_value="Built On - Map Scores to Duadrant ">ebacdb0bc3f49b1098c326d9d0013194</decision_table>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Make a decision">578e90270b2313009002cab937673a7d</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:35:53</sys_created_on>
+        <sys_id>2763f78ffff05f10919df336fc4fd9b7</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:12</sys_updated_on>
+        <ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YW1PjNhTHv4rrZxpsK3FiXnbYZZlhpi3ThaUP3V2PrAvRVJFdSSZLM/nuPfItDknYAGlnaPcJrMvRX+f8zjmChZ+Xtiituc5PjRG3yj/5/fORL5Qbg98XvsIz5p/47CsjpRW58o/8OyxLN8aFNjadYUumMEqFKSS+v2kmz92kRxkRBnZ5doqtVy1lBhaTqZBUs+a4Ams4xTLtnyweTNn7gqUSZ0yCzXfTXBAG2wWFrwmJYzTBPMgiFKIgSIIgIjhL0DgeI4w4rGs3vu+p33IhdwgMkdZ8rqnTEo6OYJllijI4j2Np2JE/w4pim+v7bkQzTC+VXA1MhbJgzneLvxrxF9geBm4dZ3Avwuq57jNtPFcP1yJq37fyH/fl9nA0dwiWRys7H0rlYSk7S6ZnqmdIlyqFZT1HLCESlHFcSvvusPrCQ+iLnL7acZdFFdMTH7m44kw23ia5LGfqlzr2fnebm+0o15NnTyG6NBBIVjhYXPQbFPjVNJ9/aCN9LlSlt5mUOcGy+8LWapGV1vl24TPJZmAIJBWFULdpofM7UW2Gq8wGtxI+BlzmczjU5e0AE3fxAbCJB+cwflYN32AtnBN+BjOweVlhl/5ZunNrNzSK08ppboEhWhT2FMzdsUaci1GTNliZOdNp7dlVSMy9SVvPpDPwnUg1M/BzszA8tvR5ZeHaifGq2DalYUgymvFkSNBoEkFpiCbDMItRFkYUYZbFvdJwWl3Iu24utP2aTYGoPlNVH9QCHAQHqxKTJ1aJDvYnsf5aYAW6ABLncaFS7sJaHX4AiKfYpJnG6kGBCjdhtbpkz+cSNh+fV5obLsc84iOehGMUREEQBiTjjCQ0QkMe43GS9bj8aJj3dqVxu/KGyyzPJcPqn4Hyqa3reVCGO8tuE4LDIvtyhoQisqQsze2U6bkw/WoYbILEGwwORRIaxhkKMAqgrG0+fkasR9JFrdS77Cl95BK7mIpeHVOvpdC9HMaunz7syyzDhGZBRhAfJlkYJBOCopgmFKoPCpPhJqhvSyGtd6m8Hz2Q512RHLqzZ3PvrMQUKo/1nk1x5/EWYpxgkBZl21/wpN+mz9pn14NGvXHzBl/dO6srio/z6wrNfviiaB3f/pNmB8ob+v8PYIPr75jWsDcttYviscrnx62naktMH0/zGXtTG/xUBgGiQhmm3XsQU+qav2LzdA6XyeerfsCosLvmDHghhb0PRgzDGt7364OaSWwZTaUwtp1aT0hcJV2tzE1/ceEmEhtTPQV/qGfWnrWUSYu/vP/1Rblco7/K5c1cfXYmXkHs1W2bhhGNMeTdeHsacr4tDX9qxO0S3aShaQ9qcvBwf1FHo9H3HvLyHvLZ8VVbMjUobSirQnWx+kdQhUo8zghDhHOeBSMO/SRMKEco5mTIaTIKV0SU6XwqLEtNgSEexrWRHsuLxceCVnkXDkipwYd2UK3vLV8utxK/L+MXyrLbqgjtq7zd+ZsT4l05JXX/+9atGthFd+K+T6b9W85/+sW03sRr0s/6GB7uwVSxQFFG4p0sBMN+vA14zLlyL4TXFx8W4D1Ed+W9kbFJ78ZtdqH7zb8gv6P7r6LrCvM9hFGQriTD0DzXf7hWsRpb/g0rwn3/0hcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">af657fc3ff345f10919df336fc4fd9fa</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:44:37</sys_created_on>
+        <sys_id>6b657fc3ff345f10919df336fc4fd9fb</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:12</sys_updated_on>
+        <ui_id>268c2734-3d25-4341-820d-a1a995e064a2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUXWvbMBT9K0PPJvjbdd4CoVDoVlhLX0YxN/pIRGXJk+SkWch/31VsJyFjb4WxPPke6Z57ztUhB2J63/XevZiFc3KtyfzHW0SkDhh+H4iGlpM5UbDiikRkC6oPNX4y6ToF+9cLQjdSMctHkg4s9npuyfxwc+T3HW8Gyjl59lbqNbZLhlUMdS3ikldZHqdZHJdJStMqE/groaoSvDc1Po6abiQGcizdRGssCxqSOI4I//BcM46DBCjHI9KCZuCN3Z8Ry4E9aXUBNlL7wV8LH07+QvK0KMJFwdERHc2fy2ZczLQTIyl/6rw0ekA8rNS0MKP6Vn8b9IeVcgG98lcr7R3y8S6IDipGSeJ5Y3bfp4H3Up8cjofKUFDnCjzuYdV77sIzcMVbJGpa6DrcTtNZs5WnZtTSztYKi5lQZodDQxxmQIPwGe4IZveIL0/wK1gZXHxFGmw+ntw3P/swd/AxKm4G03jBUSs7v0C6LR/FHaNzvEC7HRJd8lWVRb7Kcnz3LC9EEtdJzUSWlYLmgtVJ8Yn5Wxrah6V8eVhOIaxiLrK74q7CAP4ZwjK/CuFiUn7rZIwhG9kbJD5nMf3ELGbpv4mit/3/l8TB8F/i+BbiN9C5ISeMU+lw6kvAHqY/xXCwx+eW9BraGfse9F6w428YV5x5XgUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e3657fc3ff345f10919df336fc4fd9fc</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:44:37</sys_created_on>
+        <sys_id>af657fc3ff345f10919df336fc4fd9fc</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:12</sys_updated_on>
+        <ui_id>59383ac6-b43c-49c3-9a45-0ec4835ee79f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUwYrbMBD9laJzCI7txJvcAmFhYduF7rKXspixNErEypIrycmmIf/eUWwnIaW3hdKcPE+aN++NHjkw24amDf7FLr1Xa8MWP95GTJmI0feBGaiRLZiGCjUbsS3oNtb0KZRvNOxfLwjfKC0c9iQNOOoN6NjicHMU9g2WHeWCPQenzJralaAqgflcJjMssjxJsySZTVKeFpmk3wyKYkL3hsbHXtONxEhOpR9orRNRwyRJRgw/AhqBNEiC9jhiNRgBwbr9GXEI4snoC7BRJnT+avjw6heRp9NpvCiRHPHe/Lks+8UMO7GK41MTlDUdEqDSw8KsbmvzrdMfV4oSWh2uVtp64sMmio4qeknyeWN334eB98qcHPaH2nLQ5woC7aFqA/r4DKixJqKyhqah7ZSNs1t1aiYt9XitqRhLbXc0NMZhDDwKH9OOYHxP+OoEv4JT0cVXoqHm48l9+bONczsfveKyM00XPHeqCUui22Iv7jg6xwuM3xHRJV8VTvMqy+nds3wqJ8l8Mhcyy2aS51JQ8Yn5W1nexqV8eVgNISwSlNnd9K6gAP4Zwll+FcLloPzWSR9D0bOXRHzOYvqJWczSfxPF4Nr/L4md4b/E8S3Gr6PzXU4EcuVp6kvEHoY/xXiwp+dW/BraWfce9V6w42/5/5uaXgUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2b657fc3ff345f10919df336fc4fd9fd</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:44:37</sys_created_on>
+        <sys_id>e3657fc3ff345f10919df336fc4fd9fe</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:12</sys_updated_on>
+        <ui_id>2b6df502-02e0-41fa-a7de-42a6dad8d2fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUwYrbMBD9laJzCI7t2JvcAmFhYduF7rKXspiJNErEypIrycmmIf/eUWwnIaW3hdKcPE+aN++NHjkw24amDf7FLrxXa8PmP95GTJmI0feBGaiRzZmGFWo2YlvQbazpUyjfaNi/XhC+UVo47EkacNQb0LH54eYo7BusOso5ew5OmTW1K0FVArOZTAosszxJsyQpJilPy0zSr4CynNC9ofGx13QjMZJT6Qda60TUMEmSEcOPgEYgDZKgPY5YDUZAsG5/RhyCeDL6AmyUCZ2/Gj68+kXk6XQaL0okR7w3fy6rfjHDTqzi+NQEZU2HBFjpYWFWt7X51umPK0UJrQ5XK2098WETRUcVvST5vLG778PAe2VODvtDbTnocwWB9rBqA/r4DKixJqKqhqah7VSNs1t1aiYt9XitqRhLbXc0NMZhDDwKH9OOYHxP+PIEv4JT0cVXoqHm48l99bONczsfveKqM00XPHeqCQui22Iv7jg6xwuM3xHRJV+ymOarLKd3z/KpnCSzyUzILCskz6WYJatPzN/S8jYu5cvDcghhmaDM7qZ3JQXwzxAW+VUIF4PyWyd9DEXPXhHxOYvpJ2YxS/9NFINr/78kdob/Ese3GL+Oznc5EciVp6kvEXsY/hTjwZ6eW/FraGfde9R7wY6/ATr3l4JeBQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:39</sys_created_on>
+        <sys_id>21233f4ffff05f10919df336fc4fd922</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903_current_en</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:34:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:39</sys_created_on>
+        <sys_id>2d233f4ffff05f10919df336fc4fd947</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Changed Fields</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903_changed_fields_en</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:34:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:34:38</sys_created_on>
+        <sys_id>9d233f4ffff05f10919df336fc4fd915</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903_table_name_en</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:34:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d313bb4ffff05f10919df336fc4fd903"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>br__set_solution_quadrant_from_scores</internal_name>
+        <label_cache>[{"name":"Updated_1.current","label":"Trigger - Record Updated➛Solutions Record","reference":"x_snc_built_on_s_0_solutions","reference_display":"Solutions","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"e5dfd3f0-130e-4252-9dfa-95735c9f39ed":["record"],"952046ef-0cbc-4ca9-bc77-60b3887461fd":["record"],"290c0cf6-6a5a-476c-9751-f39a57a4f6b9":["record"],"e240fcfc-e121-43c9-8b57-a0770fa38c59":["record"]},"attributes":{"":""}},{"name":"Updated_1.current.whitespace_score","label":"Trigger - Record Updated➛Solutions Record➛Whitespace Score","reference":"","reference_display":"Whitespace Score","type":"integer","base_type":"integer","parent_table_name":"x_snc_built_on_s_0_solutions","column_name":"whitespace_score","choices":[{"order":0.0}],"usedInstances":{"44d75632-e0ce-454b-aa6c-b32aee51486f":["u_white_space_score"]}},{"name":"Updated_1.current.solution_score","label":"Trigger - Record Updated➛Solutions Record➛Solution Score","reference":"","reference_display":"Solution Score","type":"integer","base_type":"integer","parent_table_name":"x_snc_built_on_s_0_solutions","column_name":"solution_score","choices":[{"order":0.0}],"usedInstances":{"44d75632-e0ce-454b-aa6c-b32aee51486f":["u_solution_score"]}}]</label_cache>
+        <master>true</master>
+        <name>BR - Set Solution Quadrant From Scores</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="BR - Set Solution Quadrant From Scores">d313bb4ffff05f10919df336fc4fd903</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9cf6330bff345f10919df336fc4fd9a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:13</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_variable_value action="delete_multiple" query="document_key=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=9cf6330bff345f10919df336fc4fd9a0^sys_idNOT IN90f6330bff345f10919df336fc4fd9a3"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>9cf6330bff345f10919df336fc4fd9a0</id>
+        <name>BR - Set Solution Quadrant From Scores</name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:13</sys_created_on>
+        <sys_id>90f6330bff345f10919df336fc4fd9a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:13</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=90f6330bff345f10919df336fc4fd9a3"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=9cf6330bff345f10919df336fc4fd9a0^sys_idNOT IN18f6330bff345f10919df336fc4fd9d1,5cf6330bff345f10919df336fc4fd9c4,9cf6330bff345f10919df336fc4fd9a4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</model>
+        <model_id>9cf6330bff345f10919df336fc4fd9a0</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>18f6330bff345f10919df336fc4fd9d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=18f6330bff345f10919df336fc4fd9d1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</model>
+        <model_id>9cf6330bff345f10919df336fc4fd9a0</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>5cf6330bff345f10919df336fc4fd9c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5cf6330bff345f10919df336fc4fd9c4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</model>
+        <model_id>9cf6330bff345f10919df336fc4fd9a0</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:13</sys_created_on>
+        <sys_id>9cf6330bff345f10919df336fc4fd9a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:13</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9cf6330bff345f10919df336fc4fd9a4"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=9cf6330bff345f10919df336fc4fd9a0^sys_idNOT INacf6730bff345f10919df336fc4fd93e"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:15</sys_created_on>
+        <sys_id>acf6730bff345f10919df336fc4fd93e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:15</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=9cf6330bff345f10919df336fc4fd9a0^sys_idNOT IN28f6730bff345f10919df336fc4fd909,28f6730bff345f10919df336fc4fd93c,a0f6730bff345f10919df336fc4fd90a,acf6730bff345f10919df336fc4fd908"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Ones To Watch</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>268c2734-3d25-4341-820d-a1a995e064a2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>28f6730bff345f10919df336fc4fd909</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>952046ef-0cbc-4ca9-bc77-60b3887461fd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0XPwdhJGtq8jYbAoGuh6fLSFSFLN4lAlj1JTpOF/Pdd2bLjpV1IoQ8rzG/3U+cc3/O0I1KQMRmCiJPrZMQHyWDQj+P+1TBJR4M06YsBA0hIj2iWAXYa4LkRGK+ZKn1it/teCOZA0CTipTGg3X6PdSFtodh2Htoww1dSCayT8dNzjxTM4EYHhox3R6VzISmWgsLWhwbTMUa3LXwscl5miIvKJnkbJiehcvF1ghUc8nCSuEdg40ALQCALpiz0SMY0sszNloydKTFhgIl7rbZtx0pqVxPN2MbKX/jyMPZ9C0BmPIjQhjQIVKcXE+bYDDdzV5pWr1xysLUmAhasVO6mm6sb7gsnc12POJaqZjpXZabvakVIu6DzP0qLIKDwPD3ymtZitspfHhqQU6krSQJFlXOm2og5Z2RaOg9nR0BBpXHGikLqJS1MvpbVMELJoqXCIFqo/AXftHKpI8Y97ghVZdEU85MqPWdGehLfcA0O73vEbu2NYtYeqKCG9GfpkdTEAgVaqVBJQKtL8MPcyMJ9wafWEIDve+Ho4/7JC4PDQVW3bjtHb1Fcj97DEIZp96OM44Hov777E53v88MZaBs/TCUoYd+AH/zgIEOIDmhN509LPIbixTwUW1d8mC2SUVx9/83x75ojvTx1bvz6cF2dnQeDbKjVnKalVP5lamlMGyfY1yaZdUrvc8UZMBtXPFa//23YjTGOc7fd2Yu7uhAMcflhfrj6TE4IND69Ff5mgOffUUP/7hQJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=28f6730bff345f10919df336fc4fd909"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Priority</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>2b6df502-02e0-41fa-a7de-42a6dad8d2fc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>28f6730bff345f10919df336fc4fd93c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>e240fcfc-e121-43c9-8b57-a0770fa38c59</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K8jPKEoIRS1vUxHSpK6VSsdLV1mOfQFLjpPZDoUh/vuuEwci2nVU6sMqjSd8v3zO9TnwuCNSkDGJByJOrpIRT5M0HcTx4HKYZKM0SwYiZQBA+kSzHLByzVQFFs/1FwzYQlVOFpr+rJgwTLsfVRynYoglQtpSse3875V8JZUwoMn48alPSmbwMgeGjHcnqXPRKpaBwtKpBCXsK/DdtvRnBzlCdEAbOk38JjQ/hGRvHpKFER5UEsd9AhsHWgDiWTBloU9ypgVzhdmSsTMVBgwwcafV9lCxktrhWOJrN1b+QgDJKK4/vnoBSJNDU3E40rDFJryYMMdmOJ+7yoRSviokR1L1ggQsWKXcdTfWFNyVfvlNi2OZarvxVXJ926yHHAa0j4aRyiIIKD1bj78ht5itiuf7FuRU6nozgagqOFOHE3POyKxyHs6OgIIc59CclaXUS1qaYi3rZoSSR0uFh2ihime808qljhj3uCPcLYumGJ/U4Tkz0pP4hmOwed8ndmuvFbP2SAV36LWmWmKBAq23UK+A1rLwzdzI0n3Bq9YQgO/7wRxDeFNuyVFdBjhKpGOO3e57icBB0CTilcFduf3+pTPe7YAzILUOuG8xnWIMDhAFr+oHkeJE/pOQ6X2ddLX/UdIf/hf9Pyz67OIthfGro6A6M4/C31CrOc0qqfzN1NKYtj//9qX+Z53U+4xwBszWCA/1878Ou/03OI3ddHt7t00iOOHiw5xw+ZmcEGh8eiv8yQBPvwFk8DgeFAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=28f6730bff345f10919df336fc4fd93c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Scale Plays</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>59383ac6-b43c-49c3-9a45-0ec4835ee79f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>a0f6730bff345f10919df336fc4fd90a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>e5dfd3f0-130e-4252-9dfa-95735c9f39ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K8jPCCWEopa3qQhpUtdKpeOlqyzHvgFLjpPZDoUh/vuuEwci2nVU6sMqjSd8v3zO9TnwuCNSkAmJhiKKr+IxT+IkGUbR8HIUp+MkjYciYQBA+kSzHLByzVQFFs/1FwzYQlVOFpr+rJgwTLsfVRQlIsESIW2p2Hbx90q+kkoY0GTy+NQnJTN4mQNDJruT1LloFUtBYelMghL2FfhuW/qzgxwhOqANnSZ+E5ofQrK3CMnCCA8qjqI+gY0DLQDxZExZ6JOcacFcYbZk4kyFAQNM3Gm1PVSspHY4lvjajZW/EEA8juqPr84AaXJoKg5HGrbYhLMpc2yO87mrTCjlq0JyJFUvSEDGKuWuu7Gm4K70y29aHEtV242vkuvbZj3kMKB9NIxUFkFA6dl6/A25bL4qnu9bkDOp680EoqrgTB1OzDkj08p5ODsCCnKcQ3NWllIvaWmKtaybEUo+WCo8DDJVPOOdVi71gHGPe4C7ZYMZxqd1eMGM9CS+4Rhs3veJ3dprxaw9UsEdeq2plligQOst1CugtSx8MzeydF/wqjUE4Pt+MMcI3pRbfFSXAY4S6Zhjt/teInAQNB7wyuCu3H7/0hnvdsAZkFoH3LeYTjEGB4iCV/WDSHEi/2nI9L5Ou9r/KOmP/ov+HxZ9evGWwvjVUVCdmUfhb6jVnKaVVP5mamlE259/+1L/807qfUY4A2ZrhIf6+V+H3f4bnMZuur292yYRnHDxYU64/ExOCDQ+vRX+ZICn3xs0JMAUCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a0f6730bff345f10919df336fc4fd90a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Deprioritize</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>ad84f4fe-7dec-4f32-bce0-bf6cf99c6909</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>acf6730bff345f10919df336fc4fd908</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>290c0cf6-6a5a-476c-9751-f39a57a4f6b9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0XPwdhJGtq8jYbAoGuh6fLSFSFLN4lAlj1JTpOF/Pdd2bLjpV1IoQ8rzG/3U+cc3/O0I1KQMRmCiJPrZMQHyWDQj+P+1TBJR4M06YsBA0hIj2iWAXYa4LkRGK+ZKn1it/teCOZA0CTipTGg3X6PdSFtodh2Htoww1dSCayT8dNzjxTM4EYHhox3R6VzISmWgsLWhwbTMUa3LXwscl5miIvKJnkbJiehcvF1ghUc8nCSuEdg40ALQCALpiz0SMY0sszNloydKTFhgIl7rbZtx0pqVxPN2MbKX/jyMPZ9C0BmPIjQhjQIVKcXE+bYDDdzV5pWr1xysLUmAhasVO6mm6sb7gsnc12POJaqZjpXZabvakVIu6DzP0qLIKDwPD3ymtZitspfHhqQU6krSQJFlXOm2og5Z2RaOg9nR0BBpXHGikLqJS1MvpbVMELJoqXCIFqo/AXftHKpI8Y97ghVZdEU85MqPWdGehLfcA0O73vEbu2NYtYeqKCG9GfpkdTEAgVaqVBJQKtL8MPcyMJ9wafWEIDve+Ho4/7JC4PDQVW3bjtHb1Fcj97DEIZp96OM44FIXt/9ic73+eEMtI0fphKUsG/AD35wkCFEB7Sm86clHkPxYh6KrSs+zBbJKK6+/+b4d82RXp46N359uK7OzoNBNtRqTtNSKv8ytTSmjRPsa5PMOqX3ueIMmI0rHqvf/zbsxhjHudvu7MVdXQiGuPwwP1x9JicEGp/eCn8zwPNv6omrBBQJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=acf6730bff345f10919df336fc4fd908"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=9cf6330bff345f10919df336fc4fd9a0^sys_idNOT IN28f6330bff345f10919df336fc4fd9fe,2cf6730bff345f10919df336fc4fd905,64f6730bff345f10919df336fc4fd907,e0f6730bff345f10919df336fc4fd904,ecf6730bff345f10919df336fc4fd901"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">eb63bb4ffff05f10919df336fc4fd927</block>
+        <comment/>
+        <connected_to/>
+        <decision_table display_value="Built On - Map Scores to Duadrant ">ebacdb0bc3f49b1098c326d9d0013194</decision_table>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Make a decision">578e90270b2313009002cab937673a7d</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>28f6330bff345f10919df336fc4fd9fe</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227jNhD9FVXPriOJvikvRTbZAAG2GzTeTR/aXYHiJSZKSypJxZsa/vcOJcqWL0nsblw0aJ4SDofk4cw5w5Hnfl6aojT6U36mtbjL/NPfvnR8kVkb/D/3Mzxl/qnPvjFSGpFnfse/x7K0Ni6UNskUGzIBKxW6kPjh1k1e2kmPMiI0rPLMBBuvcmUanMlESKqYO67ACk4xTPmn840pQWGvERkM0AjzII1QiIIgDoKI4DRGw8EQYcRhQ4lTJsH1fQvnDujmobAmMskFYW78wS09b4y5ohZK2O/AWsMyygAEx1Kzjj/FGcUmVw9Li2KYXmdyZZiIzMB2vnX+psVfcGAvsH6cwbUIq+eWw8QFrjbzC2zw2KiSmFI51xptnY7mnk+Hd3eG3L2CRWe1z02ZeVjK5U66tVVrI1VmCbi1grOA5FDGcSnN+cviC18CX2Tx1YG7Lqrkn/rIJhynsglrLstp9rEmib+8ze1udteTF4eQvNSQXFZYAllGOHrw8SSf3TTZvxRZhddNypxguRxhY5RIS2NjO/eZZFPYCCAVhcjukkLl96JaDFeZdu8kDLpc5jM41Eq5i4m9eBf4iruXYL+ozLdYCRuEn2EbWLzo+PpBn0us9SoUQM7kz9IiqQPj7pBUYayWECUKcwYH3DMH12bNKQ5nesZUUsd6lSQ4J2lilUwhmiJRTMPf7erxlOthtaNHUpryuEdQfxRB7YhGvTAdoDSMKMIsHbRqx1kF2/vkYO++jKsg1TCpXNarSLXa+1hPNIwOggNLCRSA3ZVk9EKVZJd6txVzkGBeC+OBkMArmz6RJdxypDr8KEqYYJ2kCmcbdS/cZrzN+MHkHvKI93kcDlEQBUEYkJQzEtMI9fgAD+O0Re7PmnnvVkh243PkTvNcMpxtMhsQnlxWofoOZh//kTwCtcNHXwCXtpcl/jGYKDIiS8qS3EyYmgndLszBNh25y/NhfES9QYoCjAKosNuNWp+1+HhV4/GuW3iegHowM6P/BzNfS9E9BqWXDcJmo8FSTGgapATxXpyGQTwiKBrQmEKNRGHc26b7u1JI411n3o8eAPbGJId2wzO5d1FiCvXReAdrAccYEETp7o8W0m48LpoGcqP12LqgU8GKi+s6uGnZlwX6aRXUjcY+IkDRugjaLdojgti616uUBx8zrMjkUjBp8+p6vn+nU8nvmVKwNimVTfBJls9OmqDXOzF1Msmn7Kd6w9/LIEBUZJop2ypjSm2Tk7FZMoMr5rPVi8WoMI/NaYhNAms3LLqKw4ZRMYkNo4kU2jRTz4kdV4KusdoFXy2XiHWvOuof6pm1bwDKpMFf3//yXXWi1tuqTmzXgYNVHtEBBlkPd6uc810q/+BgPAbPqVwDwbK7DYmPG6PT98v9RhH1+2+v3H/mlftiWVrvvYxpTZOqll6tfqCraDgYpoQhwjlPgz6HFy+MKUdowEmP07gfrthWJrOJMCzRBYa0avvQtRQxn38uaKXnsEtKBVE13cq/5b5Y7NTNc0rZA2KjlF/tid7YHlk/xc/Bd4oBUrO7qm62JXO1tO7bGu7/KL51hpuaWe9Zar1ctKl7zMawIhpFKRk8SrSg1yaThhja4O4lhHXnfyiDPdA1Mhi787Y1sAX7MAE8+9X+JoDXKAAbwwfgiCDL5wFMs1z9YR+ylW3xN+6tkHn2GQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e3657fc3ff345f10919df336fc4fd9fc</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>2cf6730bff345f10919df336fc4fd905</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>59383ac6-b43c-49c3-9a45-0ec4835ee79f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91Uy27bMBD8lYJnwZAl2Yp9M2IECJA2QBPkUgTGmg+bKEWqJGXHNfLvXZq05LroLZdWJ+5QuzszGuhITOfbzrtns3BObjSZf3vNiNQBw/ORaGg4mRMFa65IRnagulDjkUnXKji8DAjdSsUsT0NasNjruSXz49WVZNiQw2wm8imvyyovyjyfjgta1KXAZwp1PcaBceucPKTtV2T8oQ2l81bqTaofUsvTGTSWBQrjPM8If/NcM47bBSjHM9KAZuCNPfSI5cAetRqArdQ+ymvgzcmfuLGYTMKLgqMgmrT35Sr5EmGxBA/IpaO+s71NRlLuohWMC+iUv73E4guPrZdGxxYPa3XuNqpr9JfoBOkHXHyGziEJ3galgXrSIZ62Zv/1zPJO6pMt6VIZCqqvwKN5684HPkfCFW9w0KqBtkVLV601O3lqRi7NaKOwGAll9rg0RGgENBAfobEwukN8eYJfwMqg4jOOweb3jLiDu1Xg3KAFTVz96AKTqCxpWEUbQgu1svULXLDjie571ocUtNvj6CGlaz6p1mWFmSqriRjns/GMibKcCloJhsUHpLjOuShvJjc1JvjPFE+rixQvzvSu6aYcM0O7k9M4+PcwL9PNp/vlkOjiAxNdFv9QoHH5/5DnaMFfQv0aQhwX9L5S6ZDHc8Duzz/ocHHAPEl6Ce2N/R4UDNj7L/Lt+SbqBQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2b657fc3ff345f10919df336fc4fd9fd</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>64f6730bff345f10919df336fc4fd907</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>2b6df502-02e0-41fa-a7de-42a6dad8d2fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91Uy27bMBD8lYJnwZAlWYp9M2IECJA2QBPkUgTGmiJtIhSp8mHHNfzvXVq05LroLZdGJ+5QuzszGuhAtHetd/ZZz60Va0VmP14TIlTA8HwgChpGZkTCikmSkC1IH2o81sK2EvYvA0I3QtaGxSEtGOx1zJDZ4epK1NiQwnTK05JVeZFmeZqW44xmVc7xKaGqxjiw2zojD3H7FRm3b0NpnRFqHeuH2PJ0BrWpA4VxmiaEvTumaobbOUjLEtKAqsFps+8Rw6B+VHIANkK5Tl4D71b8wo3ZZBJe5AwF0ai9L5fRlw7mC3CAXDx13vQ2aUGZ7ayoGQcv3e0l1r3w2DqhVdfiYCXP3Vr6Rn3rnCD9gIvP4C2SYG1QGqhHHfxpo3ffzyzvhDrZEi+lpiD7Chyat/Iu8DkQJlmDg5YNtC1aumyN3opTM3JpRmuJxYhLvcOlIUIjoIH4CI2F0R3iixP8AkYEFV9xDDYfE2L39laCtYMWNHH50wcmnbKoYdnZEFqoEa2b44Iti3SPSR9SUHaHo4eU8nJSrPICM5UXEz5Op+NpzfO85LTg9TRdfUCKq5Tx/GZyU2GC/05xWVykeH6md0035rjW1J+cxsF/hnkRb77cL4ZEZx+Y6Dz7jwKNyz9DnjsL/hHq1xDibkHvKxUWeTwH7P78gw4Xe8yToJfQTpu3oGDAjr8BG0yNVOoFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">af657fc3ff345f10919df336fc4fd9fa</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>e0f6730bff345f10919df336fc4fd904</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>268c2734-3d25-4341-820d-a1a995e064a2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91Uy27bMBD8lYJnwdBbsW9GjAAB0gZoglyKwFhTpE2EIlWSsuMa/vcuLVpyXfSWS6MTd6jdnRkNdCC6c23n7LOeWyvWisx+vEZEKI/h+UAUNIzMiIQVkyQiW5Cdr/FYC9tK2L+MCN0IWRsWhrRgsNcxQ2aHqytRY0MM0ymPS1ZleZxmcVwmKU2rjONTQlUlOLDfOiMPYfsVGbdvfWmdEWod6ofQ8nQGtak9hSSOI8LeHVM1w+0cpGURaUDV4LTZD4hhUD8qOQIboVwvr4F3K37hxrQo/IucoSAatA/lMvjSw3wBDpBLR11nBpu0oMz2VtSMQyfd7SXWv/DYOqFV3+JgJc/dWnaN+tY7QYYBF5+hs0iCtV6ppx508KeN3n0/s7wT6mRLuJSaghwqcGjeqnOez4EwyRoctGygbdHSZWv0VpyakUszWUssJlzqHS71EZoA9cQnaCxM7hBfnOAXMMKr+IpjsPkYEbu3txKsHbWgicufnWfSKwsalr0NvoUa0bo5LtiyQPcYDSEFZXc4ekxpVRb5KssxU1le8CSeJtOaZ1nJac7raVJ8QIqrmPHspripMMF/p7jML1I8P9O7phtyXGvanZzGwX+GeRFuvtwvxkSnH5joLP2PAo3LP0Oeewv+EepXH+J+weArFRZ5PHvs/vyD9hd7zJOgl9BOmzevYMSOvwGyFSjE6gUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">67657fc3ff345f10919df336fc4fd9f9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="BR - Set Solution Quadrant From Scores">9cf6330bff345f10919df336fc4fd9a0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>44d75632-e0ce-454b-aa6c-b32aee51486f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>ecf6730bff345f10919df336fc4fd901</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <ui_id>ad84f4fe-7dec-4f32-bce0-bf6cf99c6909</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91Uy27bMBD8lYJnwdDLVuybESNAgLQBmiCXIjDWfNhEKFIlKTuu4X/v0qIl10VvuTQ6cYfa3ZnRQAdiWt+03j2buXNyrcnsx2tCpA4Yng9EQ83JjChYcUUSsgXVhhqPTLpGwf5lQOhGKmZ5HNKAxV7PLZkdrq4kw4YUplORTnhVlGlepOkky2leFQKfCVRVhgO7rTPyELdfkfH7JpTOW6nXsX6ILU9n0FgWKGRpmhD+7rlmHLcLUI4npAbNwBu77xHLgT1qNQAbqX0nr4Z3J3/hxnw8Di8KjoJo1N6Xy+hLB4sFeEAuLfWt7W0yknLXWcG4gFb520use+Gx8dLorsXDSp27jWpr/a1zgvQDLj5D65AEb4LSQD3qEE8bs/t+Znkn9cmWeKkMBdVX4NG8VesDnwPhitc4aFlD06Cly8aarTw1I5d6tFZYjIQyO1waIjQCGoiP0FgY3SG+OMEvYGVQ8RXHYPMxIW7vbhU4N2hBE5c/28CkUxY1LDsbQgu1svFzXLDlke4x6UMK2u1w9JDSgo/LVVFipopyLLJ0mk2ZKIqJoKVg0yz9gBRXKRfFzfimwgT/neJJeZHi+ZneNd2YY2Zoe3IaB/8Z5kW8+XK/GBKdf2Cii/w/CjQu/wx57iz4R6hfQ4i7Bb2vVDrk8Ryw+/MPOlzsMU+SXkI7Y9+CggE7/gY34IyJ6gUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>5cf6330bff345f10919df336fc4fd9cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Changed Fields</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0_changed_fields_en</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>90f6330bff345f10919df336fc4fd9c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0_current_en</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:14</sys_created_on>
+        <sys_id>ecf6330bff345f10919df336fc4fd9f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0_table_name_en</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_9cf6330bff345f10919df336fc4fd9a0"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>d313bb4ffff05f10919df336fc4fd903</sys_id>
+        <latest_snapshot>9cf6330bff345f10919df336fc4fd9a0</latest_snapshot>
+        <compiler_build>glide-brazil-08-25-2026__patch2-10-22-2026_11-03-2026_2245.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=d313bb4ffff05f10919df336fc4fd903^sys_idNOT INbcf6730bff345f10919df336fc4fd9df"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.Every</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"bcf6730bff345f10919df336fc4fd9df","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>d313bb4ffff05f10919df336fc4fd903</plan_id>
+        <snapshot>59a129862f8d9b1061723d2cbfa4e35c</snapshot>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:51:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bcf6730bff345f10919df336fc4fd9df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:51:16</sys_updated_on>
+        <trigger display_value="">f0f6730bff345f10919df336fc4fd9ab</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=d313bb4ffff05f10919df336fc4fd903"/>
+</record_update>

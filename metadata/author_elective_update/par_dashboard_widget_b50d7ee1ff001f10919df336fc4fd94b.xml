@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">ed6cf2a1ff001f10919df336fc4fd943</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"columnPreferenceKey":"","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"parFilter":"","allowAdditionalGroupByPerMetric":false,"groupBy":[],"sortBy":null,"sortByOrder":"ORDERBY","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"d6pwlfo0","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","columns":"number,customer,target_won,target_closed_date,oppty,deal_size,solution.number,solution.partner,solution.innovation_name","table":"x_snc_built_on_s_0_adoption","groupByField":"","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"start","headerTitle":"Adoption Records for export","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Adoption","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_adoption","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfYWRvcHRpb24xNzkyNDQzNzUwOTc5","dataCategories":["trend","group","simple"]}],"bareBorder":false,"additionalGroupByConfig":[],"showAdditionalGroupBySelector":false,"parFilterConfig":[],"description":"","headerSectionMessage":{"text":"Header and border changes are saved on this dashboard, not in the visualization."},"dataUpdateSectionMessage":{"text":"These data update changes are saved on this dashboard, not in the visualization."}}</component_props>
+        <h>13</h>
+        <name>Adoption records for Claude</name>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"There are no scores available for the selected criteria. Contact your admin for more info."},{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"Adoption Records for export"},{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"Adoption"}]</required_translations>
+        <stored_component display_value="Adoption records for Claude">ebac3ea1ff001f10919df336fc4fd9da</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-20 15:00:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b50d7ee1ff001f10919df336fc4fd94b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Adoption records for Claude</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_b50d7ee1ff001f10919df336fc4fd94b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-20 15:00:12</sys_updated_on>
+        <visualization/>
+        <w>13</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>par_dashboard_widget_b50d7ee1ff001f10919df336fc4fd94b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">ed6cf2a1ff001f10919df336fc4fd943</canvas><component display_value="List">7ff373544303121093711347efb8f23c</component><component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"columnPreferenceKey":"","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"parFilter":"","allowAdditionalGroupByPerMetric":false,"groupBy":[],"sortBy":null,"sortByOrder":"ORDERBY","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"d6pwlfo0","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","columns":"number,customer,target_won,target_closed_date,oppty,deal_size,solution.number,solution.partner,solution.innovation_name","table":"x_snc_built_on_s_0_adoption","groupByField":"","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"start","headerTitle":"Adoption Records for export","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Adoption","sourceType":"table","tableOrViewName":"x_snc_built_on_s_0_adoption","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19idWlsdF9vbl9zXzBfYWRvcHRpb24xNzkyNDQzNzUwOTc5","dataCategories":["trend","group","simple"]}],"bareBorder":false,"additionalGroupByConfig":[],"showAdditionalGroupBySelector":false,"parFilterConfig":[],"description":"","headerSectionMessage":{"text":"Header and border changes are saved on this dashboard, not in the visualization."},"dataUpdateSectionMessage":{"text":"These data update changes are saved on this dashboard, not in the visualization."}}</component_props><h>13</h><name>Adoption records for Claude</name><required_translations>[{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"There are no scores available for the selected criteria. Contact your admin for more info."},{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"Adoption Records for export"},{"comment":"","code":"PAR_DASHBOARD.ed6cf2a1ff001f10919df336fc4fd943.b50d7ee1ff001f10919df336fc4fd94b","message":"Adoption"}]</required_translations><stored_component display_value="Adoption records for Claude">ebac3ea1ff001f10919df336fc4fd9da</stored_component><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-10-20 15:00:12</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b50d7ee1ff001f10919df336fc4fd94b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Adoption records for Claude</sys_name><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_b50d7ee1ff001f10919df336fc4fd94b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-20 15:00:12</sys_updated_on><visualization/><w>13</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1725985449</payload_hash>
+        <record_name>Adoption records for Claude</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-20 15:00:12</sys_created_on>
+        <sys_id>3d0d7ee1ff001f10919df336fc4fd94f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a159d3c3130000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-20 15:00:12</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>f90d7ee1d2001f10a444b7003a10c64e</update_guid>
+        <update_guid_history>f90d7ee1d2001f10a444b7003a10c64e:1725985449</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">372db225ff001f10919df336fc4fd9dc</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-20 15:00:53</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>01c855659945474084f7dd4771a38040</sys_id>
+        <sys_metadata>b50d7ee1ff001f10919df336fc4fd94b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Adoption records for Claude</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_b50d7ee1ff001f10919df336fc4fd94b</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_b50d7ee1ff001f10919df336fc4fd94b">3d0d7ee1ff001f10919df336fc4fd94f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-20 15:00:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

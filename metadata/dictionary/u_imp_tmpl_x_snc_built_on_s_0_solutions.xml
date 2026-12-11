@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="06a0e64cff138b10919df336fc4fd979" extends="sys_import_set_row" label="Imp Tmpl X Snc Built On S 0 Solutions" max_length="40" name="u_imp_tmpl_x_snc_built_on_s_0_solutions" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Parent Partner" label="Parent Partner" max_length="47" name="u_parent_partner" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Primary Geo" label="Primary Geo" max_length="255" name="u_primary_geo" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Business Developer" label="Business Developer" max_length="1024" name="u_business_developer" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Innovation Name" label="Innovation Name" max_length="80" name="u_innovation_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=State" label="State" max_length="40" name="u_state" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Description" label="Description" max_length="4000" name="u_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phase" label="Phase" max_length="255" name="u_phase" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Partner Use Case" label="Partner Use Case" max_length="40" name="u_partner_use_case" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Industry" label="Industry" max_length="255" name="u_industry" type="string"/>
+    </element>
+</database>

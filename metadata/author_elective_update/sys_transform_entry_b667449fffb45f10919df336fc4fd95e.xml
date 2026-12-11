@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_transform_entry">
+    <sys_transform_entry action="DELETE">
+        <choice_action>create</choice_action>
+        <coalesce>false</coalesce>
+        <coalesce_case_sensitive>false</coalesce_case_sensitive>
+        <coalesce_empty_fields>false</coalesce_empty_fields>
+        <date_format>yyyy-MM-dd HH:mm:ss</date_format>
+        <map display_value="Import Scored Solutions">4347009fffb45f10919df336fc4fd96d</map>
+        <reference_value_field/>
+        <source_field>u_number</source_field>
+        <source_script><![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]></source_script>
+        <source_table>x_snc_built_on_s_0_import_scored_solutions</source_table>
+        <sys_class_name>sys_transform_entry</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 19:03:13</sys_created_on>
+        <sys_id>b667449fffb45f10919df336fc4fd95e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_number</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_transform_entry_b667449fffb45f10919df336fc4fd95e</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 19:03:13</sys_updated_on>
+        <target_field>number</target_field>
+        <target_table>x_snc_built_on_s_0_import_solution_scores</target_table>
+        <use_source_script>false</use_source_script>
+    </sys_transform_entry>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>sys_transform_entry_b667449fffb45f10919df336fc4fd95e</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Import Scored Solutions"&gt;4347009fffb45f10919df336fc4fd96d&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_number&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;x_snc_built_on_s_0_import_scored_solutions&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;tom.blevins&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-01 19:03:13&lt;/sys_created_on&gt;&lt;sys_id&gt;b667449fffb45f10919df336fc4fd95e&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_number&lt;/sys_name&gt;&lt;sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Built On Solutions"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_b667449fffb45f10919df336fc4fd95e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;tom.blevins&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-01 19:03:13&lt;/sys_updated_on&gt;&lt;target_field&gt;number&lt;/target_field&gt;&lt;target_table&gt;x_snc_built_on_s_0_import_solution_scores&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1089895988</payload_hash>
+        <record_name>u_number</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 19:03:13</sys_created_on>
+        <sys_id>fa67449fffb45f10919df336fc4fd961</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a232fd57440000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 19:03:13</sys_updated_on>
+        <type>Field Map</type>
+        <update_guid>ba67449fb5b45f10f1d2afded3df0760</update_guid>
+        <update_guid_history>ba67449fb5b45f10f1d2afded3df0760:-1089895988</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-08 00:23:54</sys_created_on>
+        <sys_db_object display_value="" name="sys_transform_entry">sys_transform_entry</sys_db_object>
+        <sys_id>b837fa5ab7c34a3e8b869b1c250855e4</sys_id>
+        <sys_metadata>b667449fffb45f10919df336fc4fd95e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_number</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_transform_entry_b667449fffb45f10919df336fc4fd95e</sys_update_name>
+        <sys_update_version display_value="sys_transform_entry_b667449fffb45f10919df336fc4fd95e">fa67449fffb45f10919df336fc4fd961</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-08 00:23:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

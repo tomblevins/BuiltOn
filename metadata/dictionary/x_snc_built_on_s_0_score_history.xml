@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="66a35685c3c15b1098c326d9d001314f" label="Score History" max_length="40" name="x_snc_built_on_s_0_score_history" type="collection">
+        <element default="javascript:global.getNextObjNumberPadded" display="true" label="number" max_length="40" name="number" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Solution Score" max_length="40" name="solution_score" type="integer"/>
+        <element label="Whitespace Score" max_length="40" name="whitespace_score" type="integer"/>
+        <element label="Viability Score" max_length="40" name="viability_score" type="integer"/>
+        <element label="Desirability Score" max_length="40" name="desirability_score" type="integer"/>
+        <element label="Sub Whitespace Score" max_length="40" name="sub_whitespace_score" type="integer"/>
+        <element label="Feasibility Score" max_length="40" name="feasibility_score" type="integer"/>
+        <element label="Reasoning" max_length="5000" name="reasoning" type="string"/>
+        <element label="Feedback" max_length="5000" name="feedback" type="string"/>
+        <element label="Solution" max_length="32" name="solution" reference="x_snc_built_on_s_0_solutions" type="reference"/>
+        <element choice="1" label="Solution Quadrant" max_length="40" name="solution_quadrant" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Prioritize Now" sequence="0" value="4"/>
+                <element inactive_on_update="false" label="Scale Play" sequence="1" value="3"/>
+                <element inactive_on_update="false" label="Ones to Watch" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Deprioritize" sequence="3" value="1"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="solution"/>
+        </index>
+    </element>
+</database>

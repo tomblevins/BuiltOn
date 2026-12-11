@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Phase Activities &amp; Details" section_id="a3e31092c3c3c31098c326d9d00131b3" sys_domain="global" table="x_snc_built_on_s_0_solutions" version="3" view="">
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>false</is_plain_text>
+            <name/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>16d807962f4d1f1061723d2cbfa4e3f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
+            <text>Identify</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+        </sys_ui_annotation>
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>false</is_plain_text>
+            <name>package</name>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>26d807962f4d1f1061723d2cbfa4e3f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
+            <text>Package</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+        </sys_ui_annotation>
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>false</is_plain_text>
+            <name/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>6ad807962f4d1f1061723d2cbfa4e3f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
+            <text>GTM / Launch</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+        </sys_ui_annotation>
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>false</is_plain_text>
+            <name/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>9ad807962f4d1f1061723d2cbfa4e3f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
+            <text>Business Plan</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+        </sys_ui_annotation>
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>false</is_plain_text>
+            <name/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>aed807962f4d1f1061723d2cbfa4e3f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
+            <text>Adoption</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+        </sys_ui_annotation>
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>false</is_plain_text>
+            <name/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>eed807962f4d1f1061723d2cbfa4e3f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
+            <text>Design</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+        </sys_ui_annotation>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>16d807962f4d1f1061723d2cbfa4e3f3</element>
+            <position>0</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>a2d847962f4d1f1061723d2cbfa4e316</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>launch_pad_status</element>
+            <position>1</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>aed847962f4d1f1061723d2cbfa4e316</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>implementation_approach</element>
+            <position>2</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>6ad847962f4d1f1061723d2cbfa4e317</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assessment_complete</element>
+            <position>3</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>26d847962f4d1f1061723d2cbfa4e318</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>9ad807962f4d1f1061723d2cbfa4e3f3</element>
+            <position>4</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>eed847962f4d1f1061723d2cbfa4e318</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>business_plan_status</element>
+            <position>5</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>aad847962f4d1f1061723d2cbfa4e319</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>business_plan_presented_date</element>
+            <position>6</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>66d847962f4d1f1061723d2cbfa4e31a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>business_plan_sign_off</element>
+            <position>7</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>22d847962f4d1f1061723d2cbfa4e31b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>eed807962f4d1f1061723d2cbfa4e3f3</element>
+            <position>8</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>ead847962f4d1f1061723d2cbfa4e31b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>workshop_status</element>
+            <position>9</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>a6d847962f4d1f1061723d2cbfa4e31c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>workshop_date</element>
+            <position>10</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>62d847962f4d1f1061723d2cbfa4e31d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>workshop_notes</element>
+            <position>11</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>2ed847962f4d1f1061723d2cbfa4e31d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>12</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>e6d847962f4d1f1061723d2cbfa4e31e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>26d807962f4d1f1061723d2cbfa4e3f4</element>
+            <position>13</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>a2d847962f4d1f1061723d2cbfa4e31f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>solution_licensing_approach</element>
+            <position>14</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>6ed847962f4d1f1061723d2cbfa4e31f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>6ad807962f4d1f1061723d2cbfa4e3f4</element>
+            <position>15</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>2ad847962f4d1f1061723d2cbfa4e320</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>gtm_plan_status</element>
+            <position>16</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>e2d847962f4d1f1061723d2cbfa4e321</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>target_launch_qtr</element>
+            <position>17</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>aed847962f4d1f1061723d2cbfa4e321</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>gtm_plan_notes</element>
+            <position>18</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>6ad847962f4d1f1061723d2cbfa4e322</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>is_published_on_ssc</element>
+            <position>19</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>26d847962f4d1f1061723d2cbfa4e323</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ssc_published_date</element>
+            <position>20</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>eed847962f4d1f1061723d2cbfa4e323</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ssc_url</element>
+            <position>21</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>aad847962f4d1f1061723d2cbfa4e324</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>is_published_on_com_finder</element>
+            <position>22</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>66d847962f4d1f1061723d2cbfa4e325</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>com_finder_published_date</element>
+            <position>23</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>22d847962f4d1f1061723d2cbfa4e326</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>com_finder_url</element>
+            <position>24</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>ead847962f4d1f1061723d2cbfa4e326</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>partner_s_solution_url</element>
+            <position>25</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>a6d847962f4d1f1061723d2cbfa4e327</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>aed807962f4d1f1061723d2cbfa4e3f4</element>
+            <position>26</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>62d847962f4d1f1061723d2cbfa4e328</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>adoption_notes</element>
+            <position>27</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:06</sys_created_on>
+            <sys_id>2ed847962f4d1f1061723d2cbfa4e328</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phase Activities &amp; Details" display_value="Phase Activities &amp; Details" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">a3e31092c3c3c31098c326d9d00131b3</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Phase Activities &amp; Details</caption>
+            <header>false</header>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 17:34:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a3e31092c3c3c31098c326d9d00131b3</sys_id>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>x_snc_built_on_s_0_solutions</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_ui_section_a3e31092c3c3c31098c326d9d00131b3</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-29 14:18:01</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

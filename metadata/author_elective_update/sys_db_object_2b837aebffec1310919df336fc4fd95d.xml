@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="DELETE">
+        <access/>
+        <actions_access>false</actions_access>
+        <alter_access>false</alter_access>
+        <caller_access/>
+        <client_scripts_access>false</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>false</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_data_interface>false</is_data_interface>
+        <is_df_table>false</is_df_table>
+        <is_extendable>false</is_extendable>
+        <label>Imp Tmpl X Snc Built On S 0 Use Cases</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>u_imp_tmpl_x_snc_built_on_s_0_use_cases</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class display_value="Import Set Row" name="sys_import_set_row">8611de5a933203101a23f88d2803d6a4</super_class>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-11-20 15:58:04</sys_created_on>
+        <sys_id>2b837aebffec1310919df336fc4fd95d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Imp Tmpl X Snc Built On S 0 Use Cases</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_db_object_2b837aebffec1310919df336fc4fd95d</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:58:04</sys_updated_on>
+        <update_access>false</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>sys_db_object_2b837aebffec1310919df336fc4fd95d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access/><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>false</create_access><create_access_controls>false</create_access_controls><delete_access>false</delete_access><filter_extension/><is_data_interface>false</is_data_interface><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>Imp Tmpl X Snc Built On S 0 Use Cases</label><live_feed_enabled>false</live_feed_enabled><name>u_imp_tmpl_x_snc_built_on_s_0_use_cases</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class display_value="Import Set Row" name="sys_import_set_row">8611de5a933203101a23f88d2803d6a4</super_class><sys_class_name>sys_db_object</sys_class_name><sys_created_by>tom.blevins</sys_created_by><sys_created_on>2026-11-20 15:58:04</sys_created_on><sys_id>2b837aebffec1310919df336fc4fd95d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Imp Tmpl X Snc Built On S 0 Use Cases</sys_name><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>sys_db_object_2b837aebffec1310919df336fc4fd95d</sys_update_name><sys_updated_by>tom.blevins</sys_updated_by><sys_updated_on>2026-11-20 15:58:04</sys_updated_on><update_access>false</update_access><user_role/><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+        <payload_hash>589799894</payload_hash>
+        <record_name>Imp Tmpl X Snc Built On S 0 Use Cases</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-11-20 15:58:05</sys_created_on>
+        <sys_id>fb837aebffec1310919df336fc4fd988</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1f9ade3a00000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:58:05</sys_updated_on>
+        <type>Table</type>
+        <update_guid>3f837aeb10ec131037fe70d941c08087</update_guid>
+        <update_guid_history>3f837aeb10ec131037fe70d941c08087:589799894</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-07 19:04:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_db_object">sys_db_object</sys_db_object>
+        <sys_id>50ec2c43c963489bb4d2869fadbd5261</sys_id>
+        <sys_metadata>2b837aebffec1310919df336fc4fd95d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Imp Tmpl X Snc Built On S 0 Use Cases</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_db_object_2b837aebffec1310919df336fc4fd95d</sys_update_name>
+        <sys_update_version display_value="sys_db_object_2b837aebffec1310919df336fc4fd95d">fb837aebffec1310919df336fc4fd988</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-07 19:04:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

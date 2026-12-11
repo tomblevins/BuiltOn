@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="a19a8851c3c19b1098c326d9d00131c1" extends="sys_import_set_row" label="Import XLX - Scored Solutions" max_length="40" name="x_snc_built_on_s_0_import_xlx___scored_solutions" type="collection">
+        <element attributes="import_attribute_name=Desirability Score" label="Desirability Score" max_length="40" name="u_desirability_score" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Primary Geo" label="Primary Geo" max_length="40" name="u_primary_geo" type="string"/>
+        <element attributes="import_attribute_name=Whitespace Score" label="Whitespace Score" max_length="40" name="u_whitespace_score" type="integer"/>
+        <element attributes="import_attribute_name=Feasibility Score" label="Feasibility Score" max_length="40" name="u_feasibility_score" type="integer"/>
+        <element attributes="import_attribute_name=Viability Score" label="Viability Score" max_length="40" name="u_viability_score" type="integer"/>
+        <element attributes="import_attribute_name=Solution Score" label="Solution Score" max_length="40" name="u_solution_score" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Industry" label="Industry" max_length="40" name="u_industry" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Sub Use Case" label="Sub Use Case" max_length="40" name="u_sub_use_case" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Parent Use Case" label="Parent Use Case" max_length="40" name="u_parent_use_case" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phase" label="Phase" max_length="40" name="u_phase" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Child Use Case" label="Child Use Case" max_length="49" name="u_child_use_case" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Number" label="Number" max_length="40" name="u_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Innovation Name" label="Innovation Name" max_length="49" name="u_innovation_name" type="string"/>
+    </element>
+</database>

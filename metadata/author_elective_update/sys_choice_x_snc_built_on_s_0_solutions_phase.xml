@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="phase" table="x_snc_built_on_s_0_solutions" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>phase</element>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-02 16:03:27</sys_created_on>
+            <sys_id>134f40a90f491f1082a544d300d1b2c8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>phase</sys_name>
+            <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+            <sys_update_name>sys_choice_x_snc_built_on_s_0_solutions_phase</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-02 16:03:27</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Identify</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d1bfcc6d0f491f1082a544d300d1b232</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Business Plan</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>95bfcc6d0f491f1082a544d300d1b233</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Design</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>59bfcc6d0f491f1082a544d300d1b234</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Package</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1dbfcc6d0f491f1082a544d300d1b235</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>4</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Launch</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ddbfcc6d0f491f1082a544d300d1b236</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>5</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Adoption</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>91bfcc6d0f491f1082a544d300d1b238</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>6</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>No Longer Pursuing</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1dbfcc6d0f491f1082a544d300d1b245</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>7</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>phase</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Retired</label>
+            <language>en</language>
+            <name>x_snc_built_on_s_0_solutions</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:19:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ddbfcc6d0f491f1082a544d300d1b246</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:19:38</sys_updated_on>
+            <value>8</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

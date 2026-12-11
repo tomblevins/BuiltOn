@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">dc7930b5ff374f10919df336fc4fd99e</canvas>
+        <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
+        <component_props>{"html":"&lt;p&gt;&lt;span style=\"font-size: 18pt;\"&gt;&lt;strong&gt;2027 Marketing Budget = &lt;span style=\"color: rgb(224, 62, 45);\"&gt;TBD&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;"}</component_props>
+        <h>3</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"2027 Marketing Budget = TBD","code":"PAR_DASHBOARD.dc7930b5ff374f10919df336fc4fd99e.98e6197ffff78b10919df336fc4fd99a"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-14 21:04:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>98e6197ffff78b10919df336fc4fd99a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_98e6197ffff78b10919df336fc4fd99a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-14 21:04:33</sys_updated_on>
+        <visualization/>
+        <w>13</w>
+        <widget_props/>
+        <x>0</x>
+        <y>3</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>par_dashboard_widget_98e6197ffff78b10919df336fc4fd99a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">dc7930b5ff374f10919df336fc4fd99e</canvas><component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component><component_props>{"html":"&lt;p&gt;&lt;span style=\"font-size: 18pt;\"&gt;&lt;strong&gt;2027 Marketing Budget = &lt;span style=\"color: rgb(224, 62, 45);\"&gt;TBD&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;"}</component_props><h>3</h><name/><required_translations>[{"comment":"","message":"2027 Marketing Budget = TBD","code":"PAR_DASHBOARD.dc7930b5ff374f10919df336fc4fd99e.98e6197ffff78b10919df336fc4fd99a"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-10-14 21:04:33</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>98e6197ffff78b10919df336fc4fd99a</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_98e6197ffff78b10919df336fc4fd99a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-14 21:04:33</sys_updated_on><visualization/><w>13</w><widget_props/><x>0</x><y>3</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1335909063</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-14 21:04:33</sys_created_on>
+        <sys_id>dce6197ffff78b10919df336fc4fd99d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a13c3b2e2c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-14 21:04:33</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>9ce6197f6ff78b100fe1210e245e059c</update_guid>
+        <update_guid_history>9ce6197f6ff78b100fe1210e245e059c:-1335909063</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">021e0f65ff801f10919df336fc4fd959</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-20 16:14:46</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>c87d7de6088f44378ee108a23433ff31</sys_id>
+        <sys_metadata>98e6197ffff78b10919df336fc4fd99a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_98e6197ffff78b10919df336fc4fd99a</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_98e6197ffff78b10919df336fc4fd99a">dce6197ffff78b10919df336fc4fd99d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-20 16:14:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

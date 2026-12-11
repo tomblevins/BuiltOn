@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <agent display_value="Solution Scoring Agent">9beede3ecd314a8a81ed859b4eb9bdac</agent>
+        <applicability_script/>
+        <description>Writes the viability, desirability, feasibility and overall solution scores, together with the written scoring reasoning, onto one Built On solution identified by its record ID.</description>
+        <display_mode>inline</display_mode>
+        <display_output>false</display_output>
+        <document_status/>
+        <entity/>
+        <entity_id/>
+        <execution_mode>autopilot</execution_mode>
+        <inputs>[{"name":"solution_sys_id","value":"","description":"Record ID of the solution to update","mandatory":true,"invalidMessage":null},{"name":"viability","value":"","description":"Viability score from 0 to 33","mandatory":true,"invalidMessage":null},{"name":"desirability","value":"","description":"Desirability score from 0 to 33","mandatory":true,"invalidMessage":null},{"name":"feasibility","value":"","description":"Feasibility score from 0 to 33","mandatory":true,"invalidMessage":null},{"name":"solution_total","value":"","description":"Total of the viability, desirability and feasibility scores, from 0 to 99","mandatory":true,"invalidMessage":null},{"name":"reasoning","value":"","description":"Plain text explanation of how each score was reached, under 4000 characters","mandatory":true,"invalidMessage":null},{"name":"crudInputs","value":{"operation":"update","table":{"value":"x_snc_built_on_s_0_solutions","displayValue":"x_snc_built_on_s_0_solutions"},"query":"sys_id={{solution_sys_id}}","fieldValues":[{"field":{"id":"viability_score","sublabel":"viability_score","excludedOperators":[],"label":"viability_score","type":"string","dictionaryAttributes":[],"name":"viability_score"},"value":{"fieldValue":"{{viability}}"}},{"field":{"id":"desirability_score","sublabel":"desirability_score","excludedOperators":[],"label":"desirability_score","type":"string","dictionaryAttributes":[],"name":"desirability_score"},"value":{"fieldValue":"{{desirability}}"}},{"field":{"id":"feasibility_score","sublabel":"feasibility_score","excludedOperators":[],"label":"feasibility_score","type":"string","dictionaryAttributes":[],"name":"feasibility_score"},"value":{"fieldValue":"{{feasibility}}"}},{"field":{"id":"solution_score","sublabel":"solution_score","excludedOperators":[],"label":"solution_score","type":"string","dictionaryAttributes":[],"name":"solution_score"},"value":{"fieldValue":"{{solution_total}}"}},{"field":{"id":"reasoning","sublabel":"reasoning","excludedOperators":[],"label":"reasoning","type":"string","dictionaryAttributes":[],"name":"reasoning"},"value":{"fieldValue":"{{reasoning}}"}}]},"description":"Update operation configuration","mandatory":true,"invalidMessage":null}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Update Solution Scores</name>
+        <output_transformation_strategy/>
+        <post_message>Scores and scoring reasoning saved to the solution record.</post_message>
+        <post_processing_script/>
+        <pre_message>Saving the scores and scoring reasoning to the solution record...</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-10 14:49:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ea15b91a843146eb89ce596e8c299cdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update Solution Scores</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_ea15b91a843146eb89ce596e8c299cdb</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:49:28</sys_updated_on>
+        <timeout/>
+        <tool display_value="Update Solution Scores">8f83a753885b438e8728fb91a6cc9500</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <wait_for_widget_interaction>false</wait_for_widget_interaction>
+        <widgets/>
+    </sn_aia_agent_tool_m2m>
+</record_update>

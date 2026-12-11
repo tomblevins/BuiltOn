@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">67b8ed66ffc34710919df336fc4fd901</canvas>
+        <component display_value="Image">15fe506403f8a98575b6df59008ea8f1</component>
+        <component_props>{"src":"upload_Built_On_Logo_1790101345572_nfcorv.png","sources":[],"fit":"scale-down","position":"center center","width":80,"alt":"","configAria":"{\"link\":{}}","supportRtl":false,"showHeader":false,"bareBorder":false,"showBorder":false}</component_props>
+        <h>5</h>
+        <name/>
+        <required_translations>[]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 18:25:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d47fd7a8c3238b1098c326d9d00131b7</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_d47fd7a8c3238b1098c326d9d00131b7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 18:51:11</sys_updated_on>
+        <visualization/>
+        <w>3</w>
+        <widget_props>{"bareBorder":false,"showBorder":false}</widget_props>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>par_dashboard_widget_d47fd7a8c3238b1098c326d9d00131b7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">67b8ed66ffc34710919df336fc4fd901</canvas><component display_value="Image">15fe506403f8a98575b6df59008ea8f1</component><component_props>{"src":"upload_Built_On_Logo_1790101345572_nfcorv.png","sources":[],"fit":"scale-down","position":"center center","width":80,"alt":"","configAria":"{\"link\":{}}","supportRtl":false,"showHeader":false,"bareBorder":false,"showBorder":false}</component_props><h>5</h><name/><required_translations>[]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-22 18:25:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d47fd7a8c3238b1098c326d9d00131b7</sys_id><sys_mod_count>6</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_d47fd7a8c3238b1098c326d9d00131b7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-22 18:51:11</sys_updated_on><visualization/><w>3</w><widget_props>{"bareBorder":false,"showBorder":false}</widget_props><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1891477363</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 18:51:11</sys_created_on>
+        <sys_id>80652f24c3638b1098c326d9d0013106</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0ca752a650000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 18:51:11</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>80652f2462638b10da0182a3975e8005</update_guid>
+        <update_guid_history>80652f2462638b10da0182a3975e8005:-1891477363,e555ab2433638b10b19b1dbec1dc924b:2111104108,52452b24b5638b10f8551540b26182a6:-897349108,bd24a7a025638b10728832a0c8cb4ad8:-547086856,0b04a7a095638b107544c0112d8ba7db:-1131858506,9dcf13e8ed238b1006e511a976779a15:-547086856,507fd7a827238b10bf6e3e2fddc34bba:-1837297625</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">3e2e6fe0c3a38b1098c326d9d00131d8</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-22 19:29:35</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>16e3834e908243b9bec10c3fe5a682a9</sys_id>
+        <sys_metadata>d47fd7a8c3238b1098c326d9d00131b7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_d47fd7a8c3238b1098c326d9d00131b7</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_d47fd7a8c3238b1098c326d9d00131b7">80652f24c3638b1098c326d9d0013106</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-22 19:29:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

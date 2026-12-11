@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_tool">
+    <sn_aia_tool action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Validates that the viability, desirability and feasibility scores are integers between 0 and 33 and returns their total, up to 99, as the overall solution score.</description>
+        <input_schema>[{"name":"viability_score","description":"Viability score from 0 to 33","mandatory":true},{"name":"desirability_score","description":"Desirability score from 0 to 33","mandatory":true},{"name":"feasibility_score","description":"Feasibility score from 0 to 33","mandatory":true}]</input_schema>
+        <name>Calculate Solution Score</name>
+        <record_type>template</record_type>
+        <script><![CDATA[(function (inputs) {
+    var MAX_DIMENSION_SCORE = 33;
+
+    function normalize(value) {
+        var parsed = parseInt(value, 10);
+        if (isNaN(parsed)) {
+            return { valid: false, value: 0 };
+        }
+        if (parsed < 0) {
+            return { valid: false, value: 0 };
+        }
+        if (parsed > MAX_DIMENSION_SCORE) {
+            return { valid: false, value: MAX_DIMENSION_SCORE };
+        }
+        return { valid: true, value: parsed };
+    }
+
+    var viability = normalize(inputs.viability_score);
+    var desirability = normalize(inputs.desirability_score);
+    var feasibility = normalize(inputs.feasibility_score);
+
+    var adjusted = [];
+    if (!viability.valid) adjusted.push('viability_score');
+    if (!desirability.valid) adjusted.push('desirability_score');
+    if (!feasibility.valid) adjusted.push('feasibility_score');
+
+    return {
+        status: 'success',
+        viability_score: viability.value,
+        desirability_score: desirability.value,
+        feasibility_score: feasibility.value,
+        solution_score: viability.value + desirability.value + feasibility.value,
+        adjusted_inputs: adjusted,
+        max_dimension_score: MAX_DIMENSION_SCORE,
+        max_solution_score: MAX_DIMENSION_SCORE * 3,
+        message: adjusted.length
+            ? 'One or more scores were outside 0-' + MAX_DIMENSION_SCORE + ' and were clamped: ' + adjusted.join(', ')
+            : 'All scores were within the 0-' + MAX_DIMENSION_SCORE + ' range.'
+    };
+})(inputs);]]></script>
+        <sys_class_name>sn_aia_tool</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-10 14:49:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>13888fdb920c4b1c8994a8fa83bf9f29</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Calculate Solution Score</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_tool_13888fdb920c4b1c8994a8fa83bf9f29</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:49:28</sys_updated_on>
+        <target_document/>
+        <target_document_table>sn_aia_tool</target_document_table>
+        <type>script</type>
+    </sn_aia_tool>
+</record_update>

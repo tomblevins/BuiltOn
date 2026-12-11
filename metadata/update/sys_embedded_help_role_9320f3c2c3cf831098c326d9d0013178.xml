@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_snc_built_on_s_0.admin" name="x_snc_built_on_s_0.admin">6220f3c2c3cf831098c326d9d001311c</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-02 14:57:51</sys_created_on>
+        <sys_id>9320f3c2c3cf831098c326d9d0013178</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>6220f3c2c3cf831098c326d9d001311c</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_embedded_help_role_9320f3c2c3cf831098c326d9d0013178</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-02 14:57:51</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

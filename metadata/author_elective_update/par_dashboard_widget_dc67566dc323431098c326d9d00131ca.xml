@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">d35fbd1dc3a78f1098c326d9d001316f</canvas>
+        <component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component>
+        <component_props>{"filterId":"1k3cjog7hgnplh54rlhs","filterName":"Partner","filterCustomId":"","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"table":"core_company","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"partner","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}}],"defaultSelectedItems":[],"defaultSelectedDateRange":{"range":""},"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"535fbd1dc3a78f1098c326d9d001316a","isDashboard":true,"isGroup":false,"value":[]}</component_props>
+        <h>8</h>
+        <name/>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.dc67566dc323431098c326d9d00131ca","message":"Partner"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.dc67566dc323431098c326d9d00131ca","message":"Apply"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 15:44:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dc67566dc323431098c326d9d00131ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>par_dashboard_widget_dc67566dc323431098c326d9d00131ca</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-25 15:44:20</sys_updated_on>
+        <visualization/>
+        <w>6</w>
+        <widget_props/>
+        <x>7</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>par_dashboard_widget_dc67566dc323431098c326d9d00131ca</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">d35fbd1dc3a78f1098c326d9d001316f</canvas><component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component><component_props>{"filterId":"1k3cjog7hgnplh54rlhs","filterName":"Partner","filterCustomId":"","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"table":"core_company","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"partner","table":"x_snc_built_on_s_0_solutions","primaryKey":"sys_id"}}],"defaultSelectedItems":[],"defaultSelectedDateRange":{"range":""},"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"535fbd1dc3a78f1098c326d9d001316a","isDashboard":true,"isGroup":false,"value":[]}</component_props><h>8</h><name/><required_translations>[{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.dc67566dc323431098c326d9d00131ca","message":"Partner"},{"comment":"","code":"PAR_DASHBOARD.d35fbd1dc3a78f1098c326d9d001316f.dc67566dc323431098c326d9d00131ca","message":"Apply"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-25 15:44:20</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>dc67566dc323431098c326d9d00131ca</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>par_dashboard_widget_dc67566dc323431098c326d9d00131ca</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-25 15:44:20</sys_updated_on><visualization/><w>6</w><widget_props/><x>7</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-995740776</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 15:44:20</sys_created_on>
+        <sys_id>9067566dc323431098c326d9d00131ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0d93d2e8e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-25 15:44:20</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>5067566dac234310e4c8f254a33ef3cd</update_guid>
+        <update_guid_history>5067566dac234310e4c8f254a33ef3cd:-995740776</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">c7771a6dc323431098c326d9d0013193</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-25 15:44:48</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>0adcd17f91bc4e6096d6d94a50ec8400</sys_id>
+        <sys_metadata>dc67566dc323431098c326d9d00131ca</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_dc67566dc323431098c326d9d00131ca</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_dc67566dc323431098c326d9d00131ca">9067566dc323431098c326d9d00131ce</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-25 15:44:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

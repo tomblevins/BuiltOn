@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_aix_page_metric">
+    <sys_aix_page_metric action="INSERT_OR_UPDATE">
+        <api_call_count>3</api_call_count>
+        <api_call_time_ms>6304</api_call_time_ms>
+        <app>aia</app>
+        <client_state>interrupted</client_state>
+        <client_ttfb_ms/>
+        <cls/>
+        <csr_fallback_reason/>
+        <device_type>desktop</device_type>
+        <fcp_ms/>
+        <html_parse_ms/>
+        <hydrate_ms/>
+        <interaction_id>ap0wsumgihy5</interaction_id>
+        <interrupt_reason>superseded</interrupt_reason>
+        <isolate_acquire_ms>0</isolate_acquire_ms>
+        <js_parse_ms/>
+        <lcp_ms/>
+        <loader_source>server-page-data</loader_source>
+        <navigation_type>spa</navigation_type>
+        <page_load_time_ms>17211</page_load_time_ms>
+        <page_path>/activity</page_path>
+        <phase_loaders_ms>6317</phase_loaders_ms>
+        <phase_modules_ms>0</phase_modules_ms>
+        <phase_render_ms/>
+        <phase_server_scripts_ms/>
+        <render_mode>ssr</render_mode>
+        <route_change_to_loaders_complete_ms>9501</route_change_to_loaders_complete_ms>
+        <screen_height>1152</screen_height>
+        <screen_width>2048</screen_width>
+        <service_state>received</service_state>
+        <session>731B91CA2F4D9B1061723D2CBFA4E32B</session>
+        <span_id>10fa3c5e12b11583</span_id>
+        <sys_class_name>sys_aix_page_metric</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-10 15:00:10</sys_created_on>
+        <sys_id>2e1629ce2f8d9b1061723d2cbfa4e330</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>ap0wsumgihy5</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_aix_page_metric_2e1629ce2f8d9b1061723d2cbfa4e330</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:00:20</sys_updated_on>
+        <timezone>America/Chicago</timezone>
+        <trace_id>c88eb2fbe03d4eff977356a5321b5aa0</trace_id>
+        <ttfb_ms>6332</ttfb_ms>
+        <url>/aiux/aia/page/activity?dev=true</url>
+        <valkey_hits>271</valkey_hits>
+        <valkey_misses>3</valkey_misses>
+    </sys_aix_page_metric>
+</record_update>

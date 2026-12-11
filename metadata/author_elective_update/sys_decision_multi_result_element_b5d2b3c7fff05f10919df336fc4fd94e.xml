@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_decision_multi_result_element">
+    <sys_decision_multi_result_element action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>u_quadrant_value</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Quadrant Value</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Built On - Map Scores to Duadrant ">ebacdb0bc3f49b1098c326d9d0013194</model>
+        <model_id>ebacdb0bc3f49b1098c326d9d0013194</model_id>
+        <model_table/>
+        <name>var__m_sys_decision_multi_result_element_ebacdb0bc3f49b1098c326d9d0013194</name>
+        <next_element/>
+        <order>100</order>
+        <parent/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_decision_multi_result_element</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:33:18</sys_created_on>
+        <sys_id>b5d2b3c7fff05f10919df336fc4fd94e</sys_id>
+        <sys_name>Quadrant Value</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_decision_multi_result_element_b5d2b3c7fff05f10919df336fc4fd94e</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:33:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_decision_multi_result_element>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>623b25162b7ac7d4f4b4f9f66e91bf8f</instance_id>
+        <instance_name>builton</instance_name>
+        <merge_base/>
+        <name>sys_decision_multi_result_element_b5d2b3c7fff05f10919df336fc4fd94e</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_decision_multi_result_element"&gt;&lt;sys_decision_multi_result_element action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_quadrant_value&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value="Integer"&gt;integer&lt;/internal_type&gt;&lt;label&gt;Quadrant Value&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;model display_value="Built On - Map Scores to Duadrant "&gt;ebacdb0bc3f49b1098c326d9d0013194&lt;/model&gt;&lt;model_id&gt;ebacdb0bc3f49b1098c326d9d0013194&lt;/model_id&gt;&lt;model_table/&gt;&lt;name&gt;var__m_sys_decision_multi_result_element_ebacdb0bc3f49b1098c326d9d0013194&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;parent/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_only_option/&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_decision_multi_result_element&lt;/sys_class_name&gt;&lt;sys_created_by&gt;tom.blevins&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-01 17:33:18&lt;/sys_created_on&gt;&lt;sys_id&gt;b5d2b3c7fff05f10919df336fc4fd94e&lt;/sys_id&gt;&lt;sys_name&gt;Quadrant Value&lt;/sys_name&gt;&lt;sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Built On Solutions"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_decision_multi_result_element_b5d2b3c7fff05f10919df336fc4fd94e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;tom.blevins&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-01 17:33:18&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_decision_multi_result_element&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1062993820</payload_hash>
+        <record_name>Quadrant Value</record_name>
+        <reverted_from/>
+        <source>1620b3c2c3cf831098c326d9d00131c6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:33:18</sys_created_on>
+        <sys_id>71d27f0ffff05f10919df336fc4fd9b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a232ab068e0000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:33:18</sys_updated_on>
+        <type>Result</type>
+        <update_guid>79d27f0f0af05f10999a16b9c9bb79aa</update_guid>
+        <update_guid_history>79d27f0f0af05f10999a16b9c9bb79aa:1062993820,39d27f0ff1f05f10ab24b3551f1531a3:-1719819914,b1d27f0f6df05f103e921b060421c78f:1062993820</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-01 17:39:53</sys_created_on>
+        <sys_db_object display_value="" name="sys_decision_multi_result_element">sys_decision_multi_result_element</sys_db_object>
+        <sys_id>4f81d20bbea84814a9f93dde39ef7b10</sys_id>
+        <sys_metadata>b5d2b3c7fff05f10919df336fc4fd94e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Quadrant Value</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sys_decision_multi_result_element_b5d2b3c7fff05f10919df336fc4fd94e</sys_update_name>
+        <sys_update_version display_value="sys_decision_multi_result_element_b5d2b3c7fff05f10919df336fc4fd94e">71d27f0ffff05f10919df336fc4fd9b8</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-01 17:39:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
