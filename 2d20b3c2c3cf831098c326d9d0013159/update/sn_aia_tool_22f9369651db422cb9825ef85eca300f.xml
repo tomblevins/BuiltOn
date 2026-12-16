@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_tool">
+    <sn_aia_tool action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Calculate Whitespace Score computes a whitespace score between 0 and 100 for a solution by weighting use case saturation against market potential using the active scoring rules. Requires the solution identifier, the use case identifier and the market potential rating.</description>
+        <input_schema>[{"name":"solution_id","description":"Record identifier of the solution being scored.","mandatory":true},{"name":"use_case_id","description":"Record identifier of the use case the solution addresses.","mandatory":true},{"name":"market_potential_rating","description":"Market potential rating of that use case.","mandatory":false}]</input_schema>
+        <name>Calculate Whitespace Score</name>
+        <record_type>custom</record_type>
+        <script><![CDATA[(function (inputs) {
+    var SOLUTIONS = 'x_snc_built_on_s_0_solutions';
+    var USE_CASES = 'x_snc_built_on_s_0_use_cases';
+    var WS_RULES = 'x_snc_built_on_s_0_ws_rule';
+
+    function clamp(n) {
+        if (isNaN(n)) {
+            return 0;
+        }
+        return Math.max(0, Math.min(100, Math.round(n)));
+    }
+
+    var solutionId = String(inputs.solution_id || '').trim();
+    var useCaseId = String(inputs.use_case_id || '').trim();
+
+    if (!useCaseId) {
+        return { status: 'error', message: 'No use case was supplied, so the whitespace opportunity cannot be measured.' };
+    }
+
+    var uc = new GlideRecordSecure(USE_CASES);
+    if (!uc.get(useCaseId)) {
+        return { status: 'error', message: 'The supplied use case could not be found.' };
+    }
+    var useCaseName = uc.getValue('name');
+
+    var tam = parseInt(uc.getValue('tam_score'), 10);
+    if (isNaN(tam) || tam < 0) {
+        tam = 0;
+    }
+
+    var maxTam = 0;
+    var tamAgg = new GlideAggregate(USE_CASES);
+    tamAgg.addAggregate('MAX', 'tam_score');
+    tamAgg.query();
+    if (tamAgg.next()) {
+        maxTam = parseInt(tamAgg.getAggregate('MAX', 'tam_score'), 10);
+    }
+    if (isNaN(maxTam) || maxTam <= 0) {
+        maxTam = tam > 0 ? tam : 1;
+    }
+    var tamPoints = clamp((tam / maxTam) * 100);
+
+    var matchQuery = 'parent_use_case=' + useCaseId + '^ORchild_use_case=' + useCaseId;
+    var matching = 0;
+    var matchAgg = new GlideAggregate(SOLUTIONS);
+    matchAgg.addEncodedQuery(matchQuery);
+    matchAgg.addAggregate('COUNT');
+    matchAgg.query();
+    if (matchAgg.next()) {
+        matching = parseInt(matchAgg.getAggregate('COUNT'), 10) || 0;
+    }
+
+    if (solutionId) {
+        var self = new GlideRecordSecure(SOLUTIONS);
+        if (self.get(solutionId)) {
+            var ownParent = String(self.getValue('parent_use_case') || '');
+            var ownChild = String(self.getValue('child_use_case') || '');
+            if (ownParent === useCaseId || ownChild === useCaseId) {
+                matching = matching - 1;
+            }
+        }
+    }
+    if (matching < 0) {
+        matching = 0;
+    }
+
+    var busiest = 0;
+    var satAgg = new GlideAggregate(SOLUTIONS);
+    satAgg.addNotNullQuery('parent_use_case');
+    satAgg.addAggregate('COUNT');
+    satAgg.groupBy('parent_use_case');
+    satAgg.query();
+    while (satAgg.next()) {
+        var groupCount = parseInt(satAgg.getAggregate('COUNT'), 10) || 0;
+        if (groupCount > busiest) {
+            busiest = groupCount;
+        }
+    }
+    var saturationPoints = busiest > 0 ? clamp((1 - (matching / busiest)) * 100) : 100;
+
+    var pointsBySignal = { saturation: saturationPoints, tam_score: tamPoints };
+
+    var rules = new GlideRecordSecure(WS_RULES);
+    rules.addQuery('category', 'whitespace');
+    rules.addQuery('active', true);
+    rules.query();
+
+    var weighted = 0;
+    var totalWeight = 0;
+    var breakdown = [];
+    while (rules.next()) {
+        var signalName = String(rules.getValue('signal_value_name') || '');
+        if (!pointsBySignal.hasOwnProperty(signalName)) {
+            continue;
+        }
+        var weight = parseFloat(rules.getValue('weight'));
+        if (isNaN(weight) || weight <= 0) {
+            continue;
+        }
+        var points = pointsBySignal[signalName];
+        weighted += points * weight;
+        totalWeight += weight;
+        breakdown.push({
+            rule: rules.getValue('label'),
+            signal: signalName,
+            points: points,
+            weight: weight
+        });
+    }
+
+    if (totalWeight <= 0) {
+        return { status: 'error', message: 'No active whitespace scoring rules matched the available signals, so no score was calculated.' };
+    }
+
+    return {
+        status: 'success',
+        whitespace_score: clamp(weighted / totalWeight),
+        use_case: useCaseName,
+        market_potential_rating: tam,
+        highest_market_potential_rating: maxTam,
+        market_potential_points: tamPoints,
+        saturation_points: saturationPoints,
+        existing_solutions_on_use_case: matching,
+        most_crowded_use_case_solution_count: busiest,
+        breakdown: breakdown
+    };
+})(inputs);]]></script>
+        <sys_class_name>sn_aia_tool</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 20:49:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>22f9369651db422cb9825ef85eca300f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Calculate Whitespace Score</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_tool_22f9369651db422cb9825ef85eca300f</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 20:49:12</sys_updated_on>
+        <target_document/>
+        <target_document_table>sn_aia_tool</target_document_table>
+        <type>script</type>
+    </sn_aia_tool>
+</record_update>

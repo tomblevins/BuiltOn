@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_tool">
+    <sn_aia_tool action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Apply Whitespace And Solution Scores saves a whitespace score between 0 and 100 onto a solution and re-totals its viability, desirability and feasibility ratings into the overall solution score. Requires the solution identifier and the whitespace score.</description>
+        <input_schema>[{"name":"solution_id","description":"Record identifier or number of the solution to update.","mandatory":true},{"name":"whitespace_score","description":"The calculated whitespace score between 0 and 100.","mandatory":true}]</input_schema>
+        <name>Apply Whitespace And Solution Scores</name>
+        <record_type>custom</record_type>
+        <script><![CDATA[(function (inputs) {
+    var SOLUTIONS = 'x_snc_built_on_s_0_solutions';
+
+    var solutionId = String(inputs.solution_id || '').trim();
+    if (!solutionId) {
+        return { status: 'error', message: 'No solution was supplied, so nothing was updated.' };
+    }
+
+    var score = parseInt(inputs.whitespace_score, 10);
+    if (isNaN(score)) {
+        return { status: 'error', message: 'The whitespace score supplied was not a number, so nothing was updated.' };
+    }
+    score = Math.max(0, Math.min(100, score));
+
+    var gr = new GlideRecordSecure(SOLUTIONS);
+    if (!gr.get(solutionId)) {
+        gr = new GlideRecordSecure(SOLUTIONS);
+        gr.addQuery('number', solutionId);
+        gr.setLimit(1);
+        gr.query();
+        if (!gr.next()) {
+            return { status: 'error', message: 'The solution could not be found.' };
+        }
+    }
+
+    function num(field) {
+        var value = parseInt(gr.getValue(field), 10);
+        return isNaN(value) ? 0 : value;
+    }
+
+    var viability = num('viability_score');
+    var desirability = num('desirability_score');
+    var feasibility = num('feasibility_score');
+    var solutionScore = viability + desirability + feasibility;
+
+    var currentWhitespace = parseInt(gr.getValue('whitespace_score'), 10);
+    var currentSolution = parseInt(gr.getValue('solution_score'), 10);
+
+    if (currentWhitespace === score && currentSolution === solutionScore) {
+        return {
+            status: 'unchanged',
+            message: 'The scores already match the calculated values, so no update was made.',
+            number: gr.getValue('number'),
+            whitespace_score: score,
+            solution_score: solutionScore
+        };
+    }
+
+    gr.setValue('whitespace_score', score);
+    gr.setValue('solution_score', solutionScore);
+    if (!gr.update()) {
+        return { status: 'error', message: 'The solution could not be updated. Check write access to the record.' };
+    }
+
+    return {
+        status: 'success',
+        number: gr.getValue('number'),
+        whitespace_score: score,
+        solution_score: solutionScore,
+        viability_score: viability,
+        desirability_score: desirability,
+        feasibility_score: feasibility
+    };
+})(inputs);]]></script>
+        <sys_class_name>sn_aia_tool</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 20:49:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ce9cd735da8f4ff18039a49ac9b82ca0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Apply Whitespace And Solution Scores</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_tool_ce9cd735da8f4ff18039a49ac9b82ca0</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 20:49:12</sys_updated_on>
+        <target_document/>
+        <target_document_table>sn_aia_tool</target_document_table>
+        <type>script</type>
+    </sn_aia_tool>
+</record_update>

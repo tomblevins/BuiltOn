@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_team">
+    <sn_aia_team action="INSERT_OR_UPDATE">
+        <description>Scores solution records using the whitespace scoring agent and updates the whitespace field whenever a solution record is created or updated. Intended for teams managing solution data and automated record enrichment.</description>
+        <name>Whitespace Scoring Workflow</name>
+        <sys_class_name>sn_aia_team</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>942dd93f0f09db5082a544d300d1b2ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Whitespace Scoring Workflow</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_team_942dd93f0f09db5082a544d300d1b2ca</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:21</sys_updated_on>
+    </sn_aia_team>
+</record_update>

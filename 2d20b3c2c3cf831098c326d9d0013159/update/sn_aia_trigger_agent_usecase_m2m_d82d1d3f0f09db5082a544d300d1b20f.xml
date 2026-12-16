@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_trigger_agent_usecase_m2m">
+    <sn_aia_trigger_agent_usecase_m2m action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <objective_template><![CDATA[Help me resolve ${number}]]></objective_template>
+        <related_resource_record>731dd93f0f09db5082a544d300d1b268</related_resource_record>
+        <related_resource_table>sn_aia_usecase</related_resource_table>
+        <sys_class_name>sn_aia_trigger_agent_usecase_m2m</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>d82d1d3f0f09db5082a544d300d1b20f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_trigger_agent_usecase_m2m_d82d1d3f0f09db5082a544d300d1b20f</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:21</sys_updated_on>
+        <trigger_configuration display_value="x_snc_built_on_s_0_solutions">1c2dd93f0f09db5082a544d300d1b2cf</trigger_configuration>
+    </sn_aia_trigger_agent_usecase_m2m>
+</record_update>

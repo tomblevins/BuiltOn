@@ -1,0 +1,960 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>intermediateFlowVersion=1.2,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=3000</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source>agentic_ai</generation_source>
+        <internal_name>solutions____e42d11bb2f41575061723d2cbfa4e3f7</internal_name>
+        <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Solutions Record","reference":"x_snc_built_on_s_0_solutions","reference_display":"Solutions","type":"reference","base_type":"reference","usedInstances":{"8d2d51bb-7f41-5750-2b3c-082ec6292540":["target_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>792d91bb2f41575061723d2cbfa4e345</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>1fc87cf30f05db5082a544d300d1b283</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b42d11bb2f41575061723d2cbfa4e3f8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sys_hub_flow_b42d11bb2f41575061723d2cbfa4e3f8</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:27</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>a12d91bb2f41575061723d2cbfa4e31d</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_built_on_s_0_solutions">ready_for_scoring=true<item endquery="false" field="ready_for_scoring" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 22:11:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1fc87cf30f05db5082a544d300d1b283</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 22:11:37</sys_updated_on>
+        <table>x_snc_built_on_s_0_solutions</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>b42d11bb2f41575061723d2cbfa4e3f8</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:27</sys_created_on>
+        <sys_id>b12d91bb2f41575061723d2cbfa4e38f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:27</sys_updated_on>
+        <trigger display_value="">1fc87cf30f05db5082a544d300d1b283</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT INb12d91bb2f41575061723d2cbfa4e38f"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT INf02d11bb2f41575061723d2cbfa4e3fc"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b42d11bb2f41575061723d2cbfa4e3f8</id>
+        <name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:22</sys_created_on>
+        <sys_id>f02d11bb2f41575061723d2cbfa4e3fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f02d11bb2f41575061723d2cbfa4e3fc"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT IN0d2d51bb2f41575061723d2cbfa4e37b,592d51bb2f41575061723d2cbfa4e3a9,d12d51bb2f41575061723d2cbfa4e3a3"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
+        <model_id>b42d11bb2f41575061723d2cbfa4e3f8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:23</sys_created_on>
+        <sys_id>0d2d51bb2f41575061723d2cbfa4e37b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:23</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0d2d51bb2f41575061723d2cbfa4e37b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
+        <model_id>b42d11bb2f41575061723d2cbfa4e3f8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:24</sys_created_on>
+        <sys_id>592d51bb2f41575061723d2cbfa4e3a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:24</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=592d51bb2f41575061723d2cbfa4e3a9"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
+        <model_id>b42d11bb2f41575061723d2cbfa4e3f8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:24</sys_created_on>
+        <sys_id>d12d51bb2f41575061723d2cbfa4e3a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:24</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d12d51bb2f41575061723d2cbfa4e3a3"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT IN8d2d51bb2f41575061723d2cbfa4e346"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</flow>
+        <generation_source>agentic_ai</generation_source>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:23</sys_created_on>
+        <sys_id>8d2d51bb2f41575061723d2cbfa4e346</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:23</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT IN912d51bb2f41575061723d2cbfa4e3e5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="AIA Trigger Use Case">0b63e51a53c7121059e0ddeeff7b12b5</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>0b63e51a53c7121059e0ddeeff7b12b5</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</flow>
+        <generation_source>agentic_ai</generation_source>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:24</sys_created_on>
+        <sys_id>912d51bb2f41575061723d2cbfa4e3e5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>platform.ai.worker</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:51:49</sys_updated_on>
+        <ui_id>8d2d51bb-7f41-5750-2b3c-082ec6292540</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71Ty27bMBD8FYNny5BkWZZ8KxwECNA2QF6XIBBW5NImSj1CUUlcw//epSXbSoO0OQS5iat9zMzu3G9ZCQWyBbNGrVZoMl6VUq1aA1ZVZaYEG7Mn0K1LCXgoRDqVvvRTkc/8JIRZFImp74sgD7mkVKGaWsPm7uMVNRgCYNGwxZbxtdLCYMkW9w9jRsMXLJHxFGcBzKZ8HoSBP0vRFwJRynkehHlCLTTkqCn1pqMwWg4pjC4chf+TtJvaZTSUUq769/e+8fUhWBnhgAZjhi8WS4GEUIJucMwKKAXYymzYwpqWAgZBXJZ6c8xYq9JSM2qzRl13XwW8NOo3DU5833c1Eok+x+7v8Zn1unZheQYWCFPLbWv6VL6uFMemE06ghFbb5TDWJVzWjnFXYiHXh+pKt0X5sxOJHRsc1kiRtiEQWDvOjkVPSV6vq+erA8pzVe7l6X/qioM+vsCSiHlrHZ4ta9XNX3p3kTeKo8aCJmYF1DVFstpUT2o/hUAXk5Wmx0Tq6pnQNWpVToA7hhPaBUzOKX62D9+BUY7uD2pDxW7cbakeW7zY31gUJcl0LrwwkKEXySD2cjmLvTiK07kMoyBAyXZj1myapYamOQlFG8oeW0ezk60XKOs0diXcqNp+I1BP2GuxG59MB2aFNjPI6bIGTttul3Q+FsWoMqPbWrjPLJjw1pDQdrd767QPOCma/9NJYuikPa7R1QHXO3B7z5yu9rVtrgbx3jnh5ztnGr72jYXm1zveuel+fbJ/+oFf4CF5jWD4+lyhdgst2yLfH/M73hru5bW9hpv5EoflURwHuRQeF3HkRQBzLw2T1Iu4z2MAur9p+okOe/gDKfZNytgGAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=912d51bb2f41575061723d2cbfa4e3e5"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:24</sys_created_on>
+        <sys_id>112d51bb2f41575061723d2cbfa4e387</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:24</sys_created_on>
+        <sys_id>952d51bb2f41575061723d2cbfa4e3a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:24</sys_created_on>
+        <sys_id>dd2d51bb2f41575061723d2cbfa4e3ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b42d11bb2f41575061723d2cbfa4e3f8"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>intermediateFlowVersion=1.2,labelCacheCleanUpExecuted=true</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>solutions____e42d11bb2f41575061723d2cbfa4e3f7</internal_name>
+        <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Solutions Record","reference":"x_snc_built_on_s_0_solutions","reference_display":"Solutions","type":"reference","base_type":"reference","usedInstances":{"8d2d51bb-7f41-5750-2b3c-082ec6292540":["target_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>792d91bb2f41575061723d2cbfa4e345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_variable_value action="delete_multiple" query="document_key=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=792d91bb2f41575061723d2cbfa4e345^sys_idNOT IN752d91bb2f41575061723d2cbfa4e347"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>792d91bb2f41575061723d2cbfa4e345</id>
+        <name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>752d91bb2f41575061723d2cbfa4e347</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=752d91bb2f41575061723d2cbfa4e347"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=792d91bb2f41575061723d2cbfa4e345^sys_idNOT IN3d2d91bb2f41575061723d2cbfa4e348,792d91bb2f41575061723d2cbfa4e364,f52d91bb2f41575061723d2cbfa4e359"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
+        <model_id>792d91bb2f41575061723d2cbfa4e345</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>3d2d91bb2f41575061723d2cbfa4e348</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3d2d91bb2f41575061723d2cbfa4e348"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
+        <model_id>792d91bb2f41575061723d2cbfa4e345</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>792d91bb2f41575061723d2cbfa4e364</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=792d91bb2f41575061723d2cbfa4e364"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
+        <model_id>792d91bb2f41575061723d2cbfa4e345</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>f52d91bb2f41575061723d2cbfa4e359</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f52d91bb2f41575061723d2cbfa4e359"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=792d91bb2f41575061723d2cbfa4e345^sys_idNOT IN712d91bb2f41575061723d2cbfa4e377"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>712d91bb2f41575061723d2cbfa4e377</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+VaW2/bNhT+K4KeNiAddLGtOHvKnHQtkCaD7XYPXUBQImULlSlXopR4Rf77DnUzrYvjWxo7y0MS8XrOx8PvfKT09YfqY5v66oU6xrZP1TPVY5yGDPvjxZxCMRfFiOGZqCN0ThmhjEMFPM4wI5gH4UK94GFMz1Q3DGZjOpv7mENfF/sRFAYhoaF6oZ+p6Sj5kNA9wX4snh9RxBxkx57PUcBQhDQUBX7MvYBFYlIvggEXX/LWI6lqjkMYkovhf5SG33jsW2afM/V8ElKmXny9B8cIlDquTvX+ueaYBvxomnHe0e2eaesGMTHFGvSqAlKxmjfgIspu5G7KbVax9J0+cgEdKWGpgRdSTO6YvyhbTL0l0I+R9y9Me66Jdi4Fpxya1ZWPKAcqK3avMMcjGNnhcUgLPALPoVEGB6Eujn0+kMuyBndzgW/WJfM66w3Az9hthoZaDlCsC5TEERixDJHcDXc0DR6GhZXvPZZCklf6gYP98glzHnp2zIU9P1QXAoKGKEM6CuIwdXl4PbgbXqG/L8eDD9dDNLwejYcfB+PrK/XpTI0W0cDHUbS0EuBB32MxhyoHMMocFF2c0JvzS4d7SRGzT2fLbRHGTARluXy1DZJhVt8cWfmNF8HzV3BmRL/H2apBNLgFaul8YrmK8BnGTAkgCuCX4sQhYMaVIvTcjzM8yf1y/ypiP8UqD9IEhwjNEMCAprGNAM3JBCD02DzmCHe6pK+3xr61gk+6OUVYqOp9vRzN8FxMu9bgpyex+NSnDpfi3v0cyU+fvCjy2ERCXkLKkJASm6QOVDkl7CalWKRs/ui4EVtr+S7Q3a9wStFoHSNrWslu9TBPKhG6PdfqTsfQTLunWQI7Hf51dc3SutglpqbZ5xLX1qdvtYtXtp3MvYOiUPZwHfPmJZtQb+dA1LuklnVbvYp+4ZBMTRvtgGR1++TjGE9NGeB4TKskInOrTFQYlhdfreqHda4dOIFhkmDoQQofXyxBuX7wAJR16ORkY+fbJAxiRqrEKyZUPKYsWyi/5HD/esy0u9buw+YrNwjpevBWWxw7ZJK1r5KdljFe8AZmi53ykmHq1Op1ehqkI1Nkom6/bzvYcF2rZ1Fdr+Sl5cSN1rytfPTMxk6amKEtATTGedK0PbbISq9v4F65KYvZ5syU1Z1iDhoEjHgpHvUMVFRFlSxU5NzdWcGRZi1WTeycBYK1Q5EThMA//8SaZpJcYmzPFZZmEdLKq44tcYUMQoOFvAGPFa6QK16EL7RTujzIL5R2DftZQKh/JYebnC4FxA+Y8QjxAGFCkLQqpR4tcEfBnIYCb1H35fJm8OHy9s/r0e/53/fDu0/F/+O7HfZXfljeSOg9TClDEeVcZNYDqL13stxjcNBKR8SZCZJsEcGlpJQZhMptwN59XLZTRhQyfRrjRyliNrJ9f+23AuUmMMLYoXKqOLYaf2Ag7YBPa/oZ5v8DylfmF0fMlsU96oug7Z15FfVdIZ5kdXm2z6vYMHBfNy3HAjBBg7sdamO9Y3Rx3+qZVq+iwSvTtxv2dtT4hpSbtJJ3k+rdlICSRh4rVXBVR++wISsRlA9tPnMC+P+CstepIx+v/UJsF2NP8aBSMgYYHyJfKKKaipr4HqFFXfsbz11JVJ45WcrfHV5l2n3S7VotFErdJgqVJ19nGG+AQqbSm6zopxxTREYWtrVQ6ues6giOLCe4A17uKCEsoihwZfF2FShQoYAJiucqucKiRLEXCp9SICHfDx7AHEXYdrSqbUsvDiyI66iW6euEMd3KhwMjml271U4YUKzktHOUkNXsfL1zQYVK9r2fp8R0+qTtbNCxWhNb+wGhUv12TglbU2rSxNBrVfF241bHbNTF0t5aDZYNjwFv2OsXe7vQYMUp6hfhxjhbmEOoltXU6lRu65yj/eoqte2wL6xj5kExcqaYTbKPpwog3kPYUOxMlayJkjU5VmharN0fLFMWDf4DXkRqVYYBawhiyr8rgQKgKJblnKPEar3R+0PWkSCjCQ0XtbAShUo8J0JrHClINTt/itIyJKVVeBnxEFpOFvteHRh2H5JEF3DSdbOGU1d+q7nKt+32bCOpjD0llWRTvjDcm9E0RZcv8pQZ5s6URmcKrF76vVeawb0w4mnr31769taRv5XLU0uT4mgl16SNl5s0xnPsk1R5q9QcVVNWN2RS2bx5t86z97Rv3/29lFqOSLNUy9E7rDw7nBq7/w8mLn1sNjIAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=792d91bb2f41575061723d2cbfa4e345^sys_idNOT INb92d91bb2f41575061723d2cbfa4e375"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="AIA Trigger Use Case">0b63e51a53c7121059e0ddeeff7b12b5</action_type>
+        <action_type_parent display_value="AIA Trigger Use Case">931a511a5387121059e0ddeeff7b1249</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>0b63e51a53c7121059e0ddeeff7b12b5</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>b92d91bb2f41575061723d2cbfa4e375</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <ui_id>8d2d51bb-7f41-5750-2b3c-082ec6292540</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71Ty27bMBD8FYNny5BkWZZ8KxwECNA2QF6XIBBW5NImSj1CUUlcw//epSXbSoO0OQS5iat9zMzu3G9ZCQWyBbNGrVZoMl6VUq1aA1ZVZaYEG7Mn0K1LCXgoRDqVvvRTkc/8JIRZFImp74sgD7mkVKGaWsPm7uMVNRgCYNGwxZbxtdLCYMkW9w9jRsMXLJHxFGcBzKZ8HoSBP0vRFwJRynkehHlCLTTkqCn1pqMwWg4pjC4chf+TtJvaZTSUUq769/e+8fUhWBnhgAZjhi8WS4GEUIJucMwKKAXYymzYwpqWAgZBXJZ6c8xYq9JSM2qzRl13XwW8NOo3DU5833c1Eok+x+7v8Zn1unZheQYWCFPLbWv6VL6uFMemE06ghFbb5TDWJVzWjnFXYiHXh+pKt0X5sxOJHRsc1kiRtiEQWDvOjkVPSV6vq+erA8pzVe7l6X/qioM+vsCSiHlrHZ4ta9XNX3p3kTeKo8aCJmYF1DVFstpUT2o/hUAXk5Wmx0Tq6pnQNWpVToA7hhPaBUzOKX62D9+BUY7uD2pDxW7cbakeW7zY31gUJcl0LrwwkKEXySD2cjmLvTiK07kMoyBAyXZj1myapYamOQlFG8oeW0ezk60XKOs0diXcqNp+I1BP2GuxG59MB2aFNjPI6bIGTttul3Q+FsWoMqPbWrjPLJjw1pDQdrd767QPOCma/9NJYuikPa7R1QHXO3B7z5yu9rVtrgbx3jnh5ztnGr72jYXm1zveuel+fbJ/+oFf4CF5jWD4+lyhdgst2yLfH/M73hru5bW9hpv5EoflURwHuRQeF3HkRQBzLw2T1Iu4z2MAur9p+okOe/gDKfZNytgGAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b92d91bb2f41575061723d2cbfa4e375"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>312d91bb2f41575061723d2cbfa4e36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>712d91bb2f41575061723d2cbfa4e355</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:26</sys_created_on>
+        <sys_id>f12d91bb2f41575061723d2cbfa4e360</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_792d91bb2f41575061723d2cbfa4e345"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>b42d11bb2f41575061723d2cbfa4e3f8</sys_id>
+        <latest_snapshot>792d91bb2f41575061723d2cbfa4e345</latest_snapshot>
+        <compiler_build>glide-brazil-08-25-2026__patch2-10-22-2026_11-03-2026_2245.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT INfd2d91bb2f41575061723d2cbfa4e38f"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"fd2d91bb2f41575061723d2cbfa4e38f","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>b42d11bb2f41575061723d2cbfa4e3f8</plan_id>
+        <snapshot>f57d55bf0f09db5082a544d300d1b226</snapshot>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:50:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fd2d91bb2f41575061723d2cbfa4e38f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:50:27</sys_updated_on>
+        <trigger display_value="">1fc87cf30f05db5082a544d300d1b283</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=b42d11bb2f41575061723d2cbfa4e3f8"/>
+</record_update>

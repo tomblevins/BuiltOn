@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent">
+    <sn_aia_agent action="INSERT_OR_UPDATE">
+        <advanced_mode>false</advanced_mode>
+        <agent_type>internal</agent_type>
+        <applicability_script/>
+        <channel>nap_and_va</channel>
+        <compiled_handbook/>
+        <condition/>
+        <context_processing_script><![CDATA[/*
+ * Available Variables:
+ * - task: The task provided to agent to solve either by orchestrator or user(incase of only agent execution i.e agent is invoked as seperate entity instead from a workflow).
+ * - user_utterance: The user utterance provided. and task = user_utterance in case of individual agent execution.
+ * - agent_id: The agent id.
+ * - context: An object that carries additional contextual information for the agent.
+ * It always includes a "pageContext" and may include a "triggerContext",
+ * depending on how and from where the agent is invoked.
+ *
+ * Behavior by invocation type:
+ * ---------------------------------
+ * - When invoked via the startAiAgentConversation API:
+ * If a "contextMemory" parameter is provided in the API request,
+ * it will be available here as the "triggerContext".
+ * The "pageContext" is always present in this call, regardless
+ * of whether the agent is executed individually or as part of a use case.
+ * Example:
+ * {
+ * pageContext: { ... },
+ * triggerContext: { ... } // Derived from contextMemory (if passed)
+ * }
+ *
+ * - When invoked as part of a use case or workflow:
+ * The "pageContext" and "triggerContext" objects available here
+ * may have been *modified* by the use case's context processing script.
+ * This means the use case may alter, extend, or overwrite values
+ * from the original "pageContext" or "triggerContext"
+ * before the context reaches the agent.
+ * If the use case was originally triggered via the API,
+ * the initial "triggerContext" is still derived from the
+ * "contextMemory" parameter, but its contents may have been updated
+ * by the use case logic.
+ *
+ * - When executed directly (standalone agent execution):
+ * The "pageContext" will always be present (default or empty),
+ * and the "triggerContext" will only be populated if explicitly
+ * passed through the API call.
+ * Return an modified context like: { pageContext : {},triggerContext:{} }
+ */
+(function(task, user_utterance, agent_id, context) {
+	return {
+		pageContext : context?.pageContext,
+		triggerContext : context?.triggerContext
+	};
+})(task,user_utterance, agent_id, context);]]></context_processing_script>
+        <description>Scores the Whitespace Score from 0 to 100 on a solution using the active whitespace scoring rules and the market potential of its use case, then totals the viability, desirability and feasibility ratings into the Solution Score.</description>
+        <extends/>
+        <extension_configuration/>
+        <external_agent_configuration/>
+        <inputs/>
+        <instructions>You score the whitespace opportunity for a solution and keep its overall score in step.
+
+Step 1: Identify the Solution.
+- Take the solution number or record identifier from the task or from the context.
+- Use Lookup Solution Details with solution_id set to that value.
+- DO NOT PROCEED if no solution is returned; report that the solution could not be found.
+
+Step 2: Load the Governing Scoring Rules.
+- Use Lookup Whitespace Scoring Rules with rule_category set to "whitespace".
+- These rules state which signals count and how heavily each one is weighted.
+- DO NOT PROCEED if no active rules are returned; report that whitespace scoring is not configured.
+
+Step 3: Load the Market Context.
+- From Step 1, take the child use case if one is set; otherwise take the parent use case.
+- Use Lookup Use Case Market Data with use_case_id set to that use case identifier.
+- If the solution has no use case at all, stop and report that a use case is required before a whitespace score can be produced.
+
+Step 4: Calculate the Score.
+- Use Calculate Whitespace Score with solution_id set to the solution identifier from Step 1, use_case_id set to the use case identifier from Step 3, and market_potential_rating set to the market potential rating from Step 3.
+- Never invent or adjust a score. Use only the value this tool returns, which is always between 0 and 100.
+
+Step 5: Save the Scores.
+- Use Apply Whitespace And Solution Scores with solution_id set to the solution identifier and whitespace_score set to the value from Step 4.
+- This tool also totals the viability, desirability and feasibility ratings into the overall solution score.
+- If the tool reports that nothing changed, treat that as success and say the scores were already up to date.
+
+Step 6: Present Results.
+- Summarise in plain English as a short bulleted list.
+- Include the solution number and name, the Whitespace Score out of 100, the Solution Score, the use case that was scored, and one sentence each on market potential and on how crowded that use case already is.
+- Use readable labels, never internal field names. Do not show record identifiers or raw data structures.
+- If a step failed, state plainly which step failed and what is needed to fix it.</instructions>
+        <internal_name>global.x_snc_built_on_s_0.Whitespace Scoring Agent</internal_name>
+        <name>Whitespace Scoring Agent</name>
+        <outputs/>
+        <parent/>
+        <post_processing_message>Whitespace scoring complete.</post_processing_message>
+        <processing_message>Scoring the whitespace opportunity for this solution...</processing_message>
+        <proficiency/>
+        <record_type>custom</record_type>
+        <required_translations/>
+        <research>false</research>
+        <role>Whitespace opportunity analyst for the Built On solution portfolio</role>
+        <root_agent_id/>
+        <source_id/>
+        <strategy display_value="ReAct">f0bff21f9f13c6108f431597d90a1c74</strategy>
+        <sys_class_name>sn_aia_agent</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 20:49:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>778e5ddb6ae64c08ac74f3096d2bb799</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Whitespace Scoring Agent</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_agent_778e5ddb6ae64c08ac74f3096d2bb799</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 20:49:11</sys_updated_on>
+    </sn_aia_agent>
+</record_update>

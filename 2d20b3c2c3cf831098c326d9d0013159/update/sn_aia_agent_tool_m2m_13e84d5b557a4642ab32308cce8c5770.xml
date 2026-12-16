@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <agent display_value="Solution Scoring Agent">9beede3ecd314a8a81ed859b4eb9bdac</agent>
+        <applicability_script/>
+        <description>Validates that the viability, desirability and feasibility scores are integers between 0 and 33 and returns their total, up to 99, as the overall solution score.</description>
+        <display_mode>inline</display_mode>
+        <display_output>false</display_output>
+        <document_status/>
+        <entity/>
+        <entity_id/>
+        <execution_mode>autopilot</execution_mode>
+        <inputs>[{"name":"viability_score","description":"Viability score from 0 to 33","mandatory":true},{"name":"desirability_score","description":"Desirability score from 0 to 33","mandatory":true},{"name":"feasibility_score","description":"Feasibility score from 0 to 33","mandatory":true}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Calculate Solution Score</name>
+        <output_transformation_strategy/>
+        <post_message>Overall solution score calculated.</post_message>
+        <post_processing_script/>
+        <pre_message>Calculating the overall solution score...</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-10 14:49:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>13e84d5b557a4642ab32308cce8c5770</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Calculate Solution Score</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_13e84d5b557a4642ab32308cce8c5770</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:49:28</sys_updated_on>
+        <timeout/>
+        <tool display_value="Calculate Solution Score">13888fdb920c4b1c8994a8fa83bf9f29</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <wait_for_widget_interaction>false</wait_for_widget_interaction>
+        <widgets/>
+    </sn_aia_agent_tool_m2m>
+</record_update>

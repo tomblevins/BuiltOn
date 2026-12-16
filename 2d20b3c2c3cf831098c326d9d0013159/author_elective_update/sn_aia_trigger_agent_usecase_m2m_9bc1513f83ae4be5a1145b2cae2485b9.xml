@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_aia_trigger_agent_usecase_m2m">
+  <sn_aia_trigger_agent_usecase_m2m action="DELETE" apply_defaults="true">
+    <sys_id>9bc1513f83ae4be5a1145b2cae2485b9</sys_id>
+    <sys_scope display_value="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+    <sys_update_name>sn_aia_trigger_agent_usecase_m2m_9bc1513f83ae4be5a1145b2cae2485b9</sys_update_name>
+    <active>false</active>
+    <objective_template><![CDATA[Score the viability, desirability and feasibility of solution ${number} from 0 to 33 each, total them into the overall solution score, and save all four scores together with the scoring reasoning and the improvement feedback to the solution.]]></objective_template>
+    <related_resource_record>9beede3ecd314a8a81ed859b4eb9bdac</related_resource_record>
+    <related_resource_table>sn_aia_agent</related_resource_table>
+    <sys_domain>global</sys_domain>
+    <sys_overrides/>
+    <trigger_configuration name="Solution Scoring On Create Or Update" usecase="NULL">3e863baa0ae846318e205620f695d1a3</trigger_configuration>
+  </sn_aia_trigger_agent_usecase_m2m>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>725fdc16eb38179ccbbffceacad0cdec</instance_id>
+        <instance_name>builtontb</instance_name>
+        <merge_base display_value="sn_aia_trigger_agent_usecase_m2m_9bc1513f83ae4be5a1145b2cae2485b9">bf2a079a2f4d1f1061723d2cbfa4e397</merge_base>
+        <name>sn_aia_trigger_agent_usecase_m2m_9bc1513f83ae4be5a1145b2cae2485b9</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sn_aia_trigger_agent_usecase_m2m"&gt;
+  &lt;sn_aia_trigger_agent_usecase_m2m action="INSERT_OR_UPDATE" apply_defaults="true"&gt;
+    &lt;sys_id&gt;9bc1513f83ae4be5a1145b2cae2485b9&lt;/sys_id&gt;
+    &lt;sys_scope display_value="x_snc_built_on_s_0"&gt;2d20b3c2c3cf831098c326d9d0013159&lt;/sys_scope&gt;
+    &lt;sys_update_name&gt;sn_aia_trigger_agent_usecase_m2m_9bc1513f83ae4be5a1145b2cae2485b9&lt;/sys_update_name&gt;
+    &lt;active&gt;false&lt;/active&gt;
+    &lt;objective_template&gt;&lt;![CDATA[Score the viability, desirability and feasibility of solution ${number} from 0 to 33 each, total them into the overall solution score, and save all four scores together with the scoring reasoning and the improvement feedback to the solution.]]&gt;&lt;/objective_template&gt;
+    &lt;related_resource_record&gt;9beede3ecd314a8a81ed859b4eb9bdac&lt;/related_resource_record&gt;
+    &lt;related_resource_table&gt;sn_aia_agent&lt;/related_resource_table&gt;
+    &lt;sys_domain&gt;global&lt;/sys_domain&gt;
+    &lt;sys_overrides/&gt;
+    &lt;trigger_configuration name="Solution Scoring On Create Or Update" usecase="NULL"&gt;3e863baa0ae846318e205620f695d1a3&lt;/trigger_configuration&gt;
+  &lt;/sn_aia_trigger_agent_usecase_m2m&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>2113799467</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>489654370f01db5082a544d300d1b2ae</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 19:42:04</sys_created_on>
+        <sys_id>a496d4370f01db5082a544d300d1b25d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a27b39f1f80000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 19:42:04</sys_updated_on>
+        <type>Trigger M2M</type>
+        <update_guid>2496d4375d01db50bac33848d93bfb5c</update_guid>
+        <update_guid_history>2496d4375d01db50bac33848d93bfb5c:-1735902175,7b2a079a314d1f10c4e44d2eb7e6e997:0,02174f16ef0993508dbca5fa54fbfaa1:272569646,6744871215099350dc6188edb6f4cc51:1096991460,f1a32d06af051350c9ab785e67064613:205036241</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">86c8f8f30f05db5082a544d300d1b222</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 22:11:32</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_trigger_agent_usecase_m2m">sn_aia_trigger_agent_usecase_m2m</sys_db_object>
+        <sys_id>05f459bf36564c8e99a8009d3b298dc4</sys_id>
+        <sys_metadata>9bc1513f83ae4be5a1145b2cae2485b9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sn_aia_trigger_agent_usecase_m2m_9bc1513f83ae4be5a1145b2cae2485b9</sys_update_name>
+        <sys_update_version display_value="sn_aia_trigger_agent_usecase_m2m_9bc1513f83ae4be5a1145b2cae2485b9">a496d4370f01db5082a544d300d1b25d</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 22:11:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

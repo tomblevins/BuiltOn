@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_team_member">
+    <sn_aia_team_member action="DELETE">
+        <agent display_value="Whitespace Scoring Agent">778e5ddb6ae64c08ac74f3096d2bb799</agent>
+        <memory_scope>global</memory_scope>
+        <sys_class_name>sn_aia_team_member</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 22:31:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3f4dbcfb0f05db5082a544d300d1b218</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_team_member_3f4dbcfb0f05db5082a544d300d1b218</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 22:31:19</sys_updated_on>
+        <team display_value="Solution Scoring Workflow">034d3cfb0f05db5082a544d300d1b2b9</team>
+    </sn_aia_team_member>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</application>
+        <file_path/>
+        <instance_id>725fdc16eb38179ccbbffceacad0cdec</instance_id>
+        <instance_name>builtontb</instance_name>
+        <merge_base/>
+        <name>sn_aia_team_member_3f4dbcfb0f05db5082a544d300d1b218</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_team_member"><sn_aia_team_member action="INSERT_OR_UPDATE"><agent display_value="Whitespace Scoring Agent">778e5ddb6ae64c08ac74f3096d2bb799</agent><memory_scope>global</memory_scope><sys_class_name>sn_aia_team_member</sys_class_name><sys_created_by>tom.blevins</sys_created_by><sys_created_on>2026-12-15 22:31:19</sys_created_on><sys_domain>global</sys_domain><sys_id>3f4dbcfb0f05db5082a544d300d1b218</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package><sys_policy/><sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope><sys_update_name>sn_aia_team_member_3f4dbcfb0f05db5082a544d300d1b218</sys_update_name><sys_updated_by>tom.blevins</sys_updated_by><sys_updated_on>2026-12-15 22:31:19</sys_updated_on><team display_value="Solution Scoring Workflow">034d3cfb0f05db5082a544d300d1b2b9</team></sn_aia_team_member></record_update>]]></payload>
+        <payload_hash>469898592</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>dfdf64b30fc1db5082a544d300d1b20c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 22:31:19</sys_created_on>
+        <sys_id>b34dbcfb0f05db5082a544d300d1b21c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a27bd4e4f50000001</sys_recorded_at>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 22:31:19</sys_updated_on>
+        <type>Team Member</type>
+        <update_guid>b34dbcfb6905db506dee86b5ddbcf91b</update_guid>
+        <update_guid_history>b34dbcfb6905db506dee86b5ddbcf91b:469898592</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">56c915b70f09db5082a544d300d1b2ee</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-16 00:35:44</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_team_member">sn_aia_team_member</sys_db_object>
+        <sys_id>0c98c1c24ec24fc987a49a9be138e5f9</sys_id>
+        <sys_metadata>3f4dbcfb0f05db5082a544d300d1b218</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_scope_delete display_value="">310cfcfa676b4d689ae102ca9c018690</sys_scope_delete>
+        <sys_update_name>sn_aia_team_member_3f4dbcfb0f05db5082a544d300d1b218</sys_update_name>
+        <sys_update_version display_value="sn_aia_team_member_3f4dbcfb0f05db5082a544d300d1b218">b34dbcfb0f05db5082a544d300d1b21c</sys_update_version>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 00:35:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <agent display_value="Solution Scoring Agent">9beede3ecd314a8a81ed859b4eb9bdac</agent>
+        <applicability_script/>
+        <description>Searches Built On solutions that share a use case or an industry with the solution being scored. Returns their existing viability, desirability, feasibility and overall scores as calibration benchmarks.</description>
+        <display_mode>inline</display_mode>
+        <display_output>false</display_output>
+        <document_status/>
+        <entity/>
+        <entity_id/>
+        <execution_mode>autopilot</execution_mode>
+        <inputs>[{"name":"use_case","value":"","description":"Use case value of the solution being scored","mandatory":false,"invalidMessage":null},{"name":"industry","value":"","description":"Industry value of the solution being scored","mandatory":false,"invalidMessage":null},{"name":"crudInputs","value":{"operation":"lookup","table":{"value":"x_snc_built_on_s_0_solutions","displayValue":"x_snc_built_on_s_0_solutions"},"query":"use_case={{use_case}}^ORindustry={{industry}}","returnFields":[{"excludedOperators":[],"extendedOperators":null,"name":"sys_id","label":"sys_id","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"sys_id","sublabel":"sys_id"},{"excludedOperators":[],"extendedOperators":null,"name":"number","label":"number","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"number","sublabel":"number"},{"excludedOperators":[],"extendedOperators":null,"name":"innovation_name","label":"innovation_name","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"innovation_name","sublabel":"innovation_name"},{"excludedOperators":[],"extendedOperators":null,"name":"use_case","label":"use_case","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"use_case","sublabel":"use_case"},{"excludedOperators":[],"extendedOperators":null,"name":"industry","label":"industry","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"industry","sublabel":"industry"},{"excludedOperators":[],"extendedOperators":null,"name":"maturity","label":"maturity","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"maturity","sublabel":"maturity"},{"excludedOperators":[],"extendedOperators":null,"name":"phase","label":"phase","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"phase","sublabel":"phase"},{"excludedOperators":[],"extendedOperators":null,"name":"viability_score","label":"viability_score","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"viability_score","sublabel":"viability_score"},{"excludedOperators":[],"extendedOperators":null,"name":"desirability_score","label":"desirability_score","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"desirability_score","sublabel":"desirability_score"},{"excludedOperators":[],"extendedOperators":null,"name":"feasibility_score","label":"feasibility_score","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"feasibility_score","sublabel":"feasibility_score"},{"excludedOperators":[],"extendedOperators":null,"name":"solution_score","label":"solution_score","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"solution_score","sublabel":"solution_score"}]},"description":"Lookup operation configuration","mandatory":true,"invalidMessage":null}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Lookup Comparable Solutions</name>
+        <output_transformation_strategy/>
+        <post_message>Comparable solutions retrieved.</post_message>
+        <post_processing_script/>
+        <pre_message>Looking up comparable solutions for benchmarking...</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-10 14:49:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>6243a3d48af942ac9d71542d9362313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lookup Comparable Solutions</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_6243a3d48af942ac9d71542d9362313f</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:49:28</sys_updated_on>
+        <timeout/>
+        <tool display_value="Lookup Comparable Solutions">8f5d24349a3243ccb88199b9ef1b1159</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <wait_for_widget_interaction>false</wait_for_widget_interaction>
+        <widgets/>
+    </sn_aia_agent_tool_m2m>
+</record_update>

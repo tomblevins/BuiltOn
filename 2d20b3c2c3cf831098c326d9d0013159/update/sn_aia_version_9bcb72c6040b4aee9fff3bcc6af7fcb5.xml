@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version">
+    <sn_aia_version action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability_script/>
+        <base_version/>
+        <change_description/>
+        <condition/>
+        <eval_score/>
+        <instructions>You score the whitespace opportunity for a solution and keep its overall score in step.
+
+Step 1: Identify the Solution.
+- Take the solution number or record identifier from the task or from the context.
+- Use Lookup Solution Details with solution_id set to that value.
+- DO NOT PROCEED if no solution is returned; report that the solution could not be found.
+
+Step 2: Load the Governing Scoring Rules.
+- Use Lookup Whitespace Scoring Rules with rule_category set to "whitespace".
+- These rules state which signals count and how heavily each one is weighted.
+- DO NOT PROCEED if no active rules are returned; report that whitespace scoring is not configured.
+
+Step 3: Load the Market Context.
+- From Step 1, take the child use case if one is set; otherwise take the parent use case.
+- Use Lookup Use Case Market Data with use_case_id set to that use case identifier.
+- If the solution has no use case at all, stop and report that a use case is required before a whitespace score can be produced.
+
+Step 4: Calculate the Score.
+- Use Calculate Whitespace Score with solution_id set to the solution identifier from Step 1, use_case_id set to the use case identifier from Step 3, and market_potential_rating set to the market potential rating from Step 3.
+- Never invent or adjust a score. Use only the value this tool returns, which is always between 0 and 100.
+
+Step 5: Save the Scores.
+- Use Apply Whitespace And Solution Scores with solution_id set to the solution identifier and whitespace_score set to the value from Step 4.
+- This tool also totals the viability, desirability and feasibility ratings into the overall solution score.
+- If the tool reports that nothing changed, treat that as success and say the scores were already up to date.
+
+Step 6: Present Results.
+- Summarise in plain English as a short bulleted list.
+- Include the solution number and name, the Whitespace Score out of 100, the Solution Score, the use case that was scored, and one sentence each on market potential and on how crowded that use case already is.
+- Use readable labels, never internal field names. Do not show record identifiers or raw data structures.
+- If a step failed, state plainly which step failed and what is needed to fix it.</instructions>
+        <label/>
+        <layer>overlay</layer>
+        <order/>
+        <short_description/>
+        <snapshot/>
+        <state>published</state>
+        <sys_class_name>sn_aia_version</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 20:49:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>9bcb72c6040b4aee9fff3bcc6af7fcb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_version_9bcb72c6040b4aee9fff3bcc6af7fcb5</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 20:49:13</sys_updated_on>
+        <tags/>
+        <target_id>778e5ddb6ae64c08ac74f3096d2bb799</target_id>
+        <target_table>sn_aia_agent</target_table>
+        <version_name>V1</version_name>
+        <version_number>1</version_number>
+    </sn_aia_version>
+</record_update>

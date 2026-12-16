@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_team">
+    <sn_aia_team action="INSERT_OR_UPDATE">
+        <description>Scores solutions automatically when a solution record is created or updated by using the Solution Scoring Agent and the Whitespace Scoring Agent. Intended for teams managing solution records and needing consistent scoring during data changes.</description>
+        <name>Solution Scoring Workflow</name>
+        <sys_class_name>sn_aia_team</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 22:31:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>034d3cfb0f05db5082a544d300d1b2b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Solution Scoring Workflow</sys_name>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_team_034d3cfb0f05db5082a544d300d1b2b9</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 22:31:16</sys_updated_on>
+    </sn_aia_team>
+</record_update>

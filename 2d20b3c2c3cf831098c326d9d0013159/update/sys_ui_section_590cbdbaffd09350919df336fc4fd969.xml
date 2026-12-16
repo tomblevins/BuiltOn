@@ -4,13 +4,13 @@
             <element>solution_quadrant</element>
             <position>0</position>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:37</sys_created_on>
-            <sys_id>6dbcac6fc3bc1f1098c326d9d00131e4</sys_id>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>5ad807962f4d1f1061723d2cbfa4e3d3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:37</sys_updated_on>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>solution_score</element>
             <position>1</position>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:37</sys_created_on>
-            <sys_id>29bcac6fc3bc1f1098c326d9d00131e5</sys_id>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>56d807962f4d1f1061723d2cbfa4e3d4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:37</sys_updated_on>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,69 +32,83 @@
             <element>whitespace_score</element>
             <position>2</position>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:37</sys_created_on>
-            <sys_id>e1bcac6fc3bc1f1098c326d9d00131e6</sys_id>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>92d807962f4d1f1061723d2cbfa4e3d5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:37</sys_updated_on>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ready_for_scoring</element>
+            <position>3</position>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>9ed807962f4d1f1061723d2cbfa4e3d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>3</position>
+            <position>4</position>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:37</sys_created_on>
-            <sys_id>adbcac6fc3bc1f1098c326d9d00131e6</sys_id>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>9ad807962f4d1f1061723d2cbfa4e3d6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:37</sys_updated_on>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>desirability_score</element>
-            <position>4</position>
+            <position>5</position>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:37</sys_created_on>
-            <sys_id>69bcac6fc3bc1f1098c326d9d00131e7</sys_id>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>96d807962f4d1f1061723d2cbfa4e3d7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:37</sys_updated_on>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>feasibility_score</element>
-            <position>5</position>
+            <position>6</position>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:37</sys_created_on>
-            <sys_id>25bcac6fc3bc1f1098c326d9d00131e8</sys_id>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>92d807962f4d1f1061723d2cbfa4e3d8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:37</sys_updated_on>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>viability_score</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-12-02 16:24:37</sys_created_on>
-            <sys_id>edbcac6fc3bc1f1098c326d9d00131e8</sys_id>
+            <sys_created_on>2026-12-11 16:50:05</sys_created_on>
+            <sys_id>9ed807962f4d1f1061723d2cbfa4e3d8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Solution Scores" display_value="Solution Scores" name="x_snc_built_on_s_0_solutions" sys_domain="global" view="Default view">590cbdbaffd09350919df336fc4fd969</sys_ui_section>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-12-02 16:24:37</sys_updated_on>
+            <sys_updated_on>2026-12-11 16:50:05</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

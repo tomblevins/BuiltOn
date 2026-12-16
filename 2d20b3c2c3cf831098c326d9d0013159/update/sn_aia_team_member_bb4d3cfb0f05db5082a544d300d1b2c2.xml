@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_team_member">
+    <sn_aia_team_member action="INSERT_OR_UPDATE">
+        <agent display_value="Solution Scoring Agent">9beede3ecd314a8a81ed859b4eb9bdac</agent>
+        <memory_scope>global</memory_scope>
+        <sys_class_name>sn_aia_team_member</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 22:31:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>bb4d3cfb0f05db5082a544d300d1b2c2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_team_member_bb4d3cfb0f05db5082a544d300d1b2c2</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 22:31:19</sys_updated_on>
+        <team display_value="Solution Scoring Workflow">034d3cfb0f05db5082a544d300d1b2b9</team>
+    </sn_aia_team_member>
+</record_update>

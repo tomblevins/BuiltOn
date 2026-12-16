@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <agent display_value="Whitespace Scoring Agent">778e5ddb6ae64c08ac74f3096d2bb799</agent>
+        <applicability_script/>
+        <description>Lookup Whitespace Scoring Rules returns the active scoring rules for a category. Returns each rule label, the signal it measures, its weight and its minimum and maximum thresholds.</description>
+        <display_mode>inline</display_mode>
+        <display_output>false</display_output>
+        <document_status/>
+        <entity/>
+        <entity_id/>
+        <execution_mode>autopilot</execution_mode>
+        <inputs>[{"name":"rule_category","value":"","description":"The scoring rule category to load. Use \"whitespace\".","mandatory":true,"invalidMessage":null},{"name":"crudInputs","value":{"operation":"lookup","table":{"value":"x_snc_built_on_s_0_ws_rule","displayValue":"x_snc_built_on_s_0_ws_rule"},"query":"active=true^category={{rule_category}}","returnFields":[{"excludedOperators":[],"extendedOperators":null,"name":"sys_id","label":"sys_id","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"sys_id","sublabel":"sys_id"},{"excludedOperators":[],"extendedOperators":null,"name":"label","label":"label","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"label","sublabel":"label"},{"excludedOperators":[],"extendedOperators":null,"name":"category","label":"category","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"category","sublabel":"category"},{"excludedOperators":[],"extendedOperators":null,"name":"signal","label":"signal","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"signal","sublabel":"signal"},{"excludedOperators":[],"extendedOperators":null,"name":"signal_value_name","label":"signal_value_name","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"signal_value_name","sublabel":"signal_value_name"},{"excludedOperators":[],"extendedOperators":null,"name":"row_type","label":"row_type","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"row_type","sublabel":"row_type"},{"excludedOperators":[],"extendedOperators":null,"name":"rule","label":"rule","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"rule","sublabel":"rule"},{"excludedOperators":[],"extendedOperators":null,"name":"weight","label":"weight","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"weight","sublabel":"weight"},{"excludedOperators":[],"extendedOperators":null,"name":"threshold_min","label":"threshold_min","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"threshold_min","sublabel":"threshold_min"},{"excludedOperators":[],"extendedOperators":null,"name":"threshold_max","label":"threshold_max","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"threshold_max","sublabel":"threshold_max"},{"excludedOperators":[],"extendedOperators":null,"name":"scoring_version","label":"scoring_version","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"scoring_version","sublabel":"scoring_version"},{"excludedOperators":[],"extendedOperators":null,"name":"notes","label":"notes","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"dictionaryAttributes":[],"id":"notes","sublabel":"notes"}]},"description":"Lookup operation configuration","mandatory":true,"invalidMessage":null}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Lookup Whitespace Scoring Rules</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message>Scoring rules loaded.</post_message>
+        <post_processing_script/>
+        <pre_message>Loading the whitespace scoring rules...</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>tom.blevins</sys_created_by>
+        <sys_created_on>2026-12-15 20:49:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ae1e3a5ebdc847e99e4f6bff7ff15645</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lookup Whitespace Scoring Rules</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_ae1e3a5ebdc847e99e4f6bff7ff15645</sys_update_name>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-15 20:49:12</sys_updated_on>
+        <timeout/>
+        <tool display_value="Lookup Whitespace Scoring Rules">c974573fbe1f48f88ea657e907f5c7b0</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <wait_for_widget_interaction>false</wait_for_widget_interaction>
+        <widgets/>
+    </sn_aia_agent_tool_m2m>
+</record_update>

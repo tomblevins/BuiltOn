@@ -3,1022 +3,1037 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>number</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd98f</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>1b5f19f30f49db5082a544d300d1b287</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>innovation_name</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>ready_for_scoring</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>1</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd990</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>175f19f30f49db5082a544d300d1b288</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>partner</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>innovation_name</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>2</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd990</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>db5f19f30f49db5082a544d300d1b288</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>partner.x_snc_built_on_s_0_premier_sp</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>partner</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>3</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd990</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>935f19f30f49db5082a544d300d1b289</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>business_developer</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>partner.x_snc_built_on_s_0_premier_sp</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>4</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd991</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>5b5f19f30f49db5082a544d300d1b289</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>where_deal_being_booked</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>business_developer</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>5</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd991</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>135f19f30f49db5082a544d300d1b28a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>where_is_the_solution_being_built</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>where_deal_being_booked</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>6</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd992</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>d75f19f30f49db5082a544d300d1b28a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>where_is_the_gtm_work</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>where_is_the_solution_being_built</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>7</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd992</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>9f5f19f30f49db5082a544d300d1b28a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>phase</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>where_is_the_gtm_work</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>8</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd992</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>575f19f30f49db5082a544d300d1b28b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>primary_geo</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>phase</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>9</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd993</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>1f5f19f30f49db5082a544d300d1b28b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>industry</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>primary_geo</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>10</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd993</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>d35f19f30f49db5082a544d300d1b28c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>parent_use_case</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>industry</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>11</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd993</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>9b5f19f30f49db5082a544d300d1b28c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>child_use_case</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>parent_use_case</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>12</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd994</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>535f19f30f49db5082a544d300d1b28d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>target_launch_qtr</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>child_use_case</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>13</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd994</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>1b5f19f30f49db5082a544d300d1b28d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>status_update</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>target_launch_qtr</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>14</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd995</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>df5f19f30f49db5082a544d300d1b28d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>issues_risks</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>status_update</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>15</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd995</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>975f19f30f49db5082a544d300d1b28e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>description</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>issues_risks</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>16</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd995</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>5f5f19f30f49db5082a544d300d1b28e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>business_case</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>description</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>17</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd996</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>175f19f30f49db5082a544d300d1b28f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>ai_strategy_explained</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>business_case</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>18</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd996</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>db5f19f30f49db5082a544d300d1b28f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>adoption_notes</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>ai_strategy_explained</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>19</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd996</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>935f19f30f49db5082a544d300d1b290</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>assessment_complete</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>adoption_notes</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>20</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd997</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>5b5f19f30f49db5082a544d300d1b290</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>budget_identified</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>assessment_complete</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>21</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd997</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>135f19f30f49db5082a544d300d1b291</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>business_p_l_owner_sponsorship</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>budget_identified</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>22</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd998</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>d75f19f30f49db5082a544d300d1b291</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>business_plan_presented_date</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>business_p_l_owner_sponsorship</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>23</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd998</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>9f5f19f30f49db5082a544d300d1b291</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>business_plan_sign_off</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>business_plan_presented_date</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>24</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd998</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>575f19f30f49db5082a544d300d1b292</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>business_plan_status</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>business_plan_sign_off</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>25</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd999</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>1f5f19f30f49db5082a544d300d1b292</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>corp_priority_big_bet</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>business_plan_status</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>26</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd999</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>d35f19f30f49db5082a544d300d1b293</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_created_on</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>corp_priority_big_bet</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>27</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd999</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>9b5f19f30f49db5082a544d300d1b293</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_created_by</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sys_created_on</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>28</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd99a</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>535f19f30f49db5082a544d300d1b294</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>existing_customers</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sys_created_by</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>29</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd99a</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>1b5f19f30f49db5082a544d300d1b294</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>gtm_exec_sponsorship</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>existing_customers</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>30</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd99b</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>df5f19f30f49db5082a544d300d1b294</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>gtm_plan_notes</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>gtm_exec_sponsorship</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>31</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd99b</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>975f19f30f49db5082a544d300d1b295</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>gtm_plan_status</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>gtm_plan_notes</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>32</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd99b</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>5f5f19f30f49db5082a544d300d1b295</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>implementation_approach</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>gtm_plan_status</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>33</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd99c</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>175f19f30f49db5082a544d300d1b296</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>is_published_on_com_finder</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>implementation_approach</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>34</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd99c</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>db5f19f30f49db5082a544d300d1b296</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>is_published_on_ssc</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>is_published_on_com_finder</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>35</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd99c</sys_id>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
+            <sys_id>935f19f30f49db5082a544d300d1b297</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>launch_pad_status</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>is_published_on_ssc</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>36</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd99d</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>5b5f19f30f49db5082a544d300d1b297</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>maturity</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>launch_pad_status</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>37</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd99d</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>135f19f30f49db5082a544d300d1b298</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>nnacv</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>maturity</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>38</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd99e</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>d75f19f30f49db5082a544d300d1b298</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>oppty_stage</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>nnacv</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>39</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd99e</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>9f5f19f30f49db5082a544d300d1b298</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>partner_big_bet</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>oppty_stage</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>40</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd99e</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>575f19f30f49db5082a544d300d1b299</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>partner_pipeline</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>partner_big_bet</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>41</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd99f</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>1f5f19f30f49db5082a544d300d1b299</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>partner_s_solution_url</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>partner_pipeline</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>42</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd99f</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>d35f19f30f49db5082a544d300d1b29a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>products</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>partner_s_solution_url</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>43</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd99f</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>9b5f19f30f49db5082a544d300d1b29a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sp_environment</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>products</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>44</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd9a0</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>535f19f30f49db5082a544d300d1b29b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>ssc_published_date</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sp_environment</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>45</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd9a0</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>1b5f19f30f49db5082a544d300d1b29b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>ssc_url</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>ssc_published_date</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>46</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd9a1</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>df5f19f30f49db5082a544d300d1b29b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>solution_licensing_approach</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>ssc_url</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>47</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd9a1</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>975f19f30f49db5082a544d300d1b29c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>state</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>solution_licensing_approach</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>48</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd9a1</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>5f5f19f30f49db5082a544d300d1b29c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_tags</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>state</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>49</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd9a2</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>db5f19f30f49db5082a544d300d1b2a9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>target_qtr_close</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sys_tags</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>50</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd9a2</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>935f19f30f49db5082a544d300d1b2aa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_updated_on</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>target_qtr_close</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>51</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd9a2</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>5b5f19f30f49db5082a544d300d1b2aa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_updated_by</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sys_updated_on</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>52</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd9a3</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>135f19f30f49db5082a544d300d1b2ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_mod_count</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sys_updated_by</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>53</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd9a3</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>d75f19f30f49db5082a544d300d1b2ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>value_proposition</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sys_mod_count</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>54</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd9a4</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>9f5f19f30f49db5082a544d300d1b2ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>work_notes</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>value_proposition</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>55</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd9a4</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>575f19f30f49db5082a544d300d1b2ac</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>workshop_date</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>work_notes</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>56</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd9a4</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>1f5f19f30f49db5082a544d300d1b2ac</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>workshop_notes</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>workshop_date</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>57</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd9a5</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>d35f19f30f49db5082a544d300d1b2ad</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>workshop_status</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>workshop_notes</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>58</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd9a5</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>9b5f19f30f49db5082a544d300d1b2ad</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>com_finder_published_date</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>workshop_status</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>59</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd9a5</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>535f19f30f49db5082a544d300d1b2ae</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>com_finder_url</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>com_finder_published_date</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>60</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>65ba8bebffa05310919df336fc4fd9a6</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>1b5f19f30f49db5082a544d300d1b2ae</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>solution_score</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>com_finder_url</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>61</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e9ba8bebffa05310919df336fc4fd9a6</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>df5f19f30f49db5082a544d300d1b2ae</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>whitespace_score</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>solution_score</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>62</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>61ba8bebffa05310919df336fc4fd9a7</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>975f19f30f49db5082a544d300d1b2af</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sub_whitespace_score</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>whitespace_score</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>63</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e5ba8bebffa05310919df336fc4fd9a7</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>5f5f19f30f49db5082a544d300d1b2af</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>viability_score</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>sub_whitespace_score</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>64</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>6dba8bebffa05310919df336fc4fd9a7</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>175f19f30f49db5082a544d300d1b2b0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>desirability_score</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>viability_score</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>65</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>e1ba8bebffa05310919df336fc4fd9a8</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>db5f19f30f49db5082a544d300d1b2b0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>feasibility_score</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>desirability_score</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>66</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>69ba8bebffa05310919df336fc4fd9a8</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>935f19f30f49db5082a544d300d1b2b1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>solution_quadrant</element>
-            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">e9ba8bebffa05310919df336fc4fd98e</list_id>
+            <element>feasibility_score</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>67</position>
             <sum>false</sum>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
-            <sys_id>edba8bebffa05310919df336fc4fd9a8</sys_id>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>5b5f19f30f49db5082a544d300d1b2b1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>solution_quadrant</element>
+            <list_id display_value="x_snc_built_on_s_0_solutions" element="NULL" name="x_snc_built_on_s_0_solutions" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d75f19f30f49db5082a544d300d1b276</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>68</position>
+            <sum>false</sum>
+            <sys_created_by>tom.blevins</sys_created_by>
+            <sys_created_on>2026-12-16 01:00:07</sys_created_on>
+            <sys_id>135f19f30f49db5082a544d300d1b2b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tom.blevins</sys_updated_by>
+            <sys_updated_on>2026-12-16 01:00:07</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
@@ -1032,10 +1047,10 @@
             <sum>false</sum>
             <sys_class_name>sys_ui_list</sys_class_name>
             <sys_created_by>tom.blevins</sys_created_by>
-            <sys_created_on>2026-11-20 17:39:14</sys_created_on>
+            <sys_created_on>2026-12-16 01:00:06</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>e9ba8bebffa05310919df336fc4fd98e</sys_id>
+            <sys_id>d75f19f30f49db5082a544d300d1b276</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_snc_built_on_s_0_solutions</sys_name>
             <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
@@ -1043,7 +1058,7 @@
             <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
             <sys_update_name>sys_ui_list_x_snc_built_on_s_0_solutions_null</sys_update_name>
             <sys_updated_by>tom.blevins</sys_updated_by>
-            <sys_updated_on>2026-11-20 17:39:14</sys_updated_on>
+            <sys_updated_on>2026-12-16 01:00:06</sys_updated_on>
             <sys_user/>
             <view display_value="Default view" name="NULL">Default view</view>
             <view_name/>
