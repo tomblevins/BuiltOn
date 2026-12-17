@@ -5,7 +5,7 @@
         <active>true</active>
         <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
-        <attributes>intermediateFlowVersion=1.2,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=3000</attributes>
+        <attributes>intermediateFlowVersion=1.2,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=64126000</attributes>
         <authored_on_release_version>30000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -19,7 +19,7 @@
         <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Solutions Record","reference":"x_snc_built_on_s_0_solutions","reference_display":"Solutions","type":"reference","base_type":"reference","usedInstances":{"8d2d51bb-7f41-5750-2b3c-082ec6292540":["target_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
         <master_snapshot>792d91bb2f41575061723d2cbfa4e345</master_snapshot>
         <master_snapshot_digest/>
-        <name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</name>
+        <name>Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7</name>
         <natlang/>
         <outputs/>
         <pre_compiled>false</pre_compiled>
@@ -37,15 +37,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>b42d11bb2f41575061723d2cbfa4e3f8</sys_id>
-        <sys_mod_count>3</sys_mod_count>
-        <sys_name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</sys_name>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7</sys_name>
         <sys_overrides/>
         <sys_package display_value="Built On Solutions" source="x_snc_built_on_s_0">2d20b3c2c3cf831098c326d9d0013159</sys_package>
         <sys_policy/>
         <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
         <sys_update_name>sys_hub_flow_b42d11bb2f41575061723d2cbfa4e3f8</sys_update_name>
         <sys_updated_by>tom.blevins</sys_updated_by>
-        <sys_updated_on>2026-12-16 00:50:27</sys_updated_on>
+        <sys_updated_on>2026-12-16 18:39:10</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
@@ -88,14 +88,14 @@
         <identifier_type>flow</identifier_type>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>tom.blevins</sys_created_by>
-        <sys_created_on>2026-12-16 00:50:27</sys_created_on>
-        <sys_id>b12d91bb2f41575061723d2cbfa4e38f</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_created_on>2026-12-16 18:39:10</sys_created_on>
+        <sys_id>41c115082f19975061723d2cbfa4e353</sys_id>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>tom.blevins</sys_updated_by>
-        <sys_updated_on>2026-12-16 00:50:27</sys_updated_on>
+        <sys_updated_on>2026-12-16 18:39:10</sys_updated_on>
         <trigger display_value="">1fc87cf30f05db5082a544d300d1b283</trigger>
     </sys_trigger_runner_mapping>
-    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT INb12d91bb2f41575061723d2cbfa4e38f"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT IN41c115082f19975061723d2cbfa4e353"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=b42d11bb2f41575061723d2cbfa4e3f8"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=b42d11bb2f41575061723d2cbfa4e3f8^sys_idNOT INf02d11bb2f41575061723d2cbfa4e3fc"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -151,7 +151,7 @@
         <label>Table Name</label>
         <mandatory>false</mandatory>
         <max_length>200</max_length>
-        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
+        <model display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
         <model_id>b42d11bb2f41575061723d2cbfa4e3f8</model_id>
         <model_table>sys_hub_flow</model_table>
         <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
@@ -236,7 +236,7 @@
         <label>Changed Fields</label>
         <mandatory>false</mandatory>
         <max_length>4000</max_length>
-        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
+        <model display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
         <model_id>b42d11bb2f41575061723d2cbfa4e3f8</model_id>
         <model_table>sys_hub_flow</model_table>
         <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
@@ -321,7 +321,7 @@
         <label>Record</label>
         <mandatory>true</mandatory>
         <max_length>200</max_length>
-        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
+        <model display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</model>
         <model_id>b42d11bb2f41575061723d2cbfa4e3f8</model_id>
         <model_table>sys_hub_flow</model_table>
         <name>var__m_sys_hub_flow_input_b42d11bb2f41575061723d2cbfa4e3f8</name>
@@ -372,7 +372,7 @@
     <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
         <comment/>
         <display_text/>
-        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</flow>
+        <flow display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</flow>
         <generation_source>agentic_ai</generation_source>
         <name>Created or Updated</name>
         <published_version/>
@@ -398,7 +398,7 @@
         <comment/>
         <compiled_snapshot>0b63e51a53c7121059e0ddeeff7b12b5</compiled_snapshot>
         <display_text/>
-        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</flow>
+        <flow display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</flow>
         <generation_source>agentic_ai</generation_source>
         <order>1</order>
         <parent_ui_id/>
@@ -406,10 +406,10 @@
         <sys_created_by>tom.blevins</sys_created_by>
         <sys_created_on>2026-12-16 00:50:24</sys_created_on>
         <sys_id>912d51bb2f41575061723d2cbfa4e3e5</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
-        <sys_updated_by>platform.ai.worker</sys_updated_by>
-        <sys_updated_on>2026-12-16 00:51:49</sys_updated_on>
+        <sys_updated_by>tom.blevins</sys_updated_by>
+        <sys_updated_on>2026-12-16 19:01:44</sys_updated_on>
         <ui_id>8d2d51bb-7f41-5750-2b3c-082ec6292540</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/71Ty27bMBD8FYNny5BkWZZ8KxwECNA2QF6XIBBW5NImSj1CUUlcw//epSXbSoO0OQS5iat9zMzu3G9ZCQWyBbNGrVZoMl6VUq1aA1ZVZaYEG7Mn0K1LCXgoRDqVvvRTkc/8JIRZFImp74sgD7mkVKGaWsPm7uMVNRgCYNGwxZbxtdLCYMkW9w9jRsMXLJHxFGcBzKZ8HoSBP0vRFwJRynkehHlCLTTkqCn1pqMwWg4pjC4chf+TtJvaZTSUUq769/e+8fUhWBnhgAZjhi8WS4GEUIJucMwKKAXYymzYwpqWAgZBXJZ6c8xYq9JSM2qzRl13XwW8NOo3DU5833c1Eok+x+7v8Zn1unZheQYWCFPLbWv6VL6uFMemE06ghFbb5TDWJVzWjnFXYiHXh+pKt0X5sxOJHRsc1kiRtiEQWDvOjkVPSV6vq+erA8pzVe7l6X/qioM+vsCSiHlrHZ4ta9XNX3p3kTeKo8aCJmYF1DVFstpUT2o/hUAXk5Wmx0Tq6pnQNWpVToA7hhPaBUzOKX62D9+BUY7uD2pDxW7cbakeW7zY31gUJcl0LrwwkKEXySD2cjmLvTiK07kMoyBAyXZj1myapYamOQlFG8oeW0ezk60XKOs0diXcqNp+I1BP2GuxG59MB2aFNjPI6bIGTttul3Q+FsWoMqPbWrjPLJjw1pDQdrd767QPOCma/9NJYuikPa7R1QHXO3B7z5yu9rVtrgbx3jnh5ztnGr72jYXm1zveuel+fbJ/+oFf4CF5jWD4+lyhdgst2yLfH/M73hru5bW9hpv5EoflURwHuRQeF3HkRQBzLw2T1Iu4z2MAur9p+okOe/gDKfZNytgGAAA=</values>
@@ -508,10 +508,10 @@
         <internal_name>solutions____e42d11bb2f41575061723d2cbfa4e3f7</internal_name>
         <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Solutions Record","reference":"x_snc_built_on_s_0_solutions","reference_display":"Solutions","type":"reference","base_type":"reference","usedInstances":{"8d2d51bb-7f41-5750-2b3c-082ec6292540":["target_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
         <master>true</master>
-        <name>Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7</name>
+        <name>Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7</name>
         <natlang/>
         <outputs/>
-        <parent_flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</parent_flow>
+        <parent_flow display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">b42d11bb2f41575061723d2cbfa4e3f8</parent_flow>
         <remote_trigger_id/>
         <run_as>user</run_as>
         <run_with_roles/>
@@ -523,7 +523,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>792d91bb2f41575061723d2cbfa4e345</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -531,7 +531,7 @@
         <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
         <sys_update_name/>
         <sys_updated_by>tom.blevins</sys_updated_by>
-        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <sys_updated_on>2026-12-16 18:39:09</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -592,7 +592,7 @@
         <label>Record</label>
         <mandatory>true</mandatory>
         <max_length>200</max_length>
-        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
+        <model display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
         <model_id>792d91bb2f41575061723d2cbfa4e345</model_id>
         <model_table>sys_hub_flow_snapshot</model_table>
         <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
@@ -677,7 +677,7 @@
         <label>Table Name</label>
         <mandatory>false</mandatory>
         <max_length>200</max_length>
-        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
+        <model display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
         <model_id>792d91bb2f41575061723d2cbfa4e345</model_id>
         <model_table>sys_hub_flow_snapshot</model_table>
         <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
@@ -726,7 +726,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -762,7 +762,7 @@
         <label>Changed Fields</label>
         <mandatory>false</mandatory>
         <max_length>4000</max_length>
-        <model display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
+        <model display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</model>
         <model_id>792d91bb2f41575061723d2cbfa4e345</model_id>
         <model_table>sys_hub_flow_snapshot</model_table>
         <name>var__m_sys_hub_flow_input_792d91bb2f41575061723d2cbfa4e345</name>
@@ -786,14 +786,14 @@
         <sys_created_by>tom.blevins</sys_created_by>
         <sys_created_on>2026-12-16 00:50:26</sys_created_on>
         <sys_id>f52d91bb2f41575061723d2cbfa4e359</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Built On Solutions">2d20b3c2c3cf831098c326d9d0013159</sys_scope>
         <sys_update_name/>
         <sys_updated_by>tom.blevins</sys_updated_by>
-        <sys_updated_on>2026-12-16 00:50:26</sys_updated_on>
+        <sys_updated_on>2026-12-16 18:39:09</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -813,7 +813,7 @@
     <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
         <comment/>
         <display_text/>
-        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</flow>
+        <flow display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</flow>
         <generation_source/>
         <name>Created or Updated</name>
         <published_version/>
@@ -839,7 +839,7 @@
         <comment/>
         <compiled_snapshot>0b63e51a53c7121059e0ddeeff7b12b5</compiled_snapshot>
         <display_text/>
-        <flow display_value="Solutions -  - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</flow>
+        <flow display_value="Solutions - Use case: Whitespace Scoring Workflow - e42d11bb2f41575061723d2cbfa4e3f7">792d91bb2f41575061723d2cbfa4e345</flow>
         <generation_source/>
         <order>1</order>
         <parent_ui_id/>
@@ -943,17 +943,17 @@
         <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"fd2d91bb2f41575061723d2cbfa4e38f","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>b42d11bb2f41575061723d2cbfa4e3f8</plan_id>
-        <snapshot>f57d55bf0f09db5082a544d300d1b226</snapshot>
+        <snapshot>a3e69dcc2f19975061723d2cbfa4e380</snapshot>
         <sys_created_by>tom.blevins</sys_created_by>
         <sys_created_on>2026-12-16 00:50:27</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fd2d91bb2f41575061723d2cbfa4e38f</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>tom.blevins</sys_updated_by>
-        <sys_updated_on>2026-12-16 00:50:27</sys_updated_on>
+        <sys_updated_on>2026-12-16 18:39:10</sys_updated_on>
         <trigger display_value="">1fc87cf30f05db5082a544d300d1b283</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=b42d11bb2f41575061723d2cbfa4e3f8"/>
